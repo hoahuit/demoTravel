@@ -119,17 +119,17 @@ export default function Hero({ onOpenBooking, onOpenCustomTour }: HeroProps = {}
           <span
             style={{
               display: 'inline-block',
-              background: 'rgba(74, 222, 128, 0.18)',
-              border: '1px solid rgba(74, 222, 128, 0.4)',
+              background: 'rgba(185, 92, 62, 0.18)',
+              border: '1px solid rgba(185, 92, 62, 0.4)',
               backdropFilter: 'blur(10px)',
-              color: '#4ade80',
+              color: '#b95c3e',
               fontSize: '12px',
               fontWeight: 700,
               letterSpacing: '0.04em',
               padding: '6px 18px',
               borderRadius: '999px',
               marginBottom: '18px',
-              fontFamily: "'Plus Jakarta Sans', sans-serif"
+              fontFamily: "'Source Sans 3', 'Source Sans Pro', sans-serif"
             }}
           >
             {destinationTag}
@@ -144,7 +144,7 @@ export default function Hero({ onOpenBooking, onOpenCustomTour }: HeroProps = {}
               letterSpacing: '-0.02em',
               color: '#ffffff',
               margin: '0 0 16px 0',
-              fontFamily: "'Plus Jakarta Sans', sans-serif"
+              fontFamily: "'Source Sans 3', 'Source Sans Pro', sans-serif"
             }}
           >
             “<span
@@ -174,7 +174,7 @@ export default function Hero({ onOpenBooking, onOpenCustomTour }: HeroProps = {}
               color: 'rgba(255, 255, 255, 0.96)',
               maxWidth: '760px',
               margin: 0,
-              fontFamily: "'Plus Jakarta Sans', sans-serif"
+              fontFamily: "'Source Sans 3', 'Source Sans Pro', sans-serif"
             }}
           >
             {cleanSubtitle.includes('Châu Đốc, An Giang') ? (

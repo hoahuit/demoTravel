@@ -7,7 +7,7 @@ export default function AdminAnalyticsManager() {
         <p style={{ fontSize: '11px', fontWeight: 700, color: '#525a54', textTransform: 'uppercase', margin: '0 0 4px 0' }}>
           Báo Cáo Hoạt Động
         </p>
-        <h1 style={{ fontFamily: "'Playfair Display', Georgia, serif", fontSize: '28px', margin: 0, color: '#081f13', fontWeight: 600 }}>
+        <h1 style={{ fontFamily: "'Playfair Display', Georgia, serif", fontSize: '28px', margin: 0, color: '#224a49', fontWeight: 600 }}>
           Thống Kê & Hiệu Suất Doanh Thu
         </h1>
       </div>

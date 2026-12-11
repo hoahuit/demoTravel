@@ -127,7 +127,7 @@ export default function AdminBookingsManager({
   };
 
   return (
-    <div style={{ width: '100%', boxSizing: 'border-box', fontFamily: "'Plus Jakarta Sans', sans-serif" }}>
+    <div style={{ width: '100%', boxSizing: 'border-box', fontFamily: "'Source Sans 3', 'Source Sans Pro', sans-serif" }}>
       {/* HEADER */}
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', flexWrap: 'wrap', gap: '16px', marginBottom: '24px', paddingBottom: '20px', borderBottom: '1px solid #e2e8f0' }}>
         <div>
@@ -189,7 +189,7 @@ export default function AdminBookingsManager({
             <span style={{ fontSize: '12px', fontWeight: 700, color: '#64748b', textTransform: 'uppercase' }}>Tổng Đơn Đặt Tour</span>
             <Compass size={18} color="#059669" />
           </div>
-          <div style={{ fontSize: '26px', fontWeight: 800, color: '#081f13' }}>{stats.total}</div>
+          <div style={{ fontSize: '26px', fontWeight: 800, color: '#224a49' }}>{stats.total}</div>
           <div style={{ fontSize: '11.5px', color: '#94a3b8', marginTop: '4px' }}>Toàn bộ lượt đặt tour</div>
         </div>
 
@@ -337,7 +337,7 @@ export default function AdminBookingsManager({
                           title="Sao chép SĐT"
                           style={{ background: 'none', border: 'none', padding: '2px', cursor: 'pointer', color: '#94a3b8' }}
                         >
-                          {copiedKey === `phone-${item.id || idx}` ? <Check size={12} color="#16a34a" /> : <Copy size={12} />}
+                          {copiedKey === `phone-${item.id || idx}` ? <Check size={12} color="#b95c3e" /> : <Copy size={12} />}
                         </button>
                       </div>
                       {custEmail ? (
@@ -358,7 +358,7 @@ export default function AdminBookingsManager({
                             title="Sao chép Email"
                             style={{ background: 'none', border: 'none', padding: '2px', cursor: 'pointer', color: '#94a3b8', flexShrink: 0 }}
                           >
-                            {copiedKey === `email-${item.id || idx}` ? <Check size={12} color="#16a34a" /> : <Copy size={12} />}
+                            {copiedKey === `email-${item.id || idx}` ? <Check size={12} color="#b95c3e" /> : <Copy size={12} />}
                           </button>
                         </div>
                       ) : (
@@ -552,7 +552,7 @@ export default function AdminBookingsManager({
                           title="Sao chép Email"
                           style={{ background: 'none', border: 'none', padding: '2px', cursor: 'pointer', color: '#94a3b8' }}
                         >
-                          {copiedKey === 'modal-email' ? <Check size={12} color="#16a34a" /> : <Copy size={12} />}
+                          {copiedKey === 'modal-email' ? <Check size={12} color="#b95c3e" /> : <Copy size={12} />}
                         </button>
                       </div>
                     );
@@ -570,7 +570,7 @@ export default function AdminBookingsManager({
                 <div style={{ fontSize: '11px', fontWeight: 800, color: '#059669', textTransform: 'uppercase', marginBottom: '6px' }}>
                   Hành Trình Đặt Chỗ
                 </div>
-                <div style={{ fontSize: '15px', fontWeight: 800, color: '#081f13', marginBottom: '6px' }}>
+                <div style={{ fontSize: '15px', fontWeight: 800, color: '#224a49', marginBottom: '6px' }}>
                   {selectedDetailItem.tourTitle || selectedDetailItem.tour || 'Retreat Tour'}
                 </div>
                 <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(160px, 1fr))', gap: '10px', fontSize: '12.5px' }}>

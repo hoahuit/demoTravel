@@ -47,10 +47,10 @@ export default function KhongTheBoLoSection({ onOpenBooking, onNavigate }: Khong
     <section
       id="khong-the-bo-lo"
       style={{
-        background: '#e5efe8',
+        background: '#fff5e3',
         padding: '120px 0 130px',
-        color: '#10201B',
-        fontFamily: "'Work Sans', 'Plus Jakarta Sans', sans-serif",
+        color: '#224a49',
+        fontFamily: "'Work Sans', 'Source Sans 3', 'Source Sans Pro', sans-serif",
         width: '100%',
         overflow: 'hidden',
         borderTop: '1px solid rgba(16, 32, 27, 0.08)'
@@ -92,22 +92,22 @@ export default function KhongTheBoLoSection({ onOpenBooking, onNavigate }: Khong
           font-weight: 700;
           letter-spacing: 0.16em;
           text-transform: uppercase;
-          color: '#10201B';
+          color: '#224a49';
           text-decoration: none;
-          border-bottom: 1.5px solid #10201B;
+          border-bottom: 1.5px solid #224a49;
           padding-bottom: 4px;
           transition: all 0.25s ease;
           margin-top: auto;
         }
         .ktbl-editorial-card:hover .ktbl-editorial-link {
-          color: #006d36;
-          border-bottom-color: #006d36;
+          color: #224a49;
+          border-bottom-color: #224a49;
         }
         .ktbl-editorial-btn-more {
           padding: 14px 38px;
-          border: 1.5px solid #10201B;
+          border: 1.5px solid #224a49;
           background: transparent;
-          color: #10201B;
+          color: #224a49;
           font-family: 'Work Sans', sans-serif;
           font-weight: 700;
           font-size: 12px;
@@ -120,7 +120,7 @@ export default function KhongTheBoLoSection({ onOpenBooking, onNavigate }: Khong
           gap: 10px;
         }
         .ktbl-editorial-btn-more:hover {
-          background: #10201B;
+          background: #224a49;
           color: #ffffff;
           transform: translateY(-2px);
           box-shadow: 0 10px 24px rgba(16, 32, 27, 0.18);
@@ -161,7 +161,7 @@ export default function KhongTheBoLoSection({ onOpenBooking, onNavigate }: Khong
                   fontWeight: 700,
                   letterSpacing: '0.18em',
                   textTransform: 'uppercase',
-                  color: '#527059',
+                  color: '#425c5a',
                   display: 'block',
                   marginBottom: '10px'
                 }}
@@ -174,7 +174,7 @@ export default function KhongTheBoLoSection({ onOpenBooking, onNavigate }: Khong
                   fontWeight: 400,
                   fontSize: 'clamp(32px, 4vw, 48px)',
                   lineHeight: 1.15,
-                  color: '#10201B',
+                  color: '#224a49',
                   margin: 0
                 }}
               >
@@ -301,7 +301,7 @@ export default function KhongTheBoLoSection({ onOpenBooking, onNavigate }: Khong
                           fontWeight: 700,
                           letterSpacing: '0.14em',
                           textTransform: 'uppercase',
-                          color: '#527059'
+                          color: '#425c5a'
                         }}
                       >
                         {tour.city || 'Việt Nam'} • {tour.duration || 'Nghỉ Dưỡng'}
@@ -315,7 +315,7 @@ export default function KhongTheBoLoSection({ onOpenBooking, onNavigate }: Khong
                         fontSize: 'clamp(22px, 2.2vw, 28px)',
                         fontWeight: 400,
                         lineHeight: 1.25,
-                        color: '#10201B',
+                        color: '#224a49',
                         margin: '0 0 12px 0'
                       }}
                     >
@@ -345,7 +345,7 @@ export default function KhongTheBoLoSection({ onOpenBooking, onNavigate }: Khong
                             style={{
                               fontSize: '12px',
                               backgroundColor: '#d8e5dc',
-                              color: '#10201B',
+                              color: '#224a49',
                               padding: '4px 12px',
                               borderRadius: '4px',
                               fontWeight: 500
@@ -376,7 +376,7 @@ export default function KhongTheBoLoSection({ onOpenBooking, onNavigate }: Khong
                             fontSize: '10.5px',
                             textTransform: 'uppercase',
                             letterSpacing: '0.12em',
-                            color: '#527059',
+                            color: '#425c5a',
                             fontWeight: 700,
                             marginBottom: '2px'
                           }}
@@ -388,7 +388,7 @@ export default function KhongTheBoLoSection({ onOpenBooking, onNavigate }: Khong
                             fontFamily: "'Libre Caslon Text', Georgia, serif",
                             fontSize: '22px',
                             fontWeight: 700,
-                            color: '#10201B'
+                            color: '#224a49'
                           }}
                         >
                           {priceText}

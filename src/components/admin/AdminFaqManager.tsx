@@ -38,7 +38,7 @@ export default function AdminFaqManager({
               Hỏi Đáp & Trợ Giúp
             </span>
           </div>
-          <h1 style={{ fontFamily: "'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif", fontSize: '24px', margin: 0, color: '#0f172a', fontWeight: 700, letterSpacing: '-0.02em', lineHeight: 1.3 }}>
+          <h1 style={{ fontFamily: "'Source Sans 3', 'Source Sans Pro', -apple-system, BlinkMacSystemFont, sans-serif", fontSize: '24px', margin: 0, color: '#0f172a', fontWeight: 700, letterSpacing: '-0.02em', lineHeight: 1.3 }}>
             Câu Hỏi Thường Gặp FAQ ({filtered.length})
           </h1>
           <p style={{ margin: '4px 0 0 0', fontSize: '13.5px', color: '#64748b' }}>
@@ -123,7 +123,7 @@ export default function AdminFaqManager({
             <div key={item.id} style={{ backgroundColor: '#ffffff', borderRadius: '12px', padding: '20px', border: '1px solid rgba(6, 27, 14, 0.08)', display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start' }}>
               <div>
                 <span style={{ fontSize: '11px', fontWeight: 700, color: '#059669', textTransform: 'uppercase' }}>{item.category}</span>
-                <h3 style={{ fontSize: '16px', fontWeight: 700, color: '#081f13', margin: '4px 0 8px 0' }}>{item.question}</h3>
+                <h3 style={{ fontSize: '16px', fontWeight: 700, color: '#224a49', margin: '4px 0 8px 0' }}>{item.question}</h3>
                 <p style={{ fontSize: '14px', color: '#525a54', margin: 0 }}>{item.answer}</p>
               </div>
               <div style={{ display: 'flex', gap: '8px', minWidth: '110px', justifyContent: 'flex-end' }}>
@@ -132,7 +132,7 @@ export default function AdminFaqManager({
                   style={{
                     width: '50px',
                     height: '32px',
-                    backgroundColor: '#081f13',
+                    backgroundColor: '#224a49',
                     color: '#ffffff',
                     border: 'none',
                     borderRadius: '8px',

@@ -80,9 +80,9 @@ export default function SearchModal({ isOpen, onClose, onNavigate }: SearchModal
           maxWidth: '640px',
           background: '#ffffff',
           borderRadius: '24px',
-          boxShadow: '0 25px 50px -12px rgba(22, 48, 29, 0.4)',
+          boxShadow: '0 25px 50px -12px rgba(34, 74, 73, 0.4)',
           overflow: 'hidden',
-          border: '1px solid rgba(74, 124, 89, 0.2)'
+          border: '1px solid rgba(34, 74, 73, 0.2)'
         }}
         onClick={e => e.stopPropagation()}
       >
@@ -92,11 +92,11 @@ export default function SearchModal({ isOpen, onClose, onNavigate }: SearchModal
             display: 'flex',
             alignItems: 'center',
             padding: '20px 24px',
-            borderBottom: '1px solid rgba(74, 124, 89, 0.15)',
+            borderBottom: '1px solid rgba(34, 74, 73, 0.15)',
             gap: '12px'
           }}
         >
-          <Search size={22} color="#2d5a36" />
+          <Search size={22} color="#224a49" />
           <input
             type="text"
             placeholder="Tìm kiếm Retreat, Combo, hoặc điểm đến..."
@@ -108,7 +108,7 @@ export default function SearchModal({ isOpen, onClose, onNavigate }: SearchModal
               border: 'none',
               outline: 'none',
               fontSize: '1.1rem',
-              color: '#142619',
+              color: '#224a49',
               background: 'transparent'
             }}
           />
@@ -138,7 +138,7 @@ export default function SearchModal({ isOpen, onClose, onNavigate }: SearchModal
             style={{
               fontSize: '0.78rem',
               fontWeight: '700',
-              color: '#527059',
+              color: '#425c5a',
               textTransform: 'uppercase',
               letterSpacing: '0.08em',
               marginBottom: '16px',
@@ -147,7 +147,7 @@ export default function SearchModal({ isOpen, onClose, onNavigate }: SearchModal
               gap: '6px'
             }}
           >
-            <Sparkles size={14} color="#2d5a36" />{' '}
+            <Sparkles size={14} color="#224a49" />{' '}
             {query.trim() ? `Kết Quả Tìm Kiếm (${filteredTours.length})` : 'Gợi Ý Hành Trình Nổi Bật'}
           </div>
 
@@ -168,25 +168,25 @@ export default function SearchModal({ isOpen, onClose, onNavigate }: SearchModal
                   padding: '14px 18px',
                   borderRadius: '16px',
                   cursor: 'pointer',
-                  background: 'rgba(74, 124, 89, 0.04)',
+                  background: 'rgba(34, 74, 73, 0.04)',
                   transition: 'all 0.2s ease',
                   border: '1px solid transparent'
                 }}
                 onMouseEnter={e => {
-                  e.currentTarget.style.background = 'rgba(74, 124, 89, 0.1)';
-                  e.currentTarget.style.borderColor = 'rgba(74, 124, 89, 0.2)';
+                  e.currentTarget.style.background = 'rgba(34, 74, 73, 0.1)';
+                  e.currentTarget.style.borderColor = 'rgba(34, 74, 73, 0.2)';
                 }}
                 onMouseLeave={e => {
-                  e.currentTarget.style.background = 'rgba(74, 124, 89, 0.04)';
+                  e.currentTarget.style.background = 'rgba(34, 74, 73, 0.04)';
                   e.currentTarget.style.borderColor = 'transparent';
                 }}
               >
                 <div>
-                  <div style={{ fontSize: '0.95rem', fontWeight: '700', color: '#142619' }}>
+                  <div style={{ fontSize: '0.95rem', fontWeight: '700', color: '#224a49' }}>
                     {tour.title}
                   </div>
-                  <div style={{ fontSize: '0.78rem', color: '#527059', marginTop: '2px', display: 'flex', alignItems: 'center', gap: '6px' }}>
-                    <MapPin size={12} color="#2d5a36" />
+                  <div style={{ fontSize: '0.78rem', color: '#425c5a', marginTop: '2px', display: 'flex', alignItems: 'center', gap: '6px' }}>
+                    <MapPin size={12} color="#224a49" />
                     <span>{tour.city} • {tour.duration || '3 Ngày 2 Đêm'}</span>
                   </div>
                 </div>
@@ -196,15 +196,15 @@ export default function SearchModal({ isOpen, onClose, onNavigate }: SearchModal
                     style={{
                       fontSize: '0.75rem',
                       fontWeight: '700',
-                      color: '#2d5a36',
-                      background: 'rgba(45, 90, 54, 0.1)',
+                      color: '#224a49',
+                      background: 'rgba(34, 74, 73, 0.1)',
                       padding: '4px 10px',
                       borderRadius: '20px'
                     }}
                   >
                     {tour.price ? `${tour.price.toLocaleString('vi-VN')} ₫` : 'Liên hệ'}
                   </span>
-                  <ArrowRight size={16} color="#527059" />
+                  <ArrowRight size={16} color="#425c5a" />
                 </div>
               </div>
             ))}

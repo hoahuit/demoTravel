@@ -6,10 +6,10 @@ import './Testimonials.css';
 
 
 const DEFAULT_TESTIMONIALS = [
-  { name: "Trần Bích Ngọc", role: "Gia Đình Nhiều Thế Hệ", text: "Chuyến đi trọn vẹn niềm vui cho cả 3 thế hệ gia đình tôi. Resort có không gian tĩnh lặng, đồ ăn hữu cơ tươi ngon và hỗ trợ xe nôi chu đáo.", color: "#1E4A3D" },
+  { name: "Trần Bích Ngọc", role: "Gia Đình Nhiều Thế Hệ", text: "Chuyến đi trọn vẹn niềm vui cho cả 3 thế hệ gia đình tôi. Resort có không gian tĩnh lặng, đồ ăn hữu cơ tươi ngon và hỗ trợ xe nôi chu đáo.", color: "#224a49" },
   { name: "Chị Telesia Phạm", role: "Gói Combo Gia Đình Phú Quốc", text: "4U Retreat lo từng chi tiết nhỏ nhất cho gia đình tôi. Mọi thủ tục nhanh chóng, tinh tế và riêng tư tuyệt đối.", color: "#B08A46" },
   { name: "Elena R.", role: "Du Khách Tự Túc (Solo Traveler)", text: "Tour trekking Sapa bản địa chân thực và rất an toàn cho nữ du khách đi một mình. Rất tiến cử 4U Retreat cho các bạn du lịch tự túc!", color: "#2E86AB" },
-  { name: "Hassan Ali", role: "Khách Hàng Expat", text: "Trải nghiệm vượt xa mong đợi của khách nước ngoài như tôi. Mọi thủ tục nhanh chóng, tinh tế và riêng tư tuyệt đối.", color: "#0C2620" }
+  { name: "Hassan Ali", role: "Khách Hàng Expat", text: "Trải nghiệm vượt xa mong đợi của khách nước ngoài như tôi. Mọi thủ tục nhanh chóng, tinh tế và riêng tư tuyệt đối.", color: "#224a49" }
 ];
 
 export default function Testimonials() {
@@ -23,7 +23,7 @@ export default function Testimonials() {
           name: item.name || 'Khách hàng 4U',
           role: item.role || item.occupation || 'Hành khách Retreat',
           text: item.text || item.comment || 'Dịch vụ vô cùng tuyệt vời!',
-          color: item.color || '#1E4A3D'
+          color: item.color || '#224a49'
         }));
         setList(mapped);
       }
@@ -36,7 +36,7 @@ export default function Testimonials() {
       name: item?.name || 'Khách Hàng 4U',
       role: item?.role || item?.occupation || 'Thành Viên Retreat',
       text: item?.text || item?.comment || 'Trải nghiệm vô cùng tuyệt vời!',
-      color: item?.color || '#1E4A3D',
+      color: item?.color || '#224a49',
     }));
   }, [list]);
 
@@ -133,9 +133,9 @@ export default function Testimonials() {
     <section
       id="testimonials"
       style={{
-        background: '#e5efe8',
-        fontFamily: "'Plus Jakarta Sans', sans-serif",
-        color: '#10201B',
+        background: '#fff5e3',
+        fontFamily: "'Source Sans 3', 'Source Sans Pro', sans-serif",
+        color: '#224a49',
         padding: '90px 0 100px 0',
         overflowX: 'hidden',
         position: 'relative'
@@ -154,11 +154,11 @@ export default function Testimonials() {
               fontSize: 'clamp(28px, 4vw, 42px)',
               lineHeight: 1.15,
               marginBottom: '18px',
-              color: '#10201B',
+              color: '#224a49',
               letterSpacing: '-0.01em'
             }}
           >
-            Khách hàng nói gì về <span style={{ color: '#2D5A36', fontWeight: 700, fontStyle: 'italic' }}><br></br> 4U Retreats</span>?
+            Khách hàng nói gì về <span style={{ color: '#224a49', fontWeight: 700, fontStyle: 'italic' }}><br></br> 4U Retreats</span>?
           </h2>
           <p style={{ fontSize: '13.5px', color: 'rgba(16,32,27,0.6)', lineHeight: 1.6, margin: 0 }}>
             Lắng nghe cảm nhận thực tế từ các gia đình, doanh nghiệp & khách du lịch sau chuyến đi.

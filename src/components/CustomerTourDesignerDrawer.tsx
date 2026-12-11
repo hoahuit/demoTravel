@@ -228,7 +228,7 @@ export default function CustomerTourDesignerDrawer({
         zIndex: 9999999,
         display: 'flex',
         justifyContent: 'flex-end',
-        backgroundColor: 'rgba(8, 31, 19, 0.65)',
+        backgroundColor: 'rgba(34, 74, 73, 0.65)',
         backdropFilter: 'blur(8px)',
         WebkitBackdropFilter: 'blur(8px)',
         transition: 'background-color 0.3s ease'
@@ -276,7 +276,7 @@ export default function CustomerTourDesignerDrawer({
           gap: 6px;
           font-size: 12.5px;
           font-weight: 700;
-          color: #10201B;
+          color: #224a49;
           text-transform: uppercase;
           letter-spacing: 0.05em;
           margin-bottom: 7px;
@@ -286,7 +286,7 @@ export default function CustomerTourDesignerDrawer({
           border: 1px solid rgba(16, 32, 27, 0.08);
           border-radius: 16px;
           padding: 24px;
-          box-shadow: 0 2px 10px rgba(8, 31, 19, 0.03);
+          box-shadow: 0 2px 10px rgba(34, 74, 73, 0.03);
           box-sizing: border-box;
         }
         .luxury-tag-button {
@@ -321,10 +321,10 @@ export default function CustomerTourDesignerDrawer({
           maxWidth: '780px',
           height: '100vh',
           backgroundColor: '#f8faf9',
-          color: '#10201B',
+          color: '#224a49',
           display: 'flex',
           flexDirection: 'column',
-          boxShadow: '-12px 0 50px rgba(8, 31, 19, 0.25)',
+          boxShadow: '-12px 0 50px rgba(34, 74, 73, 0.25)',
           position: 'relative',
           boxSizing: 'border-box',
           overflow: 'hidden'
@@ -370,7 +370,7 @@ export default function CustomerTourDesignerDrawer({
                 fontFamily: "'Playfair Display', Georgia, serif",
                 fontSize: 'clamp(22px, 2.8vw, 26px)',
                 fontWeight: 700,
-                color: '#081f13',
+                color: '#224a49',
                 margin: 0,
                 letterSpacing: '-0.02em',
                 lineHeight: 1.2
@@ -470,7 +470,7 @@ export default function CustomerTourDesignerDrawer({
                   fontFamily: "'Playfair Display', Georgia, serif",
                   fontSize: '26px',
                   fontWeight: 700,
-                  color: '#081f13',
+                  color: '#224a49',
                   margin: '0 0 16px 0',
                   lineHeight: 1.3
                 }}
@@ -521,7 +521,7 @@ export default function CustomerTourDesignerDrawer({
                 type="button"
                 onClick={resetAndClose}
                 style={{
-                  backgroundColor: '#081f13',
+                  backgroundColor: '#224a49',
                   color: '#ffffff',
                   border: 'none',
                   borderRadius: '999px',
@@ -532,7 +532,7 @@ export default function CustomerTourDesignerDrawer({
                   display: 'inline-flex',
                   alignItems: 'center',
                   gap: '8px',
-                  boxShadow: '0 6px 20px rgba(8, 31, 19, 0.25)',
+                  boxShadow: '0 6px 20px rgba(34, 74, 73, 0.25)',
                   transition: 'all 0.2s ease'
                 }}
               >
@@ -729,7 +729,7 @@ export default function CustomerTourDesignerDrawer({
                 <div className="luxury-card-section" style={{ backgroundColor: '#ffffff' }}>
                   <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '18px', flexWrap: 'wrap', gap: '10px' }}>
                     <div>
-                      <h4 style={{ margin: 0, fontSize: '15px', color: '#081f13', fontWeight: 800 }}>
+                      <h4 style={{ margin: 0, fontSize: '15px', color: '#224a49', fontWeight: 800 }}>
                         Lịch Trình Chi Tiết Từng Ngày
                       </h4>
                       <p style={{ margin: '2px 0 0 0', fontSize: '12.5px', color: '#64748b' }}>
@@ -785,7 +785,7 @@ export default function CustomerTourDesignerDrawer({
                           <div style={{ display: 'flex', alignItems: 'center', gap: '10px', flex: 1 }}>
                             <span
                               style={{
-                                backgroundColor: '#10201B',
+                                backgroundColor: '#224a49',
                                 color: '#ffffff',
                                 fontSize: '11px',
                                 fontWeight: 800,
@@ -866,7 +866,7 @@ export default function CustomerTourDesignerDrawer({
                 <div className="luxury-card-section">
                   <div style={{ display: 'flex', alignItems: 'center', gap: '8px', marginBottom: '14px' }}>
                     <ShieldCheck size={18} color="#059669" />
-                    <h4 style={{ margin: 0, fontSize: '14.5px', color: '#081f13', fontWeight: 800 }}>
+                    <h4 style={{ margin: 0, fontSize: '14.5px', color: '#224a49', fontWeight: 800 }}>
                       Thông Tin Người Đặt Chuyến Đi *
                     </h4>
                   </div>
@@ -978,7 +978,7 @@ export default function CustomerTourDesignerDrawer({
                 form="customer-tour-designer-drawer-form"
                 disabled={loading}
                 style={{
-                  backgroundColor: '#081f13',
+                  backgroundColor: '#224a49',
                   color: '#ffffff',
                   border: 'none',
                   borderRadius: '10px',
@@ -989,7 +989,7 @@ export default function CustomerTourDesignerDrawer({
                   display: 'inline-flex',
                   alignItems: 'center',
                   gap: '8px',
-                  boxShadow: '0 4px 14px rgba(8, 31, 19, 0.25)',
+                  boxShadow: '0 4px 14px rgba(34, 74, 73, 0.25)',
                   opacity: loading ? 0.7 : 1,
                   transition: 'all 0.2s ease'
                 }}

@@ -213,9 +213,12 @@ export default function ElegantCarousel({ slides = defaultSlides }: ElegantCarou
             className={`carousel-image-frame ${isTransitioning ? 'transitioning' : 'visible'}`}
           >
             <img
-              src={currentSlide.imageUrl}
+              src={currentSlide.imageUrl || '/images/retro/retro_hero_saigon.jpg'}
               alt={currentSlide.title}
               className="carousel-image"
+              onError={(e) => {
+                (e.currentTarget as HTMLImageElement).src = '/images/retro/retro_hero_saigon.jpg';
+              }}
             />
           </div>
 

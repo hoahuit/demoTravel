@@ -89,7 +89,7 @@ export default function InfiniteSlider() {
           alignItems: 'center',
           gap: '8px'
         }}>
-          <ShieldCheck size={16} color="#2d5a36" /> ĐỐI TÁC DOANH NGHIỆP & THƯƠNG HIỆU ĐỒNG HÀNH
+          <ShieldCheck size={16} color="#224a49" /> ĐỐI TÁC DOANH NGHIỆP & THƯƠNG HIỆU ĐỒNG HÀNH
         </div>
       </div>
 

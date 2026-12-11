@@ -8,15 +8,15 @@
   width: 100%;
   position: relative;
   overflow: hidden;
-  background-color: #081e12;
-  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  background-color: #5b0e5d;
+  font-family: var(--font-main, 'Source Sans 3', sans-serif);
 }
 
 .footer-inner-card {
-  background: linear-gradient(180deg, #092315 0%, #05140b 100%);
+  background: #5b0e5d;
   padding: 60px 5vw 36px;
-  border-top: 1px solid rgba(74, 124, 89, 0.25);
-  color: #e5ebe6;
+  border-top: 1px solid rgba(255, 245, 227, 0.2);
+  color: #fff5e3;
 }
 
 .footer-container {
@@ -62,7 +62,7 @@
 .footer-company-name {
   font-size: 15px;
   font-weight: 700;
-  color: #ffffff;
+  color: #fff5e3;
   line-height: 1.45;
   letter-spacing: 0.01em;
 }
@@ -82,7 +82,7 @@
   gap: 10px;
   font-size: 14.5px;
   line-height: 1.5;
-  color: rgba(229, 235, 230, 0.9);
+  color: #fff5e3;
 }
 
 .footer-contact-icon-box {
@@ -91,7 +91,7 @@
   justify-content: center;
   width: 20px;
   height: 20px;
-  color: #4ade80;
+  color: #fff5e3;
   flex-shrink: 0;
   margin-top: 1px;
 }
@@ -103,29 +103,29 @@
 }
 
 .footer-contact-link {
-  color: rgba(229, 235, 230, 0.95);
+  color: #fff5e3;
   text-decoration: none;
   transition: color 0.2s ease;
   word-break: break-all;
 }
 
 .footer-contact-link:hover {
-  color: #4ade80;
+  color: #fff5e3;
   text-decoration: underline;
 }
 
 .footer-hotline-bold {
   font-weight: 700;
-  color: #ffffff;
+  color: #fff5e3;
   letter-spacing: 0.02em;
 }
 
 .footer-contact-text {
-  color: rgba(229, 235, 230, 0.9);
+  color: #fff5e3;
 }
 
 .footer-tax-code {
-  color: #ffffff;
+  color: #fff5e3;
   font-weight: 700;
 }
 
@@ -152,11 +152,11 @@
 }
 
 .footer-social-btn:hover {
-  background: #4ade80;
-  border-color: #4ade80;
+  background: #b95c3e;
+  border-color: #b95c3e;
   color: #061c0e;
   transform: translateY(-2px);
-  box-shadow: 0 4px 12px rgba(74, 222, 128, 0.3);
+  box-shadow: 0 4px 12px rgba(185, 92, 62, 0.3);
 }
 
 .footer-social-icon {
@@ -171,11 +171,11 @@
 }
 
 .footer-col-title-link {
-  font-size: 19px;
-  font-weight: 800;
-  color: #facc15; /* Gold / Yellow highlight matching reference screenshot */
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
+  font-size: 20px;
+  font-weight: 600;
+  color: #fff5e3;
+  text-transform: none;
+  letter-spacing: 0.01em;
   text-decoration: none;
   display: inline-block;
   margin-bottom: 22px;
@@ -183,7 +183,7 @@
 }
 
 .footer-col-title-link:hover {
-  color: #fef08a;
+  color: #fff5e3;
   transform: translateX(2px);
 }
 
@@ -201,9 +201,9 @@
 }
 
 .footer-product-link {
-  font-size: 15px;
-  font-weight: 500;
-  color: #ffffff;
+  font-size: 18px;
+  font-weight: 400;
+  color: #fff5e3;
   text-decoration: none;
   display: inline-block;
   transition: all 0.2s ease;
@@ -211,9 +211,8 @@
 }
 
 .footer-product-link:hover {
-  color: #4ade80;
+  color: #fff5e3;
   transform: translateX(4px);
-  text-shadow: 0 0 12px rgba(74, 222, 128, 0.25);
 }
 
 /* --- COLUMN 3: FANPAGE CARD --- */
@@ -233,7 +232,7 @@
 }
 
 .footer-fanpage-card:hover {
-  border-color: rgba(74, 222, 128, 0.35);
+  border-color: rgba(185, 92, 62, 0.35);
 }
 
 .footer-fanpage-header {
@@ -279,7 +278,7 @@
 }
 
 .footer-fanpage-visit-btn:hover {
-  background: #4ade80;
+  background: #b95c3e;
   color: #061c0e;
 }
 
@@ -334,7 +333,7 @@
 /* --- DIVIDER --- */
 .footer-divider {
   border: none;
-  border-top: 1px solid rgba(74, 124, 89, 0.22);
+  border-top: 1px solid rgba(34, 74, 73, 0.22);
   margin: 16px 0 24px;
   width: 100%;
 }

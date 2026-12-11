@@ -116,7 +116,7 @@ export default function AdminConsultationsManager({
               Lịch Hẹn Gọi Tư Vấn
             </span>
           </div>
-          <h1 style={{ fontFamily: "'Plus Jakarta Sans', sans-serif", fontSize: '24px', margin: 0, color: '#0f172a', fontWeight: 700, letterSpacing: '-0.02em', lineHeight: 1.3 }}>
+          <h1 style={{ fontFamily: "'Source Sans 3', 'Source Sans Pro', sans-serif", fontSize: '24px', margin: 0, color: '#0f172a', fontWeight: 700, letterSpacing: '-0.02em', lineHeight: 1.3 }}>
             Quản Lý Lịch Hẹn Tư Vấn Tour
           </h1>
           <p style={{ margin: '4px 0 0 0', fontSize: '13.5px', color: '#64748b' }}>
@@ -164,7 +164,7 @@ export default function AdminConsultationsManager({
           <div style={{ fontSize: '12px', fontWeight: 700, color: '#64748b', textTransform: 'uppercase', marginBottom: '6px' }}>
             Tổng Lịch Hẹn
           </div>
-          <div style={{ fontSize: '26px', fontWeight: 800, color: '#081f13' }}>
+          <div style={{ fontSize: '26px', fontWeight: 800, color: '#224a49' }}>
             {metrics.total}
           </div>
           <div style={{ fontSize: '11.5px', color: '#94a3b8', marginTop: '4px' }}>Cuộc hẹn từ website</div>
@@ -258,7 +258,7 @@ export default function AdminConsultationsManager({
             description="Chưa có khách hàng đăng ký hoặc không có dữ liệu phù hợp với bộ lọc hiện tại."
           />
         ) : (
-          <table style={{ width: '100%', borderCollapse: 'collapse', fontFamily: "'Plus Jakarta Sans', sans-serif" }}>
+          <table style={{ width: '100%', borderCollapse: 'collapse', fontFamily: "'Source Sans 3', 'Source Sans Pro', sans-serif" }}>
             <thead>
               <tr style={{ background: '#f8fafc', borderBottom: '1px solid #e5e7eb' }}>
                 <th style={{ padding: '14px 20px', textAlign: 'left', fontSize: '12px', fontWeight: 800, color: '#4b5563', textTransform: 'uppercase', letterSpacing: '0.05em' }}>
@@ -318,7 +318,7 @@ export default function AdminConsultationsManager({
                           title="Sao chép SĐT"
                           style={{ background: 'none', border: 'none', padding: '2px', cursor: 'pointer', color: '#94a3b8' }}
                         >
-                          {copiedKey === `phone-${item.id || idx}` ? <Check size={12} color="#16a34a" /> : <Copy size={12} />}
+                          {copiedKey === `phone-${item.id || idx}` ? <Check size={12} color="#b95c3e" /> : <Copy size={12} />}
                         </button>
                       </div>
                       {custEmail ? (
@@ -339,7 +339,7 @@ export default function AdminConsultationsManager({
                             title="Sao chép Email"
                             style={{ background: 'none', border: 'none', padding: '2px', cursor: 'pointer', color: '#94a3b8', flexShrink: 0 }}
                           >
-                            {copiedKey === `email-${item.id || idx}` ? <Check size={12} color="#16a34a" /> : <Copy size={12} />}
+                            {copiedKey === `email-${item.id || idx}` ? <Check size={12} color="#b95c3e" /> : <Copy size={12} />}
                           </button>
                         </div>
                       ) : (
@@ -517,7 +517,7 @@ export default function AdminConsultationsManager({
                         title="Sao chép Email"
                         style={{ background: 'none', border: 'none', padding: '2px', cursor: 'pointer', color: '#94a3b8' }}
                       >
-                        {copiedKey === 'modal-email' ? <Check size={12} color="#16a34a" /> : <Copy size={12} />}
+                        {copiedKey === 'modal-email' ? <Check size={12} color="#b95c3e" /> : <Copy size={12} />}
                       </button>
                     </div>
                   )}

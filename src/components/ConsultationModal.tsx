@@ -278,24 +278,24 @@ export default function ConsultationModal({
               width: '54px',
               height: '54px',
               borderRadius: '50%',
-              background: '#1E4A3D',
+              background: '#224a49',
               color: '#ffffff',
               border: '2px solid rgba(255, 255, 255, 0.4)',
               cursor: 'pointer',
               display: 'flex',
               alignItems: 'center',
               justifyContent: 'center',
-              boxShadow: '0 10px 30px rgba(30, 74, 61, 0.4), 0 4px 12px rgba(0,0,0,0.15)',
+              boxShadow: '0 10px 30px rgba(34, 74, 73, 0.4), 0 4px 12px rgba(0,0,0,0.15)',
               transition: 'all 0.3s cubic-bezier(.22,.61,.36,1)',
               position: 'relative'
             }}
             onMouseEnter={(e) => {
               e.currentTarget.style.transform = 'scale(1.1)';
-              e.currentTarget.style.backgroundColor = '#10201B';
+              e.currentTarget.style.backgroundColor = '#224a49';
             }}
             onMouseLeave={(e) => {
               e.currentTarget.style.transform = 'scale(1)';
-              e.currentTarget.style.backgroundColor = '#1E4A3D';
+              e.currentTarget.style.backgroundColor = '#224a49';
             }}
           >
             <MessageCircle size={24} />
@@ -320,7 +320,7 @@ export default function ConsultationModal({
               height: '46px',
               borderRadius: '50%',
               background: 'rgba(229, 239, 232, 0.95)',
-              color: '#10201B',
+              color: '#224a49',
               border: '1px solid rgba(16, 32, 27, 0.2)',
               cursor: 'pointer',
               display: 'flex',
@@ -369,20 +369,20 @@ export default function ConsultationModal({
           <style>{`
             .consult-journey-input {
               border: none;
-              border-bottom: 1.5px solid #10201B;
+              border-bottom: 1.5px solid #224a49;
               background: transparent;
               border-radius: 0;
               padding: 8px 0;
               width: 100%;
-              color: #10201B;
-              font-family: 'Work Sans', 'Plus Jakarta Sans', sans-serif;
+              color: #224a49;
+              font-family: 'Work Sans', 'Source Sans 3', 'Source Sans Pro', sans-serif;
               font-size: 15px;
               outline: none;
               transition: border-color 0.2s ease;
               box-sizing: border-box;
             }
             .consult-journey-input:focus {
-              border-bottom-color: #006d36;
+              border-bottom-color: #224a49;
             }
             .consult-journey-label {
               display: block;
@@ -399,8 +399,8 @@ export default function ConsultationModal({
           {/* MODAL CONTAINER (Dynamic Width & Height for Custom Tour Designer) */}
           <div
             style={{
-              backgroundColor: '#e5efe8',
-              color: '#10201B',
+              backgroundColor: '#fff5e3',
+              color: '#224a49',
               width: '100%',
               maxWidth: activeTab === 'custom_tour' && enableCustomDesign ? '920px' : '680px',
               minWidth: activeTab === 'custom_tour' && enableCustomDesign ? 'min(920px, calc(100vw - 32px))' : 'min(680px, calc(100vw - 32px))',
@@ -412,7 +412,7 @@ export default function ConsultationModal({
               position: 'relative',
               borderRadius: '18px',
               border: '1px solid rgba(16, 32, 27, 0.12)',
-              fontFamily: "'Work Sans', 'Plus Jakarta Sans', sans-serif",
+              fontFamily: "'Work Sans', 'Source Sans 3', 'Source Sans Pro', sans-serif",
               margin: 'auto',
               boxSizing: 'border-box',
               overflow: 'hidden',
@@ -478,7 +478,7 @@ export default function ConsultationModal({
                         padding: '10px 14px',
                         borderRadius: '999px',
                         border: 'none',
-                        backgroundColor: activeTab === 'consultation' ? '#1E4A3D' : 'transparent',
+                        backgroundColor: activeTab === 'consultation' ? '#224a49' : 'transparent',
                         color: activeTab === 'consultation' ? '#ffffff' : '#405246',
                         fontSize: '13.5px',
                         fontWeight: 700,
@@ -504,7 +504,7 @@ export default function ConsultationModal({
                         padding: '10px 14px',
                         borderRadius: '999px',
                         border: 'none',
-                        backgroundColor: activeTab === 'custom_tour' ? '#1E4A3D' : 'transparent',
+                        backgroundColor: activeTab === 'custom_tour' ? '#224a49' : 'transparent',
                         color: activeTab === 'custom_tour' ? '#ffffff' : '#405246',
                         fontSize: '13.5px',
                         fontWeight: 700,
@@ -529,7 +529,7 @@ export default function ConsultationModal({
                         fontFamily: "'Libre Caslon Text', 'Playfair Display', Georgia, serif",
                         fontSize: 'clamp(22px, 2.6vw, 26px)',
                         fontWeight: 400,
-                        color: '#10201B',
+                        color: '#224a49',
                         margin: '0 0 4px 0',
                         lineHeight: 1.2
                       }}>
@@ -545,7 +545,7 @@ export default function ConsultationModal({
                         fontFamily: "'Libre Caslon Text', 'Playfair Display', Georgia, serif",
                         fontSize: 'clamp(22px, 2.6vw, 26px)',
                         fontWeight: 400,
-                        color: '#10201B',
+                        color: '#224a49',
                         margin: '0 0 4px 0',
                         lineHeight: 1.2
                       }}>
@@ -642,7 +642,7 @@ export default function ConsultationModal({
 
                     <div
                       style={{
-                        backgroundColor: '#e5efe8',
+                        backgroundColor: '#fff5e3',
                         borderTop: '1px solid rgba(16, 32, 27, 0.12)',
                         padding: '14px 32px',
                         display: 'flex',
@@ -657,7 +657,7 @@ export default function ConsultationModal({
                         type="submit"
                         disabled={loading}
                         style={{
-                          backgroundColor: '#1E4A3D',
+                          backgroundColor: '#224a49',
                           color: '#ffffff',
                           border: 'none',
                           padding: '12px 28px',
@@ -670,7 +670,7 @@ export default function ConsultationModal({
                           alignItems: 'center',
                           gap: '8px',
                           borderRadius: '6px',
-                          boxShadow: '0 8px 24px rgba(30, 74, 61, 0.3)',
+                          boxShadow: '0 8px 24px rgba(34, 74, 73, 0.3)',
                           transition: 'all 0.3s ease'
                         }}
                       >
@@ -792,7 +792,7 @@ export default function ConsultationModal({
 
                       <div
                         style={{
-                          backgroundColor: '#e5efe8',
+                          backgroundColor: '#fff5e3',
                           borderTop: '1px solid rgba(16, 32, 27, 0.12)',
                           padding: '14px 32px',
                           display: 'flex',
@@ -807,7 +807,7 @@ export default function ConsultationModal({
                           type="submit"
                           disabled={loading}
                           style={{
-                            backgroundColor: '#1E4A3D',
+                            backgroundColor: '#224a49',
                             color: '#ffffff',
                             border: 'none',
                             padding: '12px 28px',
@@ -820,7 +820,7 @@ export default function ConsultationModal({
                             alignItems: 'center',
                             gap: '8px',
                             borderRadius: '6px',
-                            boxShadow: '0 8px 24px rgba(30, 74, 61, 0.3)',
+                            boxShadow: '0 8px 24px rgba(34, 74, 73, 0.3)',
                             transition: 'all 0.3s ease'
                           }}
                         >
@@ -873,13 +873,13 @@ export default function ConsultationModal({
                     width: '60px',
                     height: '60px',
                     borderRadius: '50%',
-                    backgroundColor: '#1E4A3D',
+                    backgroundColor: '#224a49',
                     color: '#ffffff',
                     display: 'inline-flex',
                     alignItems: 'center',
                     justifyContent: 'center',
                     marginBottom: '16px',
-                    boxShadow: '0 10px 25px rgba(30,74,61,0.3)'
+                    boxShadow: '0 10px 25px rgba(34, 74, 73,0.3)'
                   }}
                 >
                   <CheckCircle2 size={32} />
@@ -890,7 +890,7 @@ export default function ConsultationModal({
                     fontFamily: "'Libre Caslon Text', 'Playfair Display', Georgia, serif",
                     fontSize: '28px',
                     fontWeight: 400,
-                    color: '#10201B',
+                    color: '#224a49',
                     margin: '0 0 10px 0'
                   }}
                 >
@@ -906,14 +906,14 @@ export default function ConsultationModal({
                     lineHeight: 1.6
                   }}
                 >
-                  Cảm ơn quý khách <strong style={{ color: '#10201B' }}>{activeTab === 'custom_tour' ? customData.name : formData.name}</strong>. Đội ngũ chuyên gia 4U Wellness Retreat sẽ liên hệ qua SĐT <strong style={{ color: '#10201B' }}>{activeTab === 'custom_tour' ? customData.phone : formData.phone}</strong> trong thời gian sớm nhất!
+                  Cảm ơn quý khách <strong style={{ color: '#224a49' }}>{activeTab === 'custom_tour' ? customData.name : formData.name}</strong>. Đội ngũ chuyên gia 4U Wellness Retreat sẽ liên hệ qua SĐT <strong style={{ color: '#224a49' }}>{activeTab === 'custom_tour' ? customData.phone : formData.phone}</strong> trong thời gian sớm nhất!
                 </p>
 
                 <button
                   type="button"
                   onClick={resetAndClose}
                   style={{
-                    backgroundColor: '#1E4A3D',
+                    backgroundColor: '#224a49',
                     color: '#ffffff',
                     border: 'none',
                     padding: '12px 28px',

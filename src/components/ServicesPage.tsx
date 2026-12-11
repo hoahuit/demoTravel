@@ -31,10 +31,10 @@ export default function ServicesPage({ onOpenBooking }: ServicesPageProps) {
         />
         <div style={{ position: 'absolute', inset: 0, background: 'linear-gradient(180deg, rgba(0,0,0,0.3) 0%, rgba(0,0,0,0.7) 100%)' }} />
         <div style={{ position: 'relative', zIndex: 2, textAlign: 'center', maxWidth: '800px', padding: '0 20px' }}>
-          <span style={{ display: 'inline-block', background: 'rgba(52, 211, 153, 0.2)', border: '1px solid rgba(52, 211, 153, 0.4)', backdropFilter: 'blur(8px)', color: '#4ade80', fontSize: '12px', fontWeight: 800, letterSpacing: '0.15em', padding: '6px 18px', borderRadius: '999px', textTransform: 'uppercase', marginBottom: '16px' }}>
+          <span style={{ display: 'inline-block', background: 'rgba(52, 211, 153, 0.2)', border: '1px solid rgba(52, 211, 153, 0.4)', backdropFilter: 'blur(8px)', color: '#b95c3e', fontSize: '12px', fontWeight: 800, letterSpacing: '0.15em', padding: '6px 18px', borderRadius: '999px', textTransform: 'uppercase', marginBottom: '16px' }}>
             LUXURY SERVICES • ĐẲNG CẤP THƯỢNG LƯU
           </span>
-          <h1 style={{ fontSize: 'clamp(32px, 4.5vw, 56px)', fontWeight: 800, margin: '0 0 16px 0', fontFamily: "'Plus Jakarta Sans', sans-serif" }}>
+          <h1 style={{ fontSize: 'clamp(32px, 4.5vw, 56px)', fontWeight: 800, margin: '0 0 16px 0', fontFamily: "'Source Sans 3', 'Source Sans Pro', sans-serif" }}>
             Dịch Vụ Lữ Hành & Chăm Sóc VIP
           </h1>
           <p style={{ fontSize: 'clamp(16px, 1.8vw, 20px)', opacity: 0.92, margin: 0 }}>
@@ -70,7 +70,7 @@ export default function ServicesPage({ onOpenBooking }: ServicesPageProps) {
 
             </div>
             <div style={{ order: index % 2 === 0 ? 2 : 1 }}>
-              <span style={{ color: '#006d36', fontSize: '13px', fontWeight: 800, letterSpacing: '0.1em', textTransform: 'uppercase' }}>
+              <span style={{ color: '#224a49', fontSize: '13px', fontWeight: 800, letterSpacing: '0.1em', textTransform: 'uppercase' }}>
                 4U VIP SERVICE
               </span>
               <h2 style={{ fontSize: '28px', fontWeight: 800, color: '#0f172a', margin: '8px 0 16px 0', lineHeight: 1.25 }}>
@@ -82,14 +82,14 @@ export default function ServicesPage({ onOpenBooking }: ServicesPageProps) {
               <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '12px', marginBottom: '28px' }}>
                 {service.features.map((feat, fIdx) => (
                   <div key={fIdx} style={{ display: 'flex', alignItems: 'center', gap: '8px', fontSize: '13px', color: '#334155', fontWeight: 600 }}>
-                    <CheckCircle2 size={16} style={{ color: '#006d36', flexShrink: 0 }} />
+                    <CheckCircle2 size={16} style={{ color: '#224a49', flexShrink: 0 }} />
                     <span>{feat}</span>
                   </div>
                 ))}
               </div>
               <button
                 onClick={onOpenBooking}
-                style={{ background: '#006d36', color: '#fff', border: 'none', padding: '14px 28px', borderRadius: '999px', fontWeight: 700, fontSize: '14px', cursor: 'pointer', display: 'inline-flex', alignItems: 'center', gap: '10px' }}
+                style={{ background: '#224a49', color: '#fff', border: 'none', padding: '14px 28px', borderRadius: '999px', fontWeight: 700, fontSize: '14px', cursor: 'pointer', display: 'inline-flex', alignItems: 'center', gap: '10px' }}
               >
                 <span>Tư Vấn & Đăng Ký Dịch Vụ</span>
                 <ArrowRight size={16} />

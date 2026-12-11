@@ -90,16 +90,16 @@ export default function CreateCustomTourModal({
         <div
           style={{
             backgroundColor: '#f8faf9',
-            color: '#10201B',
+            color: '#224a49',
             width: '100%',
             maxWidth: '920px',
             maxHeight: 'min(900px, calc(100vh - 40px))',
             overflowY: 'auto',
-            boxShadow: '0 25px 80px rgba(8, 31, 19, 0.45)',
+            boxShadow: '0 25px 80px rgba(34, 74, 73, 0.45)',
             position: 'relative',
             borderRadius: '18px',
             border: '1px solid rgba(16, 32, 27, 0.12)',
-            fontFamily: "'Work Sans', 'Plus Jakarta Sans', sans-serif",
+            fontFamily: "'Work Sans', 'Source Sans 3', 'Source Sans Pro', sans-serif",
             margin: 'auto',
             padding: '28px 32px 32px 32px',
             boxSizing: 'border-box'
@@ -112,7 +112,7 @@ export default function CreateCustomTourModal({
               <span style={{ fontSize: '11px', fontWeight: 800, color: '#059669', letterSpacing: '0.12em', textTransform: 'uppercase' }}>
                 4U RETREAT • TAILOR-MADE STUDIO
               </span>
-              <h2 style={{ fontFamily: "'Playfair Display', Georgia, serif", fontSize: '24px', fontWeight: 700, color: '#081f13', margin: '4px 0 0 0' }}>
+              <h2 style={{ fontFamily: "'Playfair Display', Georgia, serif", fontSize: '24px', fontWeight: 700, color: '#224a49', margin: '4px 0 0 0' }}>
                 Thiết Kế Chuyến Đi Độc Bản Riêng Bạn
               </h2>
             </div>
@@ -241,20 +241,20 @@ export default function CreateCustomTourModal({
       <style>{`
         .custom-tour-input {
           border: none;
-          border-bottom: 1.5px solid #10201B;
+          border-bottom: 1.5px solid #224a49;
           background: transparent;
           border-radius: 0;
           padding: 8px 0;
           width: 100%;
-          color: #10201B;
-          font-family: 'Work Sans', 'Plus Jakarta Sans', sans-serif;
+          color: #224a49;
+          font-family: 'Work Sans', 'Source Sans 3', 'Source Sans Pro', sans-serif;
           font-size: 15px;
           outline: none;
           transition: border-color 0.2s ease;
           box-sizing: border-box;
         }
         .custom-tour-input:focus {
-          border-bottom-color: #006d36;
+          border-bottom-color: #224a49;
         }
         .custom-tour-label {
           display: block;
@@ -271,8 +271,8 @@ export default function CreateCustomTourModal({
       {/* MODAL CONTAINER - MATCHING "ĐĂNG KÝ NHẬN TƯ VẤN 1:1" */}
       <div
         style={{
-          backgroundColor: '#e5efe8',
-          color: '#10201B',
+          backgroundColor: '#fff5e3',
+          color: '#224a49',
           width: '100%',
           maxWidth: '680px',
           maxHeight: 'calc(100vh - 80px)',
@@ -281,7 +281,7 @@ export default function CreateCustomTourModal({
           position: 'relative',
           borderRadius: '16px',
           border: '1px solid rgba(16, 32, 27, 0.12)',
-          fontFamily: "'Work Sans', 'Plus Jakarta Sans', sans-serif",
+          fontFamily: "'Work Sans', 'Source Sans 3', 'Source Sans Pro', sans-serif",
           margin: 'auto'
         }}
         onClick={(e) => e.stopPropagation()}
@@ -310,7 +310,7 @@ export default function CreateCustomTourModal({
           onMouseEnter={e => e.currentTarget.style.transform = 'scale(1.08)'}
           onMouseLeave={e => e.currentTarget.style.transform = 'scale(1)'}
         >
-          <X size={18} color="#10201B" />
+          <X size={18} color="#224a49" />
         </button>
 
         {!submitted ? (
@@ -323,7 +323,7 @@ export default function CreateCustomTourModal({
                   fontWeight: 700,
                   letterSpacing: '0.18em',
                   textTransform: 'uppercase',
-                  color: '#527059',
+                  color: '#425c5a',
                   display: 'block',
                   marginBottom: '6px'
                 }}
@@ -336,7 +336,7 @@ export default function CreateCustomTourModal({
                   fontFamily: "'Libre Caslon Text', 'Playfair Display', Georgia, serif",
                   fontSize: 'clamp(28px, 3.5vw, 36px)',
                   fontWeight: 400,
-                  color: '#10201B',
+                  color: '#224a49',
                   margin: '0 0 8px 0',
                   lineHeight: 1.15
                 }}
@@ -469,7 +469,7 @@ export default function CreateCustomTourModal({
                 position: 'sticky',
                 bottom: 0,
                 zIndex: 20,
-                backgroundColor: '#e5efe8',
+                backgroundColor: '#fff5e3',
                 borderTop: '1px solid rgba(16, 32, 27, 0.12)',
                 padding: '20px 40px',
                 display: 'flex',
@@ -481,7 +481,7 @@ export default function CreateCustomTourModal({
                 type="submit"
                 disabled={loading}
                 style={{
-                  backgroundColor: '#1E4A3D',
+                  backgroundColor: '#224a49',
                   color: '#ffffff',
                   border: 'none',
                   padding: '14px 32px',
@@ -494,11 +494,11 @@ export default function CreateCustomTourModal({
                   alignItems: 'center',
                   gap: '10px',
                   borderRadius: '6px',
-                  boxShadow: '0 8px 24px rgba(30, 74, 61, 0.3)',
+                  boxShadow: '0 8px 24px rgba(34, 74, 73, 0.3)',
                   transition: 'all 0.3s ease'
                 }}
-                onMouseEnter={e => !loading && (e.currentTarget.style.backgroundColor = '#10201B')}
-                onMouseLeave={e => !loading && (e.currentTarget.style.backgroundColor = '#1E4A3D')}
+                onMouseEnter={e => !loading && (e.currentTarget.style.backgroundColor = '#224a49')}
+                onMouseLeave={e => !loading && (e.currentTarget.style.backgroundColor = '#224a49')}
               >
                 <span>{loading ? 'Đang Gửi Yêu Cầu...' : 'Gửi Yêu Cầu Thiết Kế Lịch Trình'}</span>
                 <ArrowRight size={16} />
@@ -513,13 +513,13 @@ export default function CreateCustomTourModal({
                 width: '64px',
                 height: '64px',
                 borderRadius: '50%',
-                backgroundColor: '#1E4A3D',
+                backgroundColor: '#224a49',
                 color: '#ffffff',
                 display: 'inline-flex',
                 alignItems: 'center',
                 justifyContent: 'center',
                 marginBottom: '18px',
-                boxShadow: '0 10px 25px rgba(30,74,61,0.3)'
+                boxShadow: '0 10px 25px rgba(34, 74, 73,0.3)'
               }}
             >
               <CheckCircle2 size={36} />
@@ -530,7 +530,7 @@ export default function CreateCustomTourModal({
                 fontFamily: "'Libre Caslon Text', 'Playfair Display', Georgia, serif",
                 fontSize: '30px',
                 fontWeight: 400,
-                color: '#10201B',
+                color: '#224a49',
                 margin: '0 0 12px 0'
               }}
             >
@@ -547,13 +547,13 @@ export default function CreateCustomTourModal({
               }}
             >
               Cảm ơn Quý khách <strong>{formData.name}</strong>. Chuyên gia thiết kế hành trình 4U sẽ liên hệ qua số điện thoại{' '}
-              <strong style={{ color: '#1E4A3D' }}>{formData.phone}</strong> trong vòng 30 phút để gửi phác thảo lịch trình và tư vấn chi tiết.
+              <strong style={{ color: '#224a49' }}>{formData.phone}</strong> trong vòng 30 phút để gửi phác thảo lịch trình và tư vấn chi tiết.
             </p>
 
             <button
               onClick={resetAndClose}
               style={{
-                backgroundColor: '#1E4A3D',
+                backgroundColor: '#224a49',
                 color: '#ffffff',
                 border: 'none',
                 padding: '12px 28px',
@@ -563,11 +563,11 @@ export default function CreateCustomTourModal({
                 textTransform: 'uppercase',
                 cursor: 'pointer',
                 borderRadius: '6px',
-                boxShadow: '0 6px 18px rgba(30, 74, 61, 0.25)',
+                boxShadow: '0 6px 18px rgba(34, 74, 73, 0.25)',
                 transition: 'all 0.2s ease'
               }}
-              onMouseEnter={e => e.currentTarget.style.backgroundColor = '#10201B'}
-              onMouseLeave={e => e.currentTarget.style.backgroundColor = '#1E4A3D'}
+              onMouseEnter={e => e.currentTarget.style.backgroundColor = '#224a49'}
+              onMouseLeave={e => e.currentTarget.style.backgroundColor = '#224a49'}
             >
               Đóng Cửa Sổ
             </button>

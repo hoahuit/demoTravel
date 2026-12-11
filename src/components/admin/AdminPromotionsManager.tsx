@@ -372,7 +372,7 @@ export default function AdminPromotionsManager({
   };
 
   return (
-    <div className="serene-container-inner" style={{ padding: '24px 32px', fontFamily: "'Plus Jakarta Sans', sans-serif" }}>
+    <div className="serene-container-inner" style={{ padding: '24px 32px', fontFamily: "'Source Sans 3', 'Source Sans Pro', sans-serif" }}>
       {/* STICKY TOP BAR */}
       <div
         style={{
@@ -385,10 +385,10 @@ export default function AdminPromotionsManager({
         }}
       >
         <div>
-          <p style={{ fontSize: '11px', fontWeight: 800, color: '#006d36', textTransform: 'uppercase', letterSpacing: '0.08em', margin: '0 0 4px 0' }}>
+          <p style={{ fontSize: '11px', fontWeight: 800, color: '#224a49', textTransform: 'uppercase', letterSpacing: '0.08em', margin: '0 0 4px 0' }}>
             Hệ Thống Khuyến Mãi & Tri Ân
           </p>
-          <h1 style={{ fontFamily: "'Playfair Display', Georgia, serif", fontSize: '28px', margin: 0, color: '#081f13', fontWeight: 700 }}>
+          <h1 style={{ fontFamily: "'Playfair Display', Georgia, serif", fontSize: '28px', margin: 0, color: '#224a49', fontWeight: 700 }}>
             Quản Lý Mã Voucher & Coupon ({promotionsList?.length || 0})
           </h1>
         </div>
@@ -416,7 +416,7 @@ export default function AdminPromotionsManager({
           <button
             onClick={handleOpenCreateModal}
             style={{
-              backgroundColor: '#081f13',
+              backgroundColor: '#224a49',
               color: '#ffffff',
               border: 'none',
               borderRadius: '8px',
@@ -427,7 +427,7 @@ export default function AdminPromotionsManager({
               display: 'inline-flex',
               alignItems: 'center',
               gap: '8px',
-              boxShadow: '0 2px 6px rgba(8, 31, 19, 0.2)'
+              boxShadow: '0 2px 6px rgba(34, 74, 73, 0.2)'
             }}
           >
             <Plus size={16} />
@@ -447,7 +447,7 @@ export default function AdminPromotionsManager({
       >
         <div style={{ backgroundColor: '#ffffff', padding: '18px 22px', borderRadius: '14px', border: '1px solid #e5e7eb', boxShadow: '0 2px 6px rgba(0,0,0,0.02)' }}>
           <div style={{ fontSize: '12px', fontWeight: 700, color: '#64748b', textTransform: 'uppercase', marginBottom: '6px' }}>Tổng Mã Voucher</div>
-          <div style={{ fontSize: '26px', fontWeight: 800, color: '#081f13' }}>{promotionsList?.length || 0}</div>
+          <div style={{ fontSize: '26px', fontWeight: 800, color: '#224a49' }}>{promotionsList?.length || 0}</div>
         </div>
         <div style={{ backgroundColor: '#ffffff', padding: '18px 22px', borderRadius: '14px', border: '1px solid #e5e7eb', boxShadow: '0 2px 6px rgba(0,0,0,0.02)' }}>
           <div style={{ fontSize: '12px', fontWeight: 700, color: '#059669', textTransform: 'uppercase', marginBottom: '6px' }}>Đang Hoạt Động</div>
@@ -477,7 +477,7 @@ export default function AdminPromotionsManager({
           style={{
             width: '100%',
             borderCollapse: 'collapse',
-            fontFamily: "'Plus Jakarta Sans', sans-serif"
+            fontFamily: "'Source Sans 3', 'Source Sans Pro', sans-serif"
           }}
         >
           {/* THEAD (Rule 85.2) */}
@@ -544,8 +544,8 @@ export default function AdminPromotionsManager({
                           border: '1px solid #cbd5e1'
                         }}
                       >
-                        <Tag size={13} style={{ color: '#006d36' }} />
-                        <strong style={{ fontFamily: 'monospace', fontSize: '14px', color: '#081f13', letterSpacing: '0.05em' }}>
+                        <Tag size={13} style={{ color: '#224a49' }} />
+                        <strong style={{ fontFamily: 'monospace', fontSize: '14px', color: '#224a49', letterSpacing: '0.05em' }}>
                           {promo.code}
                         </strong>
                       </div>
@@ -725,7 +725,7 @@ export default function AdminPromotionsManager({
               }}
             >
               <div>
-                <span style={{ fontSize: '11px', fontWeight: 800, color: '#006d36', textTransform: 'uppercase', letterSpacing: '0.08em' }}>
+                <span style={{ fontSize: '11px', fontWeight: 800, color: '#224a49', textTransform: 'uppercase', letterSpacing: '0.08em' }}>
                   {isNewVoucher ? 'Tạo mới khuyến mãi' : 'Cập nhật cấu hình'}
                 </span>
                 <h3 style={{ margin: '2px 0 0 0', fontSize: '18px', fontWeight: 800, color: '#0f172a' }}>
@@ -1209,7 +1209,7 @@ export default function AdminPromotionsManager({
                     padding: '10px 24px',
                     borderRadius: '8px',
                     border: 'none',
-                    backgroundColor: '#006d36',
+                    backgroundColor: '#224a49',
                     color: '#ffffff',
                     fontSize: '13.5px',
                     fontWeight: 700,
@@ -1217,7 +1217,7 @@ export default function AdminPromotionsManager({
                     display: 'inline-flex',
                     alignItems: 'center',
                     gap: '8px',
-                    boxShadow: '0 2px 6px rgba(0, 109, 54, 0.25)'
+                    boxShadow: '0 2px 6px rgba(34, 74, 73, 0.25)'
                   }}
                 >
                   {isSaving ? 'Đang lưu...' : isNewVoucher ? 'Tạo Mã Voucher' : 'Cập Nhật Voucher'}

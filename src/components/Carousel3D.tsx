@@ -55,7 +55,7 @@ export default function Carousel3D({ onOpenBooking, onNavigate }: Carousel3DProp
       return exclusiveTours.map((t, idx) => ({
         id: idx + 1,
         slug: t.slug,
-        tag: "RETREAT ĐỘC QUYỀN",
+        tag: "Retreat độc quyền",
         title: t.title,
         subtitle: `${t.city} • ${(t.categories && t.categories[0]) || t.category || 'Độc Quyền'}`,
         footer: "4U Wellness Signature",
@@ -250,7 +250,7 @@ export default function Carousel3D({ onOpenBooking, onNavigate }: Carousel3DProp
           style={{ ...styles.navBtn, left: 24 }}
           onClick={prev}
         >
-          <ChevronLeft size={22} color="#142619" />
+          <ChevronLeft size={22} color="#224a49" />
         </button>
 
         <div
@@ -331,7 +331,7 @@ export default function Carousel3D({ onOpenBooking, onNavigate }: Carousel3DProp
           style={{ ...styles.navBtn, right: 24 }}
           onClick={next}
         >
-          <ChevronRight size={22} color="#142619" />
+          <ChevronRight size={22} color="#224a49" />
         </button>
       </div>
 
@@ -346,7 +346,7 @@ export default function Carousel3D({ onOpenBooking, onNavigate }: Carousel3DProp
               onClick={() => goTo(i)}
               style={{
                 ...styles.dot,
-                background: activeDot ? "#2d5a36" : "rgba(0,0,0,0.18)",
+                background: activeDot ? "#224a49" : "rgba(0,0,0,0.18)",
                 width: activeDot ? 20 : 7,
               }}
             />
@@ -439,12 +439,12 @@ function ExpandedCard({
           maxHeight: "calc(100vh - 32px)",
           borderRadius: isOpenPhase ? 22 : 18,
           overflow: "hidden",
-          background: "#142619",
+          background: "#224a49",
           boxShadow: "0 30px 90px rgba(0,0,0,0.7)",
           border: "1px solid rgba(255,255,255,0.2)",
           display: "flex",
           flexDirection: "column",
-          fontFamily: `-apple-system, BlinkMacSystemFont, "SF Pro Display", "Plus Jakarta Sans", "Inter", sans-serif`,
+          fontFamily: `-apple-system, BlinkMacSystemFont, "SF Pro Display", 'Source Sans 3', 'Source Sans Pro', "Inter", sans-serif`,
           transition: `left ${durationMs}ms ${EASING}, top ${durationMs}ms ${EASING}, width ${durationMs}ms ${EASING}, height ${durationMs}ms ${EASING}, border-radius ${durationMs}ms ${EASING}`,
         }}
       >
@@ -767,7 +767,7 @@ function ExpandedCard({
                   padding: "8px 16px",
                   borderRadius: 8,
                   border: "none",
-                  background: "#2d5a36",
+                  background: "#224a49",
                   color: "#fff",
                   fontSize: 12.5,
                   fontWeight: 700,
@@ -779,7 +779,7 @@ function ExpandedCard({
                   e.currentTarget.style.background = "#23472a";
                 }}
                 onMouseLeave={(e) => {
-                  e.currentTarget.style.background = "#2d5a36";
+                  e.currentTarget.style.background = "#224a49";
                 }}
               >
                 Đặt Ngay
@@ -798,7 +798,7 @@ const styles: { [key: string]: React.CSSProperties } = {
     width: "100%",
     background: "transparent",
     padding: "10px 0 20px",
-    fontFamily: `-apple-system, BlinkMacSystemFont, "SF Pro Display", "Plus Jakarta Sans", "Inter", sans-serif`,
+    fontFamily: `-apple-system, BlinkMacSystemFont, "SF Pro Display", 'Source Sans 3', 'Source Sans Pro', "Inter", sans-serif`,
     display: "flex",
     flexDirection: "column",
     alignItems: "center",
@@ -830,7 +830,7 @@ const styles: { [key: string]: React.CSSProperties } = {
     backfaceVisibility: "hidden",
     transformOrigin: "center center",
     marginTop: -260,
-    background: "#142619",
+    background: "#224a49",
   },
   cardImg: {
     width: "100%",

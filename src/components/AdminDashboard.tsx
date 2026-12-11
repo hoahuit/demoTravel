@@ -456,7 +456,7 @@ function AdminDashboardContent({ currentPath, onNavigate }: AdminDashboardProps)
 
   if (isLoading) {
     return (
-      <div style={{ minHeight: '100vh', display: 'flex', alignItems: 'center', justifyContent: 'center', backgroundColor: '#081f13', color: '#ffffff', fontFamily: "'Plus Jakarta Sans', sans-serif" }}>
+      <div style={{ minHeight: '100vh', display: 'flex', alignItems: 'center', justifyContent: 'center', backgroundColor: '#224a49', color: '#ffffff', fontFamily: "'Source Sans 3', 'Source Sans Pro', sans-serif" }}>
         <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '14px' }}>
           <div style={{ width: '36px', height: '36px', borderRadius: '50%', border: '3px solid #0f766e', borderTopColor: 'transparent', animation: 'spin 0.6s linear infinite' }} />
           <span style={{ fontSize: '13.5px', color: '#94a3b8' }}>Đang xác thực quyền truy cập quản trị...</span>
@@ -474,7 +474,7 @@ function AdminDashboardContent({ currentPath, onNavigate }: AdminDashboardProps)
   return (
     <div className="serene-admin-layout">
       {/* UNIFIED TOP BRAND HEADER BAR */}
-      <header className="serene-top-bar" style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', padding: '0 28px', backgroundColor: '#081f13', color: '#ffffff', height: '64px', position: 'sticky', top: 0, zIndex: 100 }}>
+      <header className="serene-top-bar" style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', padding: '0 28px', backgroundColor: '#224a49', color: '#ffffff', height: '64px', position: 'sticky', top: 0, zIndex: 100 }}>
         <div style={{ display: 'flex', alignItems: 'center', gap: '16px' }}>
           <img
             src="/Logo-4U-Wellness.png"
@@ -584,7 +584,7 @@ function AdminDashboardContent({ currentPath, onNavigate }: AdminDashboardProps)
                     padding: '11px 14px',
                     borderRadius: '12px',
                     border: 'none',
-                    backgroundColor: isActive ? '#081f13' : 'transparent',
+                    backgroundColor: isActive ? '#224a49' : 'transparent',
                     color: isActive ? '#ffffff' : '#a1bfa9',
                     fontSize: '13.5px',
                     fontWeight: isActive ? 700 : 500,
@@ -697,7 +697,7 @@ function AdminDashboardContent({ currentPath, onNavigate }: AdminDashboardProps)
       {modalOpen && editingTarget && (
         <div style={{ position: 'fixed', inset: 0, backgroundColor: 'rgba(0,0,0,0.6)', backdropFilter: 'blur(4px)', display: 'flex', alignItems: 'center', justifyContent: 'center', zIndex: 1000 }}>
           <div style={{ backgroundColor: '#ffffff', borderRadius: '16px', padding: '28px', width: '90%', maxWidth: '600px', maxHeight: '90vh', overflowY: 'auto' }}>
-            <h2 style={{ fontFamily: "'Playfair Display', Georgia, serif", fontSize: '22px', margin: '0 0 20px 0', color: '#081f13' }}>{modalTitle}</h2>
+            <h2 style={{ fontFamily: "'Playfair Display', Georgia, serif", fontSize: '22px', margin: '0 0 20px 0', color: '#224a49' }}>{modalTitle}</h2>
 
             <div style={{ display: 'flex', flexDirection: 'column', gap: '14px' }}>
               {Object.keys(editingTarget.item).map((key) => {
@@ -891,7 +891,7 @@ function AdminDashboardContent({ currentPath, onNavigate }: AdminDashboardProps)
                 if (key === 'discountPercent') {
                   return (
                     <div key={key}>
-                      <label style={{ fontSize: '12px', fontWeight: 700, color: '#006d36', textTransform: 'uppercase', marginBottom: '6px', display: 'block' }}>
+                      <label style={{ fontSize: '12px', fontWeight: 700, color: '#224a49', textTransform: 'uppercase', marginBottom: '6px', display: 'block' }}>
                         {fieldLabel}
                       </label>
                       <div style={{ position: 'relative' }}>
@@ -939,7 +939,7 @@ function AdminDashboardContent({ currentPath, onNavigate }: AdminDashboardProps)
 
             <div style={{ marginTop: '24px', display: 'flex', justifyContent: 'flex-end', gap: '10px' }}>
               <button onClick={() => setModalOpen(false)} style={{ backgroundColor: '#ffffff', color: '#525a54', border: '1px solid rgba(6,27,14,0.15)', padding: '8px 16px', borderRadius: '8px', cursor: 'pointer', fontWeight: 600 }}>Hủy Bỏ</button>
-              <button onClick={handleSaveModal} style={{ backgroundColor: '#081f13', color: '#ffffff', border: 'none', padding: '8px 20px', borderRadius: '8px', cursor: 'pointer', fontWeight: 700 }}>Lưu Thay Đổi</button>
+              <button onClick={handleSaveModal} style={{ backgroundColor: '#224a49', color: '#ffffff', border: 'none', padding: '8px 20px', borderRadius: '8px', cursor: 'pointer', fontWeight: 700 }}>Lưu Thay Đổi</button>
             </div>
           </div>
         </div>

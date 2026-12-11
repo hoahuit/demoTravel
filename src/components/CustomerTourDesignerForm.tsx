@@ -341,7 +341,7 @@ export default function CustomerTourDesignerForm({
             type="button"
             onClick={onClose}
             style={{
-              backgroundColor: '#10201B',
+              backgroundColor: '#224a49',
               color: '#ffffff',
               border: 'none',
               borderRadius: '999px',
@@ -373,7 +373,7 @@ export default function CustomerTourDesignerForm({
           border-radius: 9px;
           border: 1.5px solid rgba(16, 32, 27, 0.22);
           font-size: 13.5px;
-          color: #10201B;
+          color: #224a49;
           outline: none;
           background-color: transparent;
           box-sizing: border-box;
@@ -381,7 +381,7 @@ export default function CustomerTourDesignerForm({
           transition: border-color 0.2s ease, background-color 0.2s ease;
         }
         .custom-designer-input:focus {
-          border-color: #006d36;
+          border-color: #224a49;
           background-color: rgba(255, 255, 255, 0.25);
         }
         .custom-designer-label {
@@ -390,7 +390,7 @@ export default function CustomerTourDesignerForm({
           gap: 6px;
           font-size: 12px;
           font-weight: 700;
-          color: #10201B;
+          color: #224a49;
           text-transform: uppercase;
           letter-spacing: 0.04em;
           margin-bottom: 6px;
@@ -404,7 +404,7 @@ export default function CustomerTourDesignerForm({
         }
         .custom-designer-tag-btn {
           background-color: rgba(16, 32, 27, 0.05);
-          color: #10201B;
+          color: #224a49;
           border: 1px solid rgba(16, 32, 27, 0.15);
           border-radius: 999px;
           padding: 4px 10px;
@@ -416,12 +416,12 @@ export default function CustomerTourDesignerForm({
         }
         .custom-designer-tag-btn:hover {
           background-color: rgba(16, 32, 27, 0.1);
-          color: #10201B;
+          color: #224a49;
         }
         .custom-designer-tag-btn.active {
-          background-color: #10201B;
+          background-color: #224a49;
           color: #ffffff;
-          border-color: #10201B;
+          border-color: #224a49;
           font-weight: 700;
         }
       `}</style>
@@ -656,7 +656,7 @@ export default function CustomerTourDesignerForm({
         <div className="custom-designer-card">
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '16px', flexWrap: 'wrap', gap: '10px' }}>
             <div>
-              <h4 style={{ margin: 0, fontSize: '14.5px', color: '#081f13', fontWeight: 800 }}>
+              <h4 style={{ margin: 0, fontSize: '14.5px', color: '#224a49', fontWeight: 800 }}>
                 Lịch Trình Chi Tiết
               </h4>
               <p style={{ margin: '2px 0 0 0', fontSize: '12px', color: '#64748b' }}>
@@ -707,7 +707,7 @@ export default function CustomerTourDesignerForm({
                   <div style={{ display: 'flex', alignItems: 'center', gap: '8px', flex: 1 }}>
                     <span
                       style={{
-                        backgroundColor: '#10201B',
+                        backgroundColor: '#224a49',
                         color: '#ffffff',
                         fontSize: '10.5px',
                         fontWeight: 800,
@@ -769,7 +769,7 @@ export default function CustomerTourDesignerForm({
         <div className="custom-designer-card">
           <div style={{ display: 'flex', alignItems: 'center', gap: '8px', marginBottom: '14px' }}>
             <Users size={16} color="#059669" />
-            <h4 style={{ margin: 0, fontSize: '14px', color: '#081f13', fontWeight: 800 }}>
+            <h4 style={{ margin: 0, fontSize: '14px', color: '#224a49', fontWeight: 800 }}>
               Thông Tin Khách Hàng & Liên Hệ Phê Duyệt
             </h4>
           </div>
@@ -861,7 +861,7 @@ export default function CustomerTourDesignerForm({
             type="submit"
             disabled={loading}
             style={{
-              backgroundColor: '#10201B',
+              backgroundColor: '#224a49',
               color: '#ffffff',
               border: 'none',
               padding: '12px 28px',
@@ -875,8 +875,8 @@ export default function CustomerTourDesignerForm({
               boxShadow: '0 4px 16px rgba(16, 32, 27, 0.25)',
               transition: 'all 0.2s ease'
             }}
-            onMouseEnter={(e) => !loading && (e.currentTarget.style.backgroundColor = '#006d36')}
-            onMouseLeave={(e) => !loading && (e.currentTarget.style.backgroundColor = '#10201B')}
+            onMouseEnter={(e) => !loading && (e.currentTarget.style.backgroundColor = '#224a49')}
+            onMouseLeave={(e) => !loading && (e.currentTarget.style.backgroundColor = '#224a49')}
           >
             <span>{loading ? 'Đang Lưu Tour & Chờ Duyệt...' : 'Lưu Bản Thiết Kế'}</span>
             <ArrowRight size={16} />

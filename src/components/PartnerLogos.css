@@ -1,5 +1,5 @@
 .partner-logos-section {
-  background: #e5efe8;
+  background: #fff5e3;
   padding: 48px 0 64px;
   width: 100%;
   overflow: hidden;
@@ -14,7 +14,7 @@
 .partner-logos-title {
   font-size: 0.78rem;
   font-weight: 800;
-  color: #1E4A3D;
+  color: #224a49;
   letter-spacing: 0.14em;
   display: inline-flex;
   align-items: center;
@@ -35,7 +35,7 @@
   bottom: 0;
   left: 0;
   width: 160px;
-  background: linear-gradient(to right, #e5efe8 30%, transparent 100%);
+  background: linear-gradient(to right, #fff5e3 30%, transparent 100%);
   z-index: 10;
   pointer-events: none;
 }
@@ -46,7 +46,7 @@
   bottom: 0;
   right: 0;
   width: 160px;
-  background: linear-gradient(to right, transparent 0%, #e5efe8 70%);
+  background: linear-gradient(to right, transparent 0%, #fff5e3 70%);
   z-index: 10;
   pointer-events: none;
 }

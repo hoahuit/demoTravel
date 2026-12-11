@@ -546,7 +546,7 @@ export default function KollectionShopPage({ currentPath = '/kollection-4u', onN
       style={{
         backgroundColor: '#f8f9fa',
         color: '#191c1d',
-        fontFamily: "'Plus Jakarta Sans', 'Be Vietnam Pro', sans-serif",
+        fontFamily: "'Source Sans 3', 'Source Sans Pro', sans-serif",
         minHeight: '100vh',
         width: '100%',
         overflowX: 'hidden'
@@ -556,7 +556,7 @@ export default function KollectionShopPage({ currentPath = '/kollection-4u', onN
         @import url('https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&display=swap');
 
         .font-headline {
-          font-family: 'Be Vietnam Pro', sans-serif;
+          font-family: 'Source Sans 3', 'Source Sans Pro', sans-serif;
         }
 
         .zannier-title-italic {
@@ -961,7 +961,7 @@ export default function KollectionShopPage({ currentPath = '/kollection-4u', onN
             {/* Counter & Sort */}
             <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: '16px' }}>
               <p style={{ fontSize: '14px', color: '#555f6d', margin: 0 }}>
-                Hiển thị <strong style={{ color: '#006d36' }}>{filteredProducts.length}</strong> sản phẩm tinh tuyển
+                Hiển thị <strong style={{ color: '#224a49' }}>{filteredProducts.length}</strong> sản phẩm tinh tuyển
               </p>
 
               <select
@@ -1132,7 +1132,7 @@ export default function KollectionShopPage({ currentPath = '/kollection-4u', onN
                               fontWeight: 700,
                               letterSpacing: '0.12em',
                               textTransform: 'uppercase',
-                              color: '#527059',
+                              color: '#425c5a',
                               marginBottom: '8px'
                             }}
                           >
@@ -1143,7 +1143,7 @@ export default function KollectionShopPage({ currentPath = '/kollection-4u', onN
                             className="zannier-title-italic"
                             style={{
                               fontSize: 'clamp(26px, 2.6vw, 36px)',
-                              color: '#10201B',
+                              color: '#224a49',
                               margin: '0 0 10px 0',
                               lineHeight: 1.25
                             }}
@@ -1180,11 +1180,11 @@ export default function KollectionShopPage({ currentPath = '/kollection-4u', onN
                         }}
                       >
                         <div>
-                          <span style={{ fontSize: '11px', color: '#527059', display: 'block', textTransform: 'uppercase', letterSpacing: '0.08em' }}>
+                          <span style={{ fontSize: '11px', color: '#425c5a', display: 'block', textTransform: 'uppercase', letterSpacing: '0.08em' }}>
                             Giá niêm yết
                           </span>
                           <div style={{ display: 'flex', alignItems: 'baseline', gap: '8px' }}>
-                            <strong style={{ fontSize: '22px', fontWeight: 800, color: '#006d36' }}>
+                            <strong style={{ fontSize: '22px', fontWeight: 800, color: '#224a49' }}>
                               {formatVnd(product.price)}
                             </strong>
                             {product.originalPrice && product.originalPrice > product.price && (
@@ -1204,7 +1204,7 @@ export default function KollectionShopPage({ currentPath = '/kollection-4u', onN
                             style={{
                               background: 'transparent',
                               border: '1px solid rgba(16, 32, 27, 0.2)',
-                              color: '#10201B',
+                              color: '#224a49',
                               padding: '10px 20px',
                               borderRadius: '999px',
                               fontSize: '13px',
@@ -1219,7 +1219,7 @@ export default function KollectionShopPage({ currentPath = '/kollection-4u', onN
                             aria-label="Thêm vào giỏ hàng"
                             onClick={(e) => handleAddToCart({ ...product, title: displayTitle }, 1, e)}
                             style={{
-                              backgroundColor: '#006d36',
+                              backgroundColor: '#224a49',
                               color: '#ffffff',
                               padding: '10px 22px',
                               borderRadius: '999px',
@@ -1230,7 +1230,7 @@ export default function KollectionShopPage({ currentPath = '/kollection-4u', onN
                               gap: '8px',
                               fontSize: '13px',
                               fontWeight: 700,
-                              boxShadow: '0 4px 14px rgba(0, 109, 54, 0.25)',
+                              boxShadow: '0 4px 14px rgba(34, 74, 73, 0.25)',
                               transition: 'transform 0.2s ease'
                             }}
                           >
@@ -1526,7 +1526,7 @@ export default function KollectionShopPage({ currentPath = '/kollection-4u', onN
             padding: 'clamp(20px, 3vh, 32px) clamp(18px, 3vw, 30px)',
             position: 'relative',
             boxSizing: 'border-box',
-            fontFamily: "'Work Sans', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif",
+            fontFamily: "'Work Sans', 'Source Sans 3', 'Source Sans Pro', -apple-system, BlinkMacSystemFont, sans-serif",
             transition: 'max-width 0.3s ease'
           }}>
             <button
@@ -1660,7 +1660,7 @@ export default function KollectionShopPage({ currentPath = '/kollection-4u', onN
                     <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
                       <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
                         <QrCode size={18} style={{ color: '#065f46' }} />
-                        <span style={{ fontSize: '12.5px', fontWeight: 700, color: '#081f13', textTransform: 'uppercase' }}>
+                        <span style={{ fontSize: '12.5px', fontWeight: 700, color: '#224a49', textTransform: 'uppercase' }}>
                           Quét Mã QR Chuyển Khoản Nhanh
                         </span>
                       </div>
@@ -1691,10 +1691,10 @@ export default function KollectionShopPage({ currentPath = '/kollection-4u', onN
                       </div>
 
                       <div style={{ flex: 1, minWidth: '160px', fontSize: '12px', color: '#334155', display: 'flex', flexDirection: 'column', gap: '3px' }}>
-                        <div><span style={{ color: '#64748b' }}>Ngân hàng:</span> <strong style={{ color: '#081f13' }}>Ngân hàng TMCP Á Châu (ACB)</strong></div>
-                        <div><span style={{ color: '#64748b' }}>Chi nhánh:</span> <strong style={{ color: '#081f13' }}>ACB - PGD NGUYEN DU</strong></div>
+                        <div><span style={{ color: '#64748b' }}>Ngân hàng:</span> <strong style={{ color: '#224a49' }}>Ngân hàng TMCP Á Châu (ACB)</strong></div>
+                        <div><span style={{ color: '#64748b' }}>Chi nhánh:</span> <strong style={{ color: '#224a49' }}>ACB - PGD NGUYEN DU</strong></div>
                         <div><span style={{ color: '#64748b' }}>Số tài khoản:</span> <strong style={{ color: '#065f46', fontFamily: 'monospace', fontSize: '13px' }}>5958 4569</strong></div>
-                        <div><span style={{ color: '#64748b' }}>Chủ tài khoản:</span> <strong style={{ color: '#081f13' }}>CONG TY CP THUONG MAI DU LICH BON TOI UU</strong></div>
+                        <div><span style={{ color: '#64748b' }}>Chủ tài khoản:</span> <strong style={{ color: '#224a49' }}>CONG TY CP THUONG MAI DU LICH BON TOI UU</strong></div>
                         <div><span style={{ color: '#64748b' }}>Số tiền:</span> <strong style={{ color: '#065f46', fontSize: '13px' }}>{formatVnd(cartTotalPrice)}</strong></div>
                       </div>
                     </div>
@@ -2000,7 +2000,7 @@ export default function KollectionShopPage({ currentPath = '/kollection-4u', onN
 
                   <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
                     <div>
-                      <span style={{ fontSize: '14px', fontWeight: 800, color: '#081f13', display: 'block' }}>
+                      <span style={{ fontSize: '14px', fontWeight: 800, color: '#224a49', display: 'block' }}>
                         TỔNG THANH TOÁN MỚI:
                       </span>
                       <span style={{ fontSize: '11px', color: '#64748b' }}>
@@ -2185,7 +2185,7 @@ export default function KollectionShopPage({ currentPath = '/kollection-4u', onN
                     />
                   </div>
                   <div style={{ fontSize: '12px', color: '#334155', display: 'flex', flexDirection: 'column', gap: '2px' }}>
-                    <div><span style={{ color: '#64748b' }}>Ngân hàng:</span> <strong style={{ color: '#081f13' }}>ACB (PGD NGUYEN DU)</strong></div>
+                    <div><span style={{ color: '#64748b' }}>Ngân hàng:</span> <strong style={{ color: '#224a49' }}>ACB (PGD NGUYEN DU)</strong></div>
                     <div><span style={{ color: '#64748b' }}>Số TK:</span> <strong style={{ fontFamily: 'monospace', color: '#065f46' }}>5958 4569</strong></div>
                     <div><span style={{ color: '#64748b' }}>Chủ TK:</span> <strong>CONG TY CP THUONG MAI DU LICH BON TOI UU</strong></div>
                     <div><span style={{ color: '#64748b' }}>Nội dung:</span> <code style={{ backgroundColor: '#ffffff', padding: '1px 5px', borderRadius: '3px' }}>4U {lastOrderCode || 'KOLLECTION'}</code></div>

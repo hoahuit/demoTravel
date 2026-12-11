@@ -297,7 +297,7 @@ export default function AdminProductsManager({ toast, onNavigate }: AdminProduct
   };
 
   return (
-    <div style={{ width: '100%', boxSizing: 'border-box', fontFamily: "'Plus Jakarta Sans', sans-serif" }}>
+    <div style={{ width: '100%', boxSizing: 'border-box', fontFamily: "'Source Sans 3', 'Source Sans Pro', sans-serif" }}>
       {/* Header & Metrics */}
       <div style={{ marginBottom: '24px' }}>
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', flexWrap: 'wrap', gap: '16px', marginBottom: '20px', paddingBottom: '20px', borderBottom: '1px solid #e2e8f0' }}>
@@ -363,7 +363,7 @@ export default function AdminProductsManager({ toast, onNavigate }: AdminProduct
               onMouseLeave={(e) => (e.currentTarget.style.backgroundColor = '#ffffff')}
               title="Tải file Excel mẫu kollection4u-update.xlsx"
             >
-              <Download size={14} color="#16a34a" />
+              <Download size={14} color="#b95c3e" />
               <span>Tải Template</span>
             </button>
 
@@ -479,7 +479,7 @@ export default function AdminProductsManager({ toast, onNavigate }: AdminProduct
                 fontSize: '12px',
                 fontWeight: 700,
                 cursor: 'pointer',
-                background: selectedCategory === 'All' ? '#006d36' : '#f3f4f6',
+                background: selectedCategory === 'All' ? '#224a49' : '#f3f4f6',
                 color: selectedCategory === 'All' ? '#ffffff' : '#4b5563'
               }}
             >
@@ -498,7 +498,7 @@ export default function AdminProductsManager({ toast, onNavigate }: AdminProduct
                     fontSize: '12px',
                     fontWeight: 700,
                     cursor: 'pointer',
-                    background: selectedCategory === cat ? '#006d36' : '#f3f4f6',
+                    background: selectedCategory === cat ? '#224a49' : '#f3f4f6',
                     color: selectedCategory === cat ? '#ffffff' : '#4b5563'
                   }}
                 >
@@ -513,7 +513,7 @@ export default function AdminProductsManager({ toast, onNavigate }: AdminProduct
       {/* Product List Table */}
       {loading ? (
         <div style={{ textAlign: 'center', padding: '60px 20px', background: '#ffffff', borderRadius: '12px', border: '1px solid #e5e7eb' }}>
-          <RefreshCw size={28} className="spin" style={{ color: '#006d36', marginBottom: '12px' }} />
+          <RefreshCw size={28} className="spin" style={{ color: '#224a49', marginBottom: '12px' }} />
           <p style={{ color: '#6b7280', margin: 0, fontWeight: 600 }}>Đang tải danh sách sản phẩm...</p>
         </div>
       ) : filteredProducts.length === 0 ? (
@@ -526,7 +526,7 @@ export default function AdminProductsManager({ toast, onNavigate }: AdminProduct
             style={{
               padding: '8px 18px',
               borderRadius: '8px',
-              background: '#006d36',
+              background: '#224a49',
               color: '#ffffff',
               fontWeight: 700,
               fontSize: '13px',
@@ -576,13 +576,13 @@ export default function AdminProductsManager({ toast, onNavigate }: AdminProduct
                   </td>
 
                   <td style={{ padding: '14px 16px' }}>
-                    <span style={{ display: 'inline-block', padding: '4px 10px', borderRadius: '6px', fontSize: '12px', fontWeight: 700, background: 'rgba(0,109,54,0.08)', color: '#006d36' }}>
+                    <span style={{ display: 'inline-block', padding: '4px 10px', borderRadius: '6px', fontSize: '12px', fontWeight: 700, background: 'rgba(34, 74, 73,0.08)', color: '#224a49' }}>
                       {p.category}
                     </span>
                   </td>
 
                   <td style={{ padding: '14px 16px' }}>
-                    <div style={{ fontWeight: 800, color: '#081f13', fontSize: '14px' }}>{formatVnd(p.price)}</div>
+                    <div style={{ fontWeight: 800, color: '#224a49', fontSize: '14px' }}>{formatVnd(p.price)}</div>
                     {p.originalPrice && p.originalPrice > p.price && (
                       <div style={{ fontSize: '11px', color: '#9ca3af', textDecoration: 'line-through' }}>{formatVnd(p.originalPrice)}</div>
                     )}
@@ -685,7 +685,7 @@ export default function AdminProductsManager({ toast, onNavigate }: AdminProduct
             {/* Modal Header */}
             <div style={{ padding: '20px 28px', borderBottom: '1px solid #e5e7eb', display: 'flex', justifyContent: 'space-between', alignItems: 'center', background: '#f8fafc' }}>
               <div>
-                <h2 style={{ fontSize: '19px', fontWeight: 800, color: '#081f13', margin: '0 0 2px 0' }}>
+                <h2 style={{ fontSize: '19px', fontWeight: 800, color: '#224a49', margin: '0 0 2px 0' }}>
                   {isEditing ? 'Chỉnh Sửa Sản Phẩm Kollection' : 'Thêm Sản Phẩm Vật Lý Mới'}
                 </h2>
                 <p style={{ fontSize: '13px', color: '#64748b', margin: 0 }}>
@@ -829,7 +829,7 @@ export default function AdminProductsManager({ toast, onNavigate }: AdminProduct
               {/* Row 5b: Gallery Images */}
               <div>
                 <label style={{ fontSize: '13px', fontWeight: 700, color: '#374151', display: 'flex', alignItems: 'center', gap: '6px', marginBottom: '8px' }}>
-                  <Images size={15} style={{ color: '#006d36' }} />
+                  <Images size={15} style={{ color: '#224a49' }} />
                   Bộ Sưu Tập Ảnh Sản Phẩm ({editingItem.gallery?.length || 0} ảnh)
                 </label>
 
@@ -962,7 +962,7 @@ export default function AdminProductsManager({ toast, onNavigate }: AdminProduct
                     type="checkbox"
                     checked={editingItem.isFeatured || false}
                     onChange={(e) => setEditingItem({ ...editingItem, isFeatured: e.target.checked })}
-                    style={{ width: '16px', height: '16px', accentColor: '#006d36' }}
+                    style={{ width: '16px', height: '16px', accentColor: '#224a49' }}
                   />
                   ⭐ Recommend khi Đặt Tour (Khuyên dùng mua kèm)
                 </label>
@@ -972,7 +972,7 @@ export default function AdminProductsManager({ toast, onNavigate }: AdminProduct
                     type="checkbox"
                     checked={editingItem.isNewArrival || false}
                     onChange={(e) => setEditingItem({ ...editingItem, isNewArrival: e.target.checked })}
-                    style={{ width: '16px', height: '16px', accentColor: '#006d36' }}
+                    style={{ width: '16px', height: '16px', accentColor: '#224a49' }}
                   />
                   ✨ Sản Phẩm Mới Về (New Arrival)
                 </label>
@@ -982,7 +982,7 @@ export default function AdminProductsManager({ toast, onNavigate }: AdminProduct
                     type="checkbox"
                     checked={editingItem.isBestSeller || false}
                     onChange={(e) => setEditingItem({ ...editingItem, isBestSeller: e.target.checked })}
-                    style={{ width: '16px', height: '16px', accentColor: '#006d36' }}
+                    style={{ width: '16px', height: '16px', accentColor: '#224a49' }}
                   />
                   🔥 Bán Chạy Nhất (Best Seller)
                 </label>
@@ -1000,7 +1000,7 @@ export default function AdminProductsManager({ toast, onNavigate }: AdminProduct
 
                 <button
                   type="submit"
-                  style={{ padding: '10px 24px', borderRadius: '8px', border: 'none', background: 'linear-gradient(135deg, #006d36 0%, #081f13 100%)', color: '#ffffff', fontWeight: 700, fontSize: '14px', cursor: 'pointer', boxShadow: '0 4px 14px rgba(0, 109, 54, 0.25)' }}
+                  style={{ padding: '10px 24px', borderRadius: '8px', border: 'none', background: 'linear-gradient(135deg, #224a49 0%, #224a49 100%)', color: '#ffffff', fontWeight: 700, fontSize: '14px', cursor: 'pointer', boxShadow: '0 4px 14px rgba(34, 74, 73, 0.25)' }}
                 >
                   {isEditing ? 'Cập Nhật Sản Phẩm' : 'Tạo Sản Phẩm Mới'}
                 </button>

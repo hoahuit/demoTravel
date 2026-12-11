@@ -32,16 +32,16 @@ export default function Carousel3Dv2({ onOpenBooking, onOpenConsultation, onNavi
 
   // Helper to format category tags cleanly in Vietnamese
   const formatCategoryTag = (cat?: string) => {
-    if (!cat) return 'ĐỘC QUYỀN';
+    if (!cat) return 'Độc quyền';
     const lower = cat.toLowerCase();
     if (lower.includes('doc-quyen') || lower.includes('docquyen') || lower.includes('exclusive')) {
-      return 'ĐỘC QUYỀN';
+      return 'Độc quyền';
     }
     if (lower.includes('nature') || lower.includes('thien-nhien')) return 'THIÊN NHIÊN';
     if (lower.includes('heritage') || lower.includes('di-san')) return 'DI SẢN';
     if (lower.includes('luxury') || lower.includes('cao-cap')) return 'NGHỈ DƯỠNG';
     if (lower.includes('wellness') || lower.includes('healing')) return 'CHỮA LÀNH';
-    return cat.toUpperCase();
+    return cat;
   };
 
   // Tours assigned to "Retreats Độc Quyền" or with isExclusive = true appear here.
@@ -61,7 +61,7 @@ export default function Carousel3Dv2({ onOpenBooking, onOpenConsultation, onNavi
       src: getImageUrl(cleanHero),
       alt: tour.title,
       title: tour.title,
-      subtitle: `${tour.city.toUpperCase()} • ${formatCategoryTag((tour.categories && tour.categories[0]) || tour.category)}`,
+      subtitle: `${tour.city} • ${formatCategoryTag((tour.categories && tour.categories[0]) || tour.category)}`,
       badge: 'Độc quyền',
       isExclusive: true,
       meta: [
@@ -80,7 +80,7 @@ export default function Carousel3Dv2({ onOpenBooking, onOpenConsultation, onNavi
   const activeTour = carouselTours[activeTourIndex] || carouselTours[0];
 
   return (
-    <div className="w-full bg-transparent text-[#142619]">
+    <div className="w-full bg-transparent text-[#224a49]">
       {/* 3D Coverflow Carousel Component */}
       <div className="my-2">
         <CoverflowCarousel
@@ -116,18 +116,18 @@ export default function Carousel3Dv2({ onOpenBooking, onOpenConsultation, onNavi
         >
           <div style={{ flex: 1, minWidth: '260px' }}>
             <div style={{ display: 'flex', alignItems: 'center', gap: '8px', marginBottom: '6px', flexWrap: 'wrap' }}>
-              <span style={{ background: 'rgba(45, 90, 54, 0.12)', color: '#1e4a3d', fontSize: '11px', fontWeight: 800, padding: '3px 12px', borderRadius: '999px', textTransform: 'uppercase' }}>
+              <span style={{ background: 'rgba(34, 74, 73, 0.12)', color: '#224a49', fontSize: '11px', fontWeight: 800, padding: '3px 12px', borderRadius: '999px', textTransform: 'uppercase' }}>
                 {activeTour.category || "Retreat"}
               </span>
-              <span style={{ fontSize: '12px', color: '#527059', fontWeight: 600, display: 'flex', alignItems: 'center', gap: '4px' }}>
-                <MapPin size={14} color="#006d36" /> {activeTour.city}
+              <span style={{ fontSize: '12px', color: '#425c5a', fontWeight: 600, display: 'flex', alignItems: 'center', gap: '4px' }}>
+                <MapPin size={14} color="#224a49" /> {activeTour.city}
               </span>
-              <span style={{ fontSize: '12px', color: '#527059', fontWeight: 600, display: 'flex', alignItems: 'center', gap: '4px' }}>
-                <Clock size={14} color="#006d36" /> {activeTour.duration}
+              <span style={{ fontSize: '12px', color: '#425c5a', fontWeight: 600, display: 'flex', alignItems: 'center', gap: '4px' }}>
+                <Clock size={14} color="#224a49" /> {activeTour.duration}
               </span>
             </div>
 
-            <h3 style={{ fontSize: '1.25rem', fontWeight: 800, color: '#142619', margin: '0 0 4px 0', lineHeight: 1.3 }}>
+            <h3 style={{ fontSize: '1.25rem', fontWeight: 800, color: '#224a49', margin: '0 0 4px 0', lineHeight: 1.3 }}>
               {activeTour.title}
             </h3>
 
@@ -139,7 +139,7 @@ export default function Carousel3Dv2({ onOpenBooking, onOpenConsultation, onNavi
           <div style={{ display: 'flex', alignItems: 'center', gap: '16px', flexWrap: 'wrap' }}>
             <div style={{ textAlign: 'right' }}>
               <div style={{ fontSize: '11px', color: '#64748b', textTransform: 'uppercase', fontWeight: 700 }}>Giá trọn gói từ</div>
-              <div style={{ fontSize: '1.25rem', fontWeight: 800, color: '#006d36' }}>
+              <div style={{ fontSize: '1.25rem', fontWeight: 800, color: '#224a49' }}>
                 {activeTour.price ? activeTour.price.toLocaleString("vi-VN") : "3.450.000"} VNĐ
               </div>
             </div>
@@ -156,10 +156,10 @@ export default function Carousel3Dv2({ onOpenBooking, onOpenConsultation, onNavi
                   padding: '9px 18px',
                   borderRadius: '12px',
                   background: '#f1f5f9',
-                  color: '#081f13',
+                  color: '#224a49',
                   fontSize: '13px',
                   fontWeight: 700,
-                  border: '1px solid rgba(8, 31, 19, 0.12)',
+                  border: '1px solid rgba(34, 74, 73, 0.12)',
                   cursor: 'pointer',
                   whiteSpace: 'nowrap'
                 }}
@@ -184,7 +184,7 @@ export default function Carousel3Dv2({ onOpenBooking, onOpenConsultation, onNavi
                 style={{
                   padding: '9px 20px',
                   borderRadius: '12px',
-                  background: '#1e4a3d',
+                  background: '#224a49',
                   color: '#ffffff',
                   fontSize: '13px',
                   fontWeight: 800,
@@ -194,7 +194,7 @@ export default function Carousel3Dv2({ onOpenBooking, onOpenConsultation, onNavi
                   display: 'flex',
                   alignItems: 'center',
                   gap: '4px',
-                  boxShadow: '0 4px 14px rgba(30, 74, 61, 0.25)'
+                  boxShadow: '0 4px 14px rgba(34, 74, 73, 0.25)'
                 }}
               >
                 Nhận Tư Vấn <ChevronRight size={16} />

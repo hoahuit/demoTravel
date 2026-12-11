@@ -434,7 +434,7 @@ export default function AdminToursManager({ onNavigate, toast }: AdminToursManag
   };
 
   return (
-    <div style={{ fontFamily: "'Be Vietnam Pro', sans-serif", color: '#191c1b' }}>
+    <div style={{ fontFamily: "'Source Sans 3', 'Source Sans Pro', sans-serif", color: '#191c1b' }}>
       {/* ── CATALOG LIST VIEW ── */}
       {!selectedSlug && (
         <>
@@ -450,7 +450,7 @@ export default function AdminToursManager({ onNavigate, toast }: AdminToursManag
                   Hệ thống hành trình
                 </span>
               </div>
-              <h1 style={{ fontFamily: "'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif", fontSize: '24px', margin: 0, color: '#0f172a', fontWeight: 700, letterSpacing: '-0.02em', lineHeight: 1.3 }}>
+              <h1 style={{ fontFamily: "'Source Sans 3', 'Source Sans Pro', -apple-system, BlinkMacSystemFont, sans-serif", fontSize: '24px', margin: 0, color: '#0f172a', fontWeight: 700, letterSpacing: '-0.02em', lineHeight: 1.3 }}>
                 Danh Sách Gói Tour Retreat ({filteredTours.length})
               </h1>
               <p style={{ margin: '4px 0 0 0', fontSize: '13.5px', color: '#64748b' }}>
@@ -480,7 +480,7 @@ export default function AdminToursManager({ onNavigate, toast }: AdminToursManag
                 onMouseLeave={(e) => (e.currentTarget.style.backgroundColor = '#ffffff')}
                 title="Tải file Excel mẫu tour-update.xlsx (5 tabs)"
               >
-                <Download size={14} color="#16a34a" />
+                <Download size={14} color="#b95c3e" />
                 <span>Tải Template</span>
               </button>
 
@@ -574,7 +574,7 @@ export default function AdminToursManager({ onNavigate, toast }: AdminToursManag
                 width: '100%',
                 padding: '10px 16px',
                 borderRadius: '12px',
-                border: '1px solid rgba(8, 31, 19, 0.12)',
+                border: '1px solid rgba(34, 74, 73, 0.12)',
                 backgroundColor: '#f3f4f1',
                 fontSize: '14px',
                 outline: 'none'
@@ -584,20 +584,20 @@ export default function AdminToursManager({ onNavigate, toast }: AdminToursManag
 
           {/* 4 Bento Overview Stat Cards */}
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', gap: '16px', marginBottom: '28px' }}>
-            <div style={{ padding: '20px', backgroundColor: '#ffffff', borderRadius: '20px', border: '1px solid rgba(8, 31, 19, 0.06)', boxShadow: '0 4px 20px -2px rgba(8, 31, 19, 0.04)' }}>
-              <p style={{ fontSize: '11px', fontWeight: 700, color: '#4d6453', textTransform: 'uppercase', margin: 0 }}>Retreats Độc Quyền</p>
+            <div style={{ padding: '20px', backgroundColor: '#ffffff', borderRadius: '20px', border: '1px solid rgba(34, 74, 73, 0.06)', boxShadow: '0 4px 20px -2px rgba(34, 74, 73, 0.04)' }}>
+              <p style={{ fontSize: '11px', fontWeight: 700, color: '#425c5a', textTransform: 'uppercase', margin: 0 }}>Retreats Độc Quyền</p>
               <p style={{ fontFamily: "'Playfair Display', Georgia, serif", fontSize: '28px', color: '#059669', margin: '4px 0 0 0', fontWeight: 700 }}>{toursList.filter(checkIsExclusive).length}</p>
             </div>
-            <div style={{ padding: '20px', backgroundColor: '#ffffff', borderRadius: '20px', border: '1px solid rgba(8, 31, 19, 0.06)', boxShadow: '0 4px 20px -2px rgba(8, 31, 19, 0.04)' }}>
-              <p style={{ fontSize: '11px', fontWeight: 700, color: '#4d6453', textTransform: 'uppercase', margin: 0 }}>Sắp Khởi Hành</p>
+            <div style={{ padding: '20px', backgroundColor: '#ffffff', borderRadius: '20px', border: '1px solid rgba(34, 74, 73, 0.06)', boxShadow: '0 4px 20px -2px rgba(34, 74, 73, 0.04)' }}>
+              <p style={{ fontSize: '11px', fontWeight: 700, color: '#425c5a', textTransform: 'uppercase', margin: 0 }}>Sắp Khởi Hành</p>
               <p style={{ fontFamily: "'Playfair Display', Georgia, serif", fontSize: '28px', color: '#2563eb', margin: '4px 0 0 0', fontWeight: 700 }}>{toursList.filter(checkIsFeatured).length}</p>
             </div>
-            <div style={{ padding: '20px', backgroundColor: '#ffffff', borderRadius: '20px', border: '1px solid rgba(8, 31, 19, 0.06)', boxShadow: '0 4px 20px -2px rgba(8, 31, 19, 0.04)' }}>
-              <p style={{ fontSize: '11px', fontWeight: 700, color: '#4d6453', textTransform: 'uppercase', margin: 0 }}>Không Thể Bỏ Lỡ</p>
+            <div style={{ padding: '20px', backgroundColor: '#ffffff', borderRadius: '20px', border: '1px solid rgba(34, 74, 73, 0.06)', boxShadow: '0 4px 20px -2px rgba(34, 74, 73, 0.04)' }}>
+              <p style={{ fontSize: '11px', fontWeight: 700, color: '#425c5a', textTransform: 'uppercase', margin: 0 }}>Không Thể Bỏ Lỡ</p>
               <p style={{ fontFamily: "'Playfair Display', Georgia, serif", fontSize: '28px', color: '#dc2626', margin: '4px 0 0 0', fontWeight: 700 }}>{toursList.filter(checkIsHot).length}</p>
             </div>
-            <div style={{ padding: '20px', backgroundColor: '#ffffff', borderRadius: '20px', border: '1px solid rgba(8, 31, 19, 0.06)', boxShadow: '0 4px 20px -2px rgba(8, 31, 19, 0.04)' }}>
-              <p style={{ fontSize: '11px', fontWeight: 700, color: '#4d6453', textTransform: 'uppercase', margin: 0 }}>Ưu Đãi Giờ Chót</p>
+            <div style={{ padding: '20px', backgroundColor: '#ffffff', borderRadius: '20px', border: '1px solid rgba(34, 74, 73, 0.06)', boxShadow: '0 4px 20px -2px rgba(34, 74, 73, 0.04)' }}>
+              <p style={{ fontSize: '11px', fontWeight: 700, color: '#425c5a', textTransform: 'uppercase', margin: 0 }}>Ưu Đãi Giờ Chót</p>
               <p style={{ fontFamily: "'Playfair Display', Georgia, serif", fontSize: '28px', color: '#d97706', margin: '4px 0 0 0', fontWeight: 700 }}>{toursList.filter(checkIsDeal).length}</p>
             </div>
           </div>
@@ -627,8 +627,8 @@ export default function AdminToursManager({ onNavigate, toast }: AdminToursManag
                   flexDirection: 'column',
                   backgroundColor: '#ffffff',
                   borderRadius: '24px',
-                  border: '1px solid rgba(8, 31, 19, 0.06)',
-                  boxShadow: '0 4px 20px -2px rgba(8, 31, 19, 0.05)',
+                  border: '1px solid rgba(34, 74, 73, 0.06)',
+                  boxShadow: '0 4px 20px -2px rgba(34, 74, 73, 0.05)',
                   transition: 'all 0.25s ease'
                 }}
               >
@@ -640,7 +640,7 @@ export default function AdminToursManager({ onNavigate, toast }: AdminToursManag
                   />
                   <div style={{ position: 'absolute', top: '12px', left: '12px', display: 'flex', gap: '6px', flexWrap: 'wrap' }}>
                     {tour.isExclusive && (
-                      <span style={{ fontSize: '10px', fontWeight: 800, backgroundColor: '#081f13', color: '#ffffff', padding: '4px 10px', borderRadius: '999px', textTransform: 'uppercase' }}>
+                      <span style={{ fontSize: '10px', fontWeight: 800, backgroundColor: '#224a49', color: '#ffffff', padding: '4px 10px', borderRadius: '999px', textTransform: 'uppercase' }}>
                         ĐỘC QUYỀN
                       </span>
                     )}
@@ -660,7 +660,7 @@ export default function AdminToursManager({ onNavigate, toast }: AdminToursManag
                       </span>
                     )}
                     {tour.isNew && (
-                      <span style={{ fontSize: '10px', fontWeight: 800, backgroundColor: '#dcfce7', color: '#16a34a', padding: '4px 10px', borderRadius: '999px', textTransform: 'uppercase' }}>
+                      <span style={{ fontSize: '10px', fontWeight: 800, backgroundColor: '#dcfce7', color: '#b95c3e', padding: '4px 10px', borderRadius: '999px', textTransform: 'uppercase' }}>
                         MỚI
                       </span>
                     )}
@@ -700,7 +700,7 @@ export default function AdminToursManager({ onNavigate, toast }: AdminToursManag
                     <span style={{ fontSize: '11px', fontWeight: 700, color: '#059669', textTransform: 'uppercase' }}>
                       {(tour.city && tour.city.trim()) ? tour.city : '--'} • {(tour.categories && tour.categories[0]) || tour.category || '--'}
                     </span>
-                    <h3 style={{ fontFamily: "'Playfair Display', Georgia, serif", fontSize: '18px', color: '#081f13', margin: '4px 0 6px 0', fontWeight: 600 }}>
+                    <h3 style={{ fontFamily: "'Playfair Display', Georgia, serif", fontSize: '18px', color: '#224a49', margin: '4px 0 6px 0', fontWeight: 600 }}>
                       {tour.title || '--'}
                     </h3>
                     <p style={{ fontSize: '13px', color: '#525a54', margin: 0, display: '-webkit-box', WebkitLineClamp: 2, WebkitBoxOrient: 'vertical', overflow: 'hidden' }}>
@@ -708,10 +708,10 @@ export default function AdminToursManager({ onNavigate, toast }: AdminToursManag
                     </p>
                   </div>
 
-                  <div style={{ marginTop: '18px', paddingTop: '14px', borderTop: '1px solid rgba(8,31,19,0.06)', display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+                  <div style={{ marginTop: '18px', paddingTop: '14px', borderTop: '1px solid rgba(34, 74, 73,0.06)', display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
                     <div>
                       <span style={{ fontSize: '11px', color: '#525a54', display: 'block' }}>Giá từ</span>
-                      <strong style={{ fontSize: '16px', color: '#081f13', fontFamily: 'monospace' }}>
+                      <strong style={{ fontSize: '16px', color: '#224a49', fontFamily: 'monospace' }}>
                         {(tour.price && tour.price > 0) ? `${tour.price.toLocaleString('vi-VN')} ₫` : '--'}
                       </strong>
                     </div>
@@ -722,7 +722,7 @@ export default function AdminToursManager({ onNavigate, toast }: AdminToursManag
                         style={{
                           width: '50px',
                           height: '32px',
-                          backgroundColor: '#081f13',
+                          backgroundColor: '#224a49',
                           color: '#ffffff',
                           border: 'none',
                           borderRadius: '8px',
@@ -775,14 +775,14 @@ export default function AdminToursManager({ onNavigate, toast }: AdminToursManag
               backgroundColor: 'rgba(249, 250, 247, 0.92)',
               backdropFilter: 'blur(16px)',
               WebkitBackdropFilter: 'blur(16px)',
-              borderBottom: '1px solid rgba(8, 31, 19, 0.08)',
+              borderBottom: '1px solid rgba(34, 74, 73, 0.08)',
               padding: '12px 24px',
               margin: '-28px -28px 24px -28px',
               display: 'flex',
               justifyContent: 'space-between',
               alignItems: 'center',
               gap: '16px',
-              boxShadow: '0 4px 20px -2px rgba(8, 31, 19, 0.04)'
+              boxShadow: '0 4px 20px -2px rgba(34, 74, 73, 0.04)'
             }}>
               {/* Left side: Back Icon Button & Title */}
               <div style={{ display: 'flex', alignItems: 'center', gap: '14px' }}>
@@ -791,9 +791,9 @@ export default function AdminToursManager({ onNavigate, toast }: AdminToursManag
                   title="Quay lại danh sách"
                   onClick={handleBackToList}
                   style={{
-                    border: '1px solid rgba(8, 31, 19, 0.15)',
+                    border: '1px solid rgba(34, 74, 73, 0.15)',
                     backgroundColor: '#ffffff',
-                    color: '#081f13',
+                    color: '#224a49',
                     borderRadius: '10px',
                     width: '38px',
                     height: '38px',
@@ -810,7 +810,7 @@ export default function AdminToursManager({ onNavigate, toast }: AdminToursManag
                 </button>
 
                 <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
-                  <h2 style={{ fontFamily: "'Playfair Display', Georgia, serif", fontSize: '20px', margin: 0, color: '#081f13', fontWeight: 600 }}>
+                  <h2 style={{ fontFamily: "'Playfair Display', Georgia, serif", fontSize: '20px', margin: 0, color: '#224a49', fontWeight: 600 }}>
                     {isCreatingNew ? 'Tạo Tour Retreat Mới' : 'Chỉnh Sửa Chi Tiết Tour'}
                   </h2>
                   <span style={{
@@ -864,7 +864,7 @@ export default function AdminToursManager({ onNavigate, toast }: AdminToursManag
                   style={{
                     backgroundColor: '#ffffff',
                     color: '#475569',
-                    border: '1px solid rgba(8, 31, 19, 0.12)',
+                    border: '1px solid rgba(34, 74, 73, 0.12)',
                     borderRadius: '10px',
                     width: '38px',
                     height: '38px',
@@ -886,7 +886,7 @@ export default function AdminToursManager({ onNavigate, toast }: AdminToursManag
                   title="Lưu Thay Đổi"
                   onClick={handleSave}
                   style={{
-                    backgroundColor: isCreatingNew ? '#059669' : '#081f13',
+                    backgroundColor: isCreatingNew ? '#059669' : '#224a49',
                     color: '#ffffff',
                     border: 'none',
                     borderRadius: '10px',
@@ -898,7 +898,7 @@ export default function AdminToursManager({ onNavigate, toast }: AdminToursManag
                     fontSize: '13px',
                     fontWeight: 700,
                     cursor: 'pointer',
-                    boxShadow: isCreatingNew ? '0 4px 14px rgba(5, 150, 105, 0.25)' : '0 4px 14px rgba(8, 31, 19, 0.2)'
+                    boxShadow: isCreatingNew ? '0 4px 14px rgba(5, 150, 105, 0.25)' : '0 4px 14px rgba(34, 74, 73, 0.2)'
                   }}
                 >
                   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
@@ -936,13 +936,13 @@ export default function AdminToursManager({ onNavigate, toast }: AdminToursManag
                     style={{
                       border: 'none',
                       backgroundColor: activeSection === tab.id ? '#ffffff' : 'transparent',
-                      color: activeSection === tab.id ? '#081f13' : '#4d6453',
+                      color: activeSection === tab.id ? '#224a49' : '#425c5a',
                       borderRadius: '10px',
                       padding: '8px 18px',
                       fontSize: '13px',
                       fontWeight: activeSection === tab.id ? 700 : 500,
                       cursor: 'pointer',
-                      boxShadow: activeSection === tab.id ? '0 2px 8px rgba(8,31,19,0.08)' : 'none',
+                      boxShadow: activeSection === tab.id ? '0 2px 8px rgba(34, 74, 73,0.08)' : 'none',
                       transition: 'all 0.15s ease'
                     }}
                   >
@@ -961,8 +961,8 @@ export default function AdminToursManager({ onNavigate, toast }: AdminToursManag
                   height: '240px',
                   borderRadius: '24px',
                   overflow: 'hidden',
-                  backgroundColor: '#081f13',
-                  boxShadow: '0 4px 20px -2px rgba(8, 31, 19, 0.1)'
+                  backgroundColor: '#224a49',
+                  boxShadow: '0 4px 20px -2px rgba(34, 74, 73, 0.1)'
                 }}>
                   <img
                     src={getImageUrl(tourDraft.heroImage)}
@@ -972,7 +972,7 @@ export default function AdminToursManager({ onNavigate, toast }: AdminToursManag
                   <div style={{
                     position: 'absolute',
                     inset: 0,
-                    background: 'linear-gradient(to top, rgba(8,31,19,0.9), transparent 60%)',
+                    background: 'linear-gradient(to top, rgba(34, 74, 73,0.9), transparent 60%)',
                     padding: '24px',
                     display: 'flex',
                     alignItems: 'flex-end',
@@ -998,7 +998,7 @@ export default function AdminToursManager({ onNavigate, toast }: AdminToursManag
                       type="button"
                       onClick={() => coverFileRef.current?.click()}
                       style={{
-                        backgroundColor: 'rgba(8, 31, 19, 0.85)',
+                        backgroundColor: 'rgba(34, 74, 73, 0.85)',
                         backdropFilter: 'blur(8px)',
                         color: '#ffffff',
                         border: '1px solid rgba(255, 255, 255, 0.25)',
@@ -1015,31 +1015,31 @@ export default function AdminToursManager({ onNavigate, toast }: AdminToursManag
                 </div>
 
                 {/* Form Input Squircle Card */}
-                <div style={{ backgroundColor: '#ffffff', borderRadius: '24px', padding: '28px', border: '1px solid rgba(8, 31, 19, 0.06)', boxShadow: '0 4px 20px -2px rgba(8, 31, 19, 0.05)' }}>
-                  <h3 style={{ fontFamily: "'Playfair Display', Georgia, serif", fontSize: '20px', color: '#081f13', margin: '0 0 20px 0', fontWeight: 600 }}>
+                <div style={{ backgroundColor: '#ffffff', borderRadius: '24px', padding: '28px', border: '1px solid rgba(34, 74, 73, 0.06)', boxShadow: '0 4px 20px -2px rgba(34, 74, 73, 0.05)' }}>
+                  <h3 style={{ fontFamily: "'Playfair Display', Georgia, serif", fontSize: '20px', color: '#224a49', margin: '0 0 20px 0', fontWeight: 600 }}>
                     Thông Tin Chi Tiết Tour
                   </h3>
 
                   <div style={{ display: 'grid', gridTemplateColumns: 'repeat(2, 1fr)', gap: '20px' }}>
                     <div style={{ gridColumn: 'span 2' }}>
-                      <label style={{ fontSize: '12px', fontWeight: 700, color: '#4d6453', textTransform: 'uppercase', marginBottom: '6px', display: 'block' }}>Tên Tour Retreat</label>
+                      <label style={{ fontSize: '12px', fontWeight: 700, color: '#425c5a', textTransform: 'uppercase', marginBottom: '6px', display: 'block' }}>Tên Tour Retreat</label>
                       <input
                         type="text"
                         placeholder="Ví dụ: Hành Trình Tĩnh Tại & Phục Hồi Thân Tâm 3N2Đ"
                         value={tourDraft.title || ''}
                         onChange={(e) => setTourDraft({ ...tourDraft, title: e.target.value })}
-                        style={{ width: '100%', padding: '10px 14px', borderRadius: '10px', border: '1px solid rgba(8, 31, 19, 0.15)', fontSize: '14px' }}
+                        style={{ width: '100%', padding: '10px 14px', borderRadius: '10px', border: '1px solid rgba(34, 74, 73, 0.15)', fontSize: '14px' }}
                       />
                     </div>
 
                     <div style={{ gridColumn: 'span 2' }}>
-                      <label style={{ fontSize: '12px', fontWeight: 700, color: '#4d6453', textTransform: 'uppercase', marginBottom: '6px', display: 'block' }}>Subtitle / Tagline Mới</label>
+                      <label style={{ fontSize: '12px', fontWeight: 700, color: '#425c5a', textTransform: 'uppercase', marginBottom: '6px', display: 'block' }}>Subtitle / Tagline Mới</label>
                       <input
                         type="text"
                         placeholder="Ví dụ: Phục hồi Thân - Tâm - Trí giữa đại ngàn nguyên sơ bạt ngàn..."
                         value={tourDraft.subtitle || ''}
                         onChange={(e) => setTourDraft({ ...tourDraft, subtitle: e.target.value })}
-                        style={{ width: '100%', padding: '10px 14px', borderRadius: '10px', border: '1px solid rgba(8, 31, 19, 0.15)', fontSize: '14px' }}
+                        style={{ width: '100%', padding: '10px 14px', borderRadius: '10px', border: '1px solid rgba(34, 74, 73, 0.15)', fontSize: '14px' }}
                       />
                     </div>
 
@@ -1067,7 +1067,7 @@ export default function AdminToursManager({ onNavigate, toast }: AdminToursManag
                           border: '1px solid #86efac',
                           fontSize: '13.5px',
                           fontWeight: 600,
-                          color: '#081f13',
+                          color: '#224a49',
                           backgroundColor: '#ffffff',
                           cursor: 'pointer'
                         }}
@@ -1082,12 +1082,12 @@ export default function AdminToursManager({ onNavigate, toast }: AdminToursManag
                     </div>
 
                     {/* UNIFIED RETREAT CATEGORIES & HOMEPAGE DISTRIBUTION */}
-                    <div style={{ gridColumn: '1 / -1', backgroundColor: '#fcfdfc', borderRadius: '18px', padding: '22px', border: '1px solid rgba(8, 31, 19, 0.14)', boxShadow: '0 2px 12px rgba(8, 31, 19, 0.04)' }}>
+                    <div style={{ gridColumn: '1 / -1', backgroundColor: '#fcfdfc', borderRadius: '18px', padding: '22px', border: '1px solid rgba(34, 74, 73, 0.14)', boxShadow: '0 2px 12px rgba(34, 74, 73, 0.04)' }}>
 
                       {/* Header & Selected Badges */}
                       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '14px', flexWrap: 'wrap', gap: '8px', borderBottom: '1px solid #eef2ef', paddingBottom: '12px' }}>
                         <div>
-                          <h4 style={{ fontFamily: "'Playfair Display', Georgia, serif", fontSize: '18px', color: '#081f13', margin: 0, fontWeight: 700 }}>
+                          <h4 style={{ fontFamily: "'Playfair Display', Georgia, serif", fontSize: '18px', color: '#224a49', margin: 0, fontWeight: 700 }}>
                             Phân Loại Series Retreat & Vị Trí Hiển Thị Website
                           </h4>
                           <p style={{ fontSize: '12px', color: '#64748b', margin: '2px 0 0 0' }}>
@@ -1110,7 +1110,7 @@ export default function AdminToursManager({ onNavigate, toast }: AdminToursManag
                         ) : (
                           (tourDraft.categories || []).map((catSlug) => {
                             const tagLabels: Record<string, { name: string; color: string }> = {
-                              'chua-lanh': { name: '🌿 Retreat Chữa Lành', color: '#16a34a' },
+                              'chua-lanh': { name: '🌿 Retreat Chữa Lành', color: '#b95c3e' },
                               'bao-ton': { name: '🛡️ Retreat Bảo Tồn', color: '#0284c7' },
                               'thien-nhien': { name: '🌲 Retreat Thiên Nhiên', color: '#ca8a04' },
                               'thien-nguyen': { name: '💖 Retreat Thiện Nguyện', color: '#db2777' },
@@ -1120,8 +1120,8 @@ export default function AdminToursManager({ onNavigate, toast }: AdminToursManag
                               'hot': { name: '🔥 HOT', color: '#dc2626' },
                               'uu-dai-gio-chot': { name: '⚡ Giờ Chót', color: '#ea580c' },
                               'last-minute': { name: '⚡ Flash Sale', color: '#ea580c' },
-                              'moi': { name: '🌟 Mới (NEW)', color: '#16a34a' },
-                              'new': { name: '🌟 NEW', color: '#16a34a' },
+                              'moi': { name: '🌟 Mới (NEW)', color: '#b95c3e' },
+                              'new': { name: '🌟 NEW', color: '#b95c3e' },
                               'bac': { name: '🏔️ Miền Bắc', color: '#475569' },
                               'trung': { name: '🌊 Miền Trung', color: '#475569' },
                               'nam': { name: '🌴 Miền Nam', color: '#475569' },
@@ -1136,7 +1136,7 @@ export default function AdminToursManager({ onNavigate, toast }: AdminToursManag
                                   gap: '5px',
                                   backgroundColor: '#ffffff',
                                   border: `1px solid ${info.color}50`,
-                                  color: '#081f13',
+                                  color: '#224a49',
                                   fontSize: '11.5px',
                                   fontWeight: 700,
                                   padding: '3px 8px',
@@ -1155,7 +1155,7 @@ export default function AdminToursManager({ onNavigate, toast }: AdminToursManag
                       {/* MỤC 1: MENU CỐ ĐỊNH HÀNG TRÊN (TOP FIXED BADGES & HOMEPAGE SECTIONS) */}
                       <div style={{ marginBottom: '18px', backgroundColor: '#ffffff', padding: '16px', borderRadius: '14px', border: '1px solid #e2e8f0' }}>
                         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '10px', flexWrap: 'wrap', gap: '6px' }}>
-                          <strong style={{ fontSize: '13px', color: '#081f13', textTransform: 'uppercase', letterSpacing: '0.04em', display: 'flex', alignItems: 'center', gap: '6px' }}>
+                          <strong style={{ fontSize: '13px', color: '#224a49', textTransform: 'uppercase', letterSpacing: '0.04em', display: 'flex', alignItems: 'center', gap: '6px' }}>
                             <span>⭐ 1. Menu Cố Định Hàng Trên & Ghim Trang Chủ</span>
                           </strong>
                           <span style={{ fontSize: '11.5px', color: '#64748b' }}>
@@ -1255,7 +1255,7 @@ export default function AdminToursManager({ onNavigate, toast }: AdminToursManag
                       {/* MỤC 2: CHỦ ĐỀ SERIES RETREAT (4 CỘT CHÍNH) */}
                       <div style={{ marginBottom: '18px', backgroundColor: '#ffffff', padding: '16px', borderRadius: '14px', border: '1px solid #e2e8f0' }}>
                         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '10px', flexWrap: 'wrap', gap: '6px' }}>
-                          <strong style={{ fontSize: '13px', color: '#081f13', textTransform: 'uppercase', letterSpacing: '0.04em', display: 'flex', alignItems: 'center', gap: '6px' }}>
+                          <strong style={{ fontSize: '13px', color: '#224a49', textTransform: 'uppercase', letterSpacing: '0.04em', display: 'flex', alignItems: 'center', gap: '6px' }}>
                             <span>🌿 2. Chủ Đề Series Retreat Chính (4 Cột Mega Menu)</span>
                             <span style={{ fontSize: '11px', color: '#dc2626', fontWeight: 600 }}>*bắt buộc chọn</span>
                           </strong>
@@ -1274,7 +1274,7 @@ export default function AdminToursManager({ onNavigate, toast }: AdminToursManag
                               activeBg: '#f0fdf4',
                               activeBorder: '#86efac',
                               activeColor: '#166534',
-                              badgeColor: '#16a34a',
+                              badgeColor: '#b95c3e',
                               icon: '🌿'
                             },
                             {
@@ -1348,7 +1348,7 @@ export default function AdminToursManager({ onNavigate, toast }: AdminToursManag
                                 <div style={{ flex: 1 }}>
                                   <div style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
                                     <span style={{ fontSize: '15px' }}>{series.icon}</span>
-                                    <strong style={{ fontSize: '13.5px', color: isSelected ? series.activeColor : '#081f13' }}>
+                                    <strong style={{ fontSize: '13.5px', color: isSelected ? series.activeColor : '#224a49' }}>
                                       {series.title}
                                     </strong>
                                   </div>
@@ -1365,7 +1365,7 @@ export default function AdminToursManager({ onNavigate, toast }: AdminToursManag
                       {/* MỤC 3: PHÂN LOẠI CON TRONG SERIES (6 DÒNG CON) */}
                       <div style={{ marginBottom: '18px', backgroundColor: '#ffffff', padding: '16px', borderRadius: '14px', border: '1px solid #e2e8f0' }}>
                         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '10px', flexWrap: 'wrap', gap: '6px' }}>
-                          <strong style={{ fontSize: '13px', color: '#081f13', textTransform: 'uppercase', letterSpacing: '0.04em', display: 'flex', alignItems: 'center', gap: '6px' }}>
+                          <strong style={{ fontSize: '13px', color: '#224a49', textTransform: 'uppercase', letterSpacing: '0.04em', display: 'flex', alignItems: 'center', gap: '6px' }}>
                             <span>🏷️ 3. Phân Loại Danh Mục Con Trong Series (6 Dòng Con)</span>
                           </strong>
                           <span style={{ fontSize: '11.5px', color: '#64748b' }}>
@@ -1415,7 +1415,7 @@ export default function AdminToursManager({ onNavigate, toast }: AdminToursManag
                                 const next = checked ? Array.from(new Set([...current, 'moi', 'new'])) : current.filter((s) => s !== 'moi' && s !== 'new');
                                 setTourDraft({ ...tourDraft, isNew: checked, categories: next });
                               }}
-                              style={{ width: '18px', height: '18px', accentColor: '#16a34a', cursor: 'pointer' }}
+                              style={{ width: '18px', height: '18px', accentColor: '#b95c3e', cursor: 'pointer' }}
                             />
                           </label>
 
@@ -1504,7 +1504,7 @@ export default function AdminToursManager({ onNavigate, toast }: AdminToursManag
                       {/* MỤC 4: PHÂN LOẠI KHÁCH & PHÊ DUYỆT XUẤT BẢN */}
                       <div style={{ backgroundColor: '#ffffff', padding: '16px', borderRadius: '14px', border: '1px solid #e2e8f0' }}>
                         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '10px', flexWrap: 'wrap', gap: '6px' }}>
-                          <strong style={{ fontSize: '13px', color: '#081f13', textTransform: 'uppercase', letterSpacing: '0.04em', display: 'flex', alignItems: 'center', gap: '6px' }}>
+                          <strong style={{ fontSize: '13px', color: '#224a49', textTransform: 'uppercase', letterSpacing: '0.04em', display: 'flex', alignItems: 'center', gap: '6px' }}>
                             <span>🛡️ 4. Phân Loại Khách & Phê Duyệt Xuất Bản Website</span>
                           </strong>
                         </div>
@@ -1541,7 +1541,7 @@ export default function AdminToursManager({ onNavigate, toast }: AdminToursManag
                               type="checkbox"
                               checked={tourDraft.isAdminApproved !== false && (tourDraft as any).isAdminAprove !== false}
                               onChange={(e) => setTourDraft({ ...tourDraft, isAdminApproved: e.target.checked, isAdminAprove: e.target.checked } as any)}
-                              style={{ width: '20px', height: '20px', accentColor: '#16a34a', cursor: 'pointer' }}
+                              style={{ width: '20px', height: '20px', accentColor: '#b95c3e', cursor: 'pointer' }}
                             />
                           </label>
 
@@ -1551,11 +1551,11 @@ export default function AdminToursManager({ onNavigate, toast }: AdminToursManag
                     </div>
 
                     <div>
-                      <label style={{ fontSize: '12px', fontWeight: 700, color: '#4d6453', textTransform: 'uppercase', marginBottom: '6px', display: 'block' }}>Quốc Gia (Country)</label>
+                      <label style={{ fontSize: '12px', fontWeight: 700, color: '#425c5a', textTransform: 'uppercase', marginBottom: '6px', display: 'block' }}>Quốc Gia (Country)</label>
                       <select
                         value={tourDraft.country || 'Vietnam'}
                         onChange={(e) => setTourDraft({ ...tourDraft, country: e.target.value })}
-                        style={{ width: '100%', padding: '10px 14px', borderRadius: '10px', border: '1px solid rgba(8, 31, 19, 0.15)', fontSize: '14px', backgroundColor: '#ffffff', outline: 'none' }}
+                        style={{ width: '100%', padding: '10px 14px', borderRadius: '10px', border: '1px solid rgba(34, 74, 73, 0.15)', fontSize: '14px', backgroundColor: '#ffffff', outline: 'none' }}
                       >
                         <option value="Vietnam">Việt Nam (Vietnam)</option>
                         <option value="Thailand">Thái Lan (Thailand)</option>
@@ -1568,7 +1568,7 @@ export default function AdminToursManager({ onNavigate, toast }: AdminToursManag
                     </div>
 
                     <div>
-                      <label style={{ fontSize: '12px', fontWeight: 700, color: '#4d6453', textTransform: 'uppercase', marginBottom: '6px', display: 'block' }}>Thành Phố / Điểm Đến (City)</label>
+                      <label style={{ fontSize: '12px', fontWeight: 700, color: '#425c5a', textTransform: 'uppercase', marginBottom: '6px', display: 'block' }}>Thành Phố / Điểm Đến (City)</label>
                       <div style={{ display: 'flex', gap: '8px' }}>
                         <select
                           value={
@@ -1626,7 +1626,7 @@ export default function AdminToursManager({ onNavigate, toast }: AdminToursManag
                               });
                             }
                           }}
-                          style={{ flex: 1, padding: '10px 14px', borderRadius: '10px', border: '1px solid rgba(8, 31, 19, 0.15)', fontSize: '14px', backgroundColor: '#ffffff', outline: 'none' }}
+                          style={{ flex: 1, padding: '10px 14px', borderRadius: '10px', border: '1px solid rgba(34, 74, 73, 0.15)', fontSize: '14px', backgroundColor: '#ffffff', outline: 'none' }}
                         >
                           <option value="">-- Chọn Điểm Đến Có Sẵn --</option>
                           <optgroup label="🏔️ Miền Bắc">
@@ -1678,13 +1678,13 @@ export default function AdminToursManager({ onNavigate, toast }: AdminToursManag
                           placeholder="Hoặc tự gõ địa danh..."
                           value={tourDraft.city || ''}
                           onChange={(e) => setTourDraft({ ...tourDraft, city: e.target.value })}
-                          style={{ flex: 1, padding: '10px 14px', borderRadius: '10px', border: '1px solid rgba(8, 31, 19, 0.15)', fontSize: '14px' }}
+                          style={{ flex: 1, padding: '10px 14px', borderRadius: '10px', border: '1px solid rgba(34, 74, 73, 0.15)', fontSize: '14px' }}
                         />
                       </div>
                     </div>
 
                     <div>
-                      <label style={{ fontSize: '12px', fontWeight: 700, color: '#4d6453', textTransform: 'uppercase', marginBottom: '6px', display: 'block' }}>Phân Vùng Miền (Region)</label>
+                      <label style={{ fontSize: '12px', fontWeight: 700, color: '#425c5a', textTransform: 'uppercase', marginBottom: '6px', display: 'block' }}>Phân Vùng Miền (Region)</label>
                       <select
                         value={tourDraft.region || 'bac'}
                         onChange={(e) => {
@@ -1695,7 +1695,7 @@ export default function AdminToursManager({ onNavigate, toast }: AdminToursManag
                             : currentCats;
                           setTourDraft({ ...tourDraft, region: newRegion as any, categories: nextCats });
                         }}
-                        style={{ width: '100%', padding: '10px 14px', borderRadius: '10px', border: '1px solid rgba(8, 31, 19, 0.15)', fontSize: '14px', backgroundColor: '#ffffff', outline: 'none', fontWeight: 600 }}
+                        style={{ width: '100%', padding: '10px 14px', borderRadius: '10px', border: '1px solid rgba(34, 74, 73, 0.15)', fontSize: '14px', backgroundColor: '#ffffff', outline: 'none', fontWeight: 600 }}
                       >
                         <option value="bac">🏔️ Miền Bắc (Đông Bắc Bộ, Tây Bắc, Đồng Bằng Sông Hồng)</option>
                         <option value="trung">🌊 Miền Trung (Bắc Trung Bộ, Duyên Hải Nam Trung Bộ)</option>
@@ -1706,9 +1706,9 @@ export default function AdminToursManager({ onNavigate, toast }: AdminToursManag
                     </div>
 
                     {/* INTERACTIVE MAP PICKER COMPONENT */}
-                    <div style={{ gridColumn: 'span 2', backgroundColor: '#f9faf7', padding: '20px', borderRadius: '16px', border: '1px solid rgba(8, 31, 19, 0.1)' }}>
+                    <div style={{ gridColumn: 'span 2', backgroundColor: '#f9faf7', padding: '20px', borderRadius: '16px', border: '1px solid rgba(34, 74, 73, 0.1)' }}>
                       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '12px' }}>
-                        <label style={{ fontSize: '13px', fontWeight: 700, color: '#081f13', textTransform: 'uppercase', display: 'flex', alignItems: 'center', gap: '6px', margin: 0 }}>
+                        <label style={{ fontSize: '13px', fontWeight: 700, color: '#224a49', textTransform: 'uppercase', display: 'flex', alignItems: 'center', gap: '6px', margin: 0 }}>
                           📍 Vị Trí Bản Đồ Tương Tác (Destination Map Picker)
                         </label>
                         <span style={{ fontSize: '12px', color: '#059669', fontWeight: 600 }}>🗺️ Live Google Maps Preview</span>
@@ -1742,8 +1742,8 @@ export default function AdminToursManager({ onNavigate, toast }: AdminToursManag
                               padding: '4px 10px',
                               borderRadius: '999px',
                               backgroundColor: '#ffffff',
-                              color: '#081f13',
-                              border: '1px solid rgba(8,31,19,0.15)',
+                              color: '#224a49',
+                              border: '1px solid rgba(34, 74, 73,0.15)',
                               cursor: 'pointer'
                             }}
                           >
@@ -1759,7 +1759,7 @@ export default function AdminToursManager({ onNavigate, toast }: AdminToursManag
                           placeholder="Nhập tên resort, địa chỉ hoặc tọa độ vị trí (Ví dụ: Edensee Resort Đà Lạt)..."
                           value={tourDraft.destinationMap || ''}
                           onChange={(e) => setTourDraft({ ...tourDraft, destinationMap: e.target.value })}
-                          style={{ flex: 1, padding: '10px 14px', borderRadius: '10px', border: '1px solid rgba(8, 31, 19, 0.15)', fontSize: '14px', backgroundColor: '#ffffff' }}
+                          style={{ flex: 1, padding: '10px 14px', borderRadius: '10px', border: '1px solid rgba(34, 74, 73, 0.15)', fontSize: '14px', backgroundColor: '#ffffff' }}
                         />
                         <button
                           type="button"
@@ -1771,7 +1771,7 @@ export default function AdminToursManager({ onNavigate, toast }: AdminToursManag
                             }
                           }}
                           style={{
-                            backgroundColor: '#081f13',
+                            backgroundColor: '#224a49',
                             color: '#ffffff',
                             border: 'none',
                             borderRadius: '10px',
@@ -1787,7 +1787,7 @@ export default function AdminToursManager({ onNavigate, toast }: AdminToursManag
                       </div>
 
                       {/* Live Interactive Map Iframe Preview */}
-                      <div style={{ width: '100%', height: '240px', borderRadius: '14px', overflow: 'hidden', border: '1px solid rgba(8, 31, 19, 0.12)', backgroundColor: '#e2e8f0', boxShadow: 'inset 0 2px 4px rgba(0,0,0,0.05)' }}>
+                      <div style={{ width: '100%', height: '240px', borderRadius: '14px', overflow: 'hidden', border: '1px solid rgba(34, 74, 73, 0.12)', backgroundColor: '#e2e8f0', boxShadow: 'inset 0 2px 4px rgba(0,0,0,0.05)' }}>
                         <iframe
                           title="Destination Map Live Preview"
                           width="100%"
@@ -1805,18 +1805,18 @@ export default function AdminToursManager({ onNavigate, toast }: AdminToursManag
                     </div>
 
                     <div>
-                      <label style={{ fontSize: '12px', fontWeight: 700, color: '#4d6453', textTransform: 'uppercase', marginBottom: '6px', display: 'block' }}>Thời Lượng (Ví dụ: 3 Ngày 2 Đêm)</label>
+                      <label style={{ fontSize: '12px', fontWeight: 700, color: '#425c5a', textTransform: 'uppercase', marginBottom: '6px', display: 'block' }}>Thời Lượng (Ví dụ: 3 Ngày 2 Đêm)</label>
                       <input
                         type="text"
                         placeholder="Ví dụ: 3 Ngày 2 Đêm"
                         value={tourDraft.duration || ''}
                         onChange={(e) => setTourDraft({ ...tourDraft, duration: e.target.value })}
-                        style={{ width: '100%', padding: '10px 14px', borderRadius: '10px', border: '1px solid rgba(8, 31, 19, 0.15)', fontSize: '14px' }}
+                        style={{ width: '100%', padding: '10px 14px', borderRadius: '10px', border: '1px solid rgba(34, 74, 73, 0.15)', fontSize: '14px' }}
                       />
                     </div>
 
                     <div>
-                      <label style={{ fontSize: '12px', fontWeight: 700, color: '#4d6453', textTransform: 'uppercase', marginBottom: '6px', display: 'block' }}>Lịch Khởi Hành (Ví dụ: Hằng tuần)</label>
+                      <label style={{ fontSize: '12px', fontWeight: 700, color: '#425c5a', textTransform: 'uppercase', marginBottom: '6px', display: 'block' }}>Lịch Khởi Hành (Ví dụ: Hằng tuần)</label>
                       <input
                         type="text"
                         placeholder="Ví dụ: Hằng tuần, Thứ 6 Hằng Tuần, Ngày 15 Mỗi Tháng"
@@ -1834,47 +1834,47 @@ export default function AdminToursManager({ onNavigate, toast }: AdminToursManag
                           delete (next as any)._departureDatesText;
                           setTourDraft(next);
                         }}
-                        style={{ width: '100%', padding: '10px 14px', borderRadius: '10px', border: '1px solid rgba(8, 31, 19, 0.15)', fontSize: '14px' }}
+                        style={{ width: '100%', padding: '10px 14px', borderRadius: '10px', border: '1px solid rgba(34, 74, 73, 0.15)', fontSize: '14px' }}
                       />
                     </div>
 
                     <div>
-                      <label style={{ fontSize: '12px', fontWeight: 700, color: '#4d6453', textTransform: 'uppercase', marginBottom: '6px', display: 'block' }}>Khách Sạn / Resort</label>
+                      <label style={{ fontSize: '12px', fontWeight: 700, color: '#425c5a', textTransform: 'uppercase', marginBottom: '6px', display: 'block' }}>Khách Sạn / Resort</label>
                       <input
                         type="text"
                         placeholder="Ví dụ: Edensee Lake Resort & Spa 5 Sao"
                         value={tourDraft.hotel || ''}
                         onChange={(e) => setTourDraft({ ...tourDraft, hotel: e.target.value })}
-                        style={{ width: '100%', padding: '10px 14px', borderRadius: '10px', border: '1px solid rgba(8, 31, 19, 0.15)', fontSize: '14px' }}
+                        style={{ width: '100%', padding: '10px 14px', borderRadius: '10px', border: '1px solid rgba(34, 74, 73, 0.15)', fontSize: '14px' }}
                       />
                     </div>
 
                     <div>
-                      <label style={{ fontSize: '12px', fontWeight: 700, color: '#4d6453', textTransform: 'uppercase', marginBottom: '6px', display: 'block' }}>Phương Tiện Di Chuyển</label>
+                      <label style={{ fontSize: '12px', fontWeight: 700, color: '#425c5a', textTransform: 'uppercase', marginBottom: '6px', display: 'block' }}>Phương Tiện Di Chuyển</label>
                       <input
                         type="text"
                         placeholder="Ví dụ: Xe Limousine VIP 4U 9 chỗ cao cấp"
                         value={tourDraft.transportation || ''}
                         onChange={(e) => setTourDraft({ ...tourDraft, transportation: e.target.value })}
-                        style={{ width: '100%', padding: '10px 14px', borderRadius: '10px', border: '1px solid rgba(8, 31, 19, 0.15)', fontSize: '14px' }}
+                        style={{ width: '100%', padding: '10px 14px', borderRadius: '10px', border: '1px solid rgba(34, 74, 73, 0.15)', fontSize: '14px' }}
                       />
                     </div>
 
                     <div>
-                      <label style={{ fontSize: '12px', fontWeight: 700, color: '#4d6453', textTransform: 'uppercase', marginBottom: '6px', display: 'block' }}>Hãng Hàng Không</label>
+                      <label style={{ fontSize: '12px', fontWeight: 700, color: '#425c5a', textTransform: 'uppercase', marginBottom: '6px', display: 'block' }}>Hãng Hàng Không</label>
                       <input
                         type="text"
                         placeholder="Ví dụ: Vietnam Airlines / Bamboo Airways"
                         value={tourDraft.airline || ''}
                         onChange={(e) => setTourDraft({ ...tourDraft, airline: e.target.value })}
-                        style={{ width: '100%', padding: '10px 14px', borderRadius: '10px', border: '1px solid rgba(8, 31, 19, 0.15)', fontSize: '14px' }}
+                        style={{ width: '100%', padding: '10px 14px', borderRadius: '10px', border: '1px solid rgba(34, 74, 73, 0.15)', fontSize: '14px' }}
                       />
                     </div>
 
                     {/* Dynamic Included List Editor */}
-                    <div style={{ gridColumn: 'span 2', backgroundColor: '#f9faf7', padding: '16px', borderRadius: '16px', border: '1px solid rgba(8, 31, 19, 0.08)' }}>
+                    <div style={{ gridColumn: 'span 2', backgroundColor: '#f9faf7', padding: '16px', borderRadius: '16px', border: '1px solid rgba(34, 74, 73, 0.08)' }}>
                       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '12px' }}>
-                        <label style={{ fontSize: '12px', fontWeight: 700, color: '#4d6453', textTransform: 'uppercase', margin: 0 }}>
+                        <label style={{ fontSize: '12px', fontWeight: 700, color: '#425c5a', textTransform: 'uppercase', margin: 0 }}>
                           Dịch Vụ Bao Gồm Nổi Bật ({tourDraft.included?.length || 0})
                         </label>
                         <button
@@ -1884,7 +1884,7 @@ export default function AdminToursManager({ onNavigate, toast }: AdminToursManag
                             setTourDraft({ ...tourDraft, included: updated });
                           }}
                           style={{
-                            backgroundColor: '#081f13',
+                            backgroundColor: '#224a49',
                             color: '#ffffff',
                             border: 'none',
                             borderRadius: '8px',
@@ -1911,7 +1911,7 @@ export default function AdminToursManager({ onNavigate, toast }: AdminToursManag
                                 updated[incIdx] = e.target.value;
                                 setTourDraft({ ...tourDraft, included: updated });
                               }}
-                              style={{ flex: 1, padding: '8px 12px', borderRadius: '8px', border: '1px solid rgba(8, 31, 19, 0.15)', fontSize: '13px', backgroundColor: '#ffffff' }}
+                              style={{ flex: 1, padding: '8px 12px', borderRadius: '8px', border: '1px solid rgba(34, 74, 73, 0.15)', fontSize: '13px', backgroundColor: '#ffffff' }}
                             />
                             <button
                               type="button"
@@ -1932,9 +1932,9 @@ export default function AdminToursManager({ onNavigate, toast }: AdminToursManag
                     </div>
 
                     {/* Dynamic Excluded List Editor */}
-                    <div style={{ gridColumn: 'span 2', backgroundColor: '#f9faf7', padding: '16px', borderRadius: '16px', border: '1px solid rgba(8, 31, 19, 0.08)' }}>
+                    <div style={{ gridColumn: 'span 2', backgroundColor: '#f9faf7', padding: '16px', borderRadius: '16px', border: '1px solid rgba(34, 74, 73, 0.08)' }}>
                       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '12px' }}>
-                        <label style={{ fontSize: '12px', fontWeight: 700, color: '#4d6453', textTransform: 'uppercase', margin: 0 }}>
+                        <label style={{ fontSize: '12px', fontWeight: 700, color: '#425c5a', textTransform: 'uppercase', margin: 0 }}>
                           Dịch Vụ Không Bao Gồm ({tourDraft.excluded?.length || 0})
                         </label>
                         <button
@@ -1971,7 +1971,7 @@ export default function AdminToursManager({ onNavigate, toast }: AdminToursManag
                                 updated[excIdx] = e.target.value;
                                 setTourDraft({ ...tourDraft, excluded: updated });
                               }}
-                              style={{ flex: 1, padding: '8px 12px', borderRadius: '8px', border: '1px solid rgba(8, 31, 19, 0.15)', fontSize: '13px', backgroundColor: '#ffffff' }}
+                              style={{ flex: 1, padding: '8px 12px', borderRadius: '8px', border: '1px solid rgba(34, 74, 73, 0.15)', fontSize: '13px', backgroundColor: '#ffffff' }}
                             />
                             <button
                               type="button"
@@ -1998,10 +1998,10 @@ export default function AdminToursManager({ onNavigate, toast }: AdminToursManag
             {/* TAB 2: PRICING & DISTRIBUTION */}
             {activeSection === 'pricing-status' && (
               <div style={{ display: 'flex', flexDirection: 'column', gap: '24px' }}>
-                <div style={{ backgroundColor: '#ffffff', borderRadius: '24px', padding: '28px', border: '1px solid rgba(8, 31, 19, 0.06)', boxShadow: '0 4px 20px -2px rgba(8, 31, 19, 0.05)' }}>
+                <div style={{ backgroundColor: '#ffffff', borderRadius: '24px', padding: '28px', border: '1px solid rgba(34, 74, 73, 0.06)', boxShadow: '0 4px 20px -2px rgba(34, 74, 73, 0.05)' }}>
                   <div style={{ marginBottom: '20px', display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', flexWrap: 'wrap', gap: '12px' }}>
                     <div>
-                      <h3 style={{ fontFamily: "'Playfair Display', Georgia, serif", fontSize: '20px', color: '#081f13', margin: '0 0 6px 0', fontWeight: 700 }}>
+                      <h3 style={{ fontFamily: "'Playfair Display', Georgia, serif", fontSize: '20px', color: '#224a49', margin: '0 0 6px 0', fontWeight: 700 }}>
                         Cài Đặt Giá Bán Tự Động (Theo Công Thức Danny @260825)
                       </h3>
                       <p style={{ fontSize: '13px', color: '#64748b', margin: 0 }}>
@@ -2089,7 +2089,7 @@ export default function AdminToursManager({ onNavigate, toast }: AdminToursManag
                     {/* CỘT TRÁI: DỮ LIỆU ĐẦU VÀO */}
                     <div style={{ display: 'flex', flexDirection: 'column', gap: '16px' }}>
                       <div style={{ paddingBottom: '8px', borderBottom: '2px solid #e2e8f0' }}>
-                        <span style={{ fontSize: '12.5px', fontWeight: 800, color: '#006d36', textTransform: 'uppercase', letterSpacing: '0.06em' }}>
+                        <span style={{ fontSize: '12.5px', fontWeight: 800, color: '#224a49', textTransform: 'uppercase', letterSpacing: '0.06em' }}>
                           1. Dữ Liệu Giá Vốn & Tỷ Suất Lợi Nhuận
                         </span>
                       </div>
@@ -2385,50 +2385,50 @@ export default function AdminToursManager({ onNavigate, toast }: AdminToursManag
                 </div>
 
                 {/* Card 2: Ghi Chú Quyền Lợi & Chính Sách Bảo Lưu */}
-                <div style={{ backgroundColor: '#ffffff', borderRadius: '24px', padding: '28px', border: '1px solid rgba(8, 31, 19, 0.06)', boxShadow: '0 4px 20px -2px rgba(8, 31, 19, 0.05)' }}>
-                  <h3 style={{ fontFamily: "'Playfair Display', Georgia, serif", fontSize: '20px', color: '#081f13', margin: '0 0 20px 0', fontWeight: 600 }}>
+                <div style={{ backgroundColor: '#ffffff', borderRadius: '24px', padding: '28px', border: '1px solid rgba(34, 74, 73, 0.06)', boxShadow: '0 4px 20px -2px rgba(34, 74, 73, 0.05)' }}>
+                  <h3 style={{ fontFamily: "'Playfair Display', Georgia, serif", fontSize: '20px', color: '#224a49', margin: '0 0 20px 0', fontWeight: 600 }}>
                     Ghi Chú Quyền Lợi Các Hạng Khách & Chính Sách Đổi Ngày
                   </h3>
 
                   <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '16px', marginBottom: '20px' }}>
                     <div>
-                      <label style={{ fontSize: '12px', fontWeight: 700, color: '#4d6453', textTransform: 'uppercase', marginBottom: '6px', display: 'block' }}>Ghi Chú Người Lớn</label>
+                      <label style={{ fontSize: '12px', fontWeight: 700, color: '#425c5a', textTransform: 'uppercase', marginBottom: '6px', display: 'block' }}>Ghi Chú Người Lớn</label>
                       <input
                         type="text"
                         placeholder="Ví dụ: Bao gồm xe VIP, Resort cao cấp, 100% bữa ăn & liệu trình thiền"
                         value={tourDraft.adultNote || ''}
                         onChange={(e) => setTourDraft({ ...tourDraft, adultNote: e.target.value })}
-                        style={{ width: '100%', padding: '10px 14px', borderRadius: '10px', border: '1px solid rgba(8, 31, 19, 0.15)', fontSize: '13px' }}
+                        style={{ width: '100%', padding: '10px 14px', borderRadius: '10px', border: '1px solid rgba(34, 74, 73, 0.15)', fontSize: '13px' }}
                       />
                     </div>
 
                     <div>
-                      <label style={{ fontSize: '12px', fontWeight: 700, color: '#4d6453', textTransform: 'uppercase', marginBottom: '6px', display: 'block' }}>Ghi Chú Trẻ Em (5-11t)</label>
+                      <label style={{ fontSize: '12px', fontWeight: 700, color: '#425c5a', textTransform: 'uppercase', marginBottom: '6px', display: 'block' }}>Ghi Chú Trẻ Em (5-11t)</label>
                       <input
                         type="text"
                         placeholder="Ví dụ: Hưởng giường riêng & suất ăn trọn gói dành cho trẻ em"
                         value={tourDraft.childNote || ''}
                         onChange={(e) => setTourDraft({ ...tourDraft, childNote: e.target.value })}
-                        style={{ width: '100%', padding: '10px 14px', borderRadius: '10px', border: '1px solid rgba(8, 31, 19, 0.15)', fontSize: '13px' }}
+                        style={{ width: '100%', padding: '10px 14px', borderRadius: '10px', border: '1px solid rgba(34, 74, 73, 0.15)', fontSize: '13px' }}
                       />
                     </div>
 
                     <div>
-                      <label style={{ fontSize: '12px', fontWeight: 700, color: '#4d6453', textTransform: 'uppercase', marginBottom: '6px', display: 'block' }}>Ghi Chú Em Bé (&lt;5t)</label>
+                      <label style={{ fontSize: '12px', fontWeight: 700, color: '#425c5a', textTransform: 'uppercase', marginBottom: '6px', display: 'block' }}>Ghi Chú Em Bé (&lt;5t)</label>
                       <input
                         type="text"
                         placeholder="Ví dụ: Ngồi cùng bố mẹ, miễn phí vé tham quan & phụ thu lưu trú"
                         value={tourDraft.infantNote || ''}
                         onChange={(e) => setTourDraft({ ...tourDraft, infantNote: e.target.value })}
-                        style={{ width: '100%', padding: '10px 14px', borderRadius: '10px', border: '1px solid rgba(8, 31, 19, 0.15)', fontSize: '13px' }}
+                        style={{ width: '100%', padding: '10px 14px', borderRadius: '10px', border: '1px solid rgba(34, 74, 73, 0.15)', fontSize: '13px' }}
                       />
                     </div>
                   </div>
 
                   {/* Dynamic Included List Editor in Tab 2 */}
-                  <div style={{ marginBottom: '20px', backgroundColor: '#f9faf7', padding: '16px', borderRadius: '16px', border: '1px solid rgba(8, 31, 19, 0.08)' }}>
+                  <div style={{ marginBottom: '20px', backgroundColor: '#f9faf7', padding: '16px', borderRadius: '16px', border: '1px solid rgba(34, 74, 73, 0.08)' }}>
                     <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '12px' }}>
-                      <label style={{ fontSize: '12px', fontWeight: 700, color: '#4d6453', textTransform: 'uppercase', margin: 0 }}>
+                      <label style={{ fontSize: '12px', fontWeight: 700, color: '#425c5a', textTransform: 'uppercase', margin: 0 }}>
                         Dịch Vụ Bao Gồm Nổi Bật ({tourDraft.included?.length || 0})
                       </label>
                       <button
@@ -2438,7 +2438,7 @@ export default function AdminToursManager({ onNavigate, toast }: AdminToursManag
                           setTourDraft({ ...tourDraft, included: updated });
                         }}
                         style={{
-                          backgroundColor: '#081f13',
+                          backgroundColor: '#224a49',
                           color: '#ffffff',
                           border: 'none',
                           borderRadius: '8px',
@@ -2465,7 +2465,7 @@ export default function AdminToursManager({ onNavigate, toast }: AdminToursManag
                               updated[incIdx] = e.target.value;
                               setTourDraft({ ...tourDraft, included: updated });
                             }}
-                            style={{ flex: 1, padding: '8px 12px', borderRadius: '8px', border: '1px solid rgba(8, 31, 19, 0.15)', fontSize: '13px', backgroundColor: '#ffffff' }}
+                            style={{ flex: 1, padding: '8px 12px', borderRadius: '8px', border: '1px solid rgba(34, 74, 73, 0.15)', fontSize: '13px', backgroundColor: '#ffffff' }}
                           />
                           <button
                             type="button"
@@ -2487,13 +2487,13 @@ export default function AdminToursManager({ onNavigate, toast }: AdminToursManag
                   </div>
 
                   <div>
-                    <label style={{ fontSize: '12px', fontWeight: 700, color: '#4d6453', textTransform: 'uppercase', marginBottom: '6px', display: 'block' }}>Chính Sách Bảo Lưu & Đổi Ngày Đặc Quyền</label>
+                    <label style={{ fontSize: '12px', fontWeight: 700, color: '#425c5a', textTransform: 'uppercase', marginBottom: '6px', display: 'block' }}>Chính Sách Bảo Lưu & Đổi Ngày Đặc Quyền</label>
                     <textarea
                       rows={3}
                       placeholder="Ví dụ: Đổi ngày khởi hành miễn phí 01 lần trước 07 ngày. Đã bao gồm bảo hiểm du lịch trọn gói mức bồi thường tối đa 100.000.000 VNĐ/vụ."
                       value={tourDraft.bookingPolicyNotes || ''}
                       onChange={(e) => setTourDraft({ ...tourDraft, bookingPolicyNotes: e.target.value })}
-                      style={{ width: '100%', padding: '10px 14px', borderRadius: '10px', border: '1px solid rgba(8, 31, 19, 0.15)', fontSize: '14px', resize: 'vertical' }}
+                      style={{ width: '100%', padding: '10px 14px', borderRadius: '10px', border: '1px solid rgba(34, 74, 73, 0.15)', fontSize: '14px', resize: 'vertical' }}
                     />
                   </div>
                 </div>
@@ -2502,9 +2502,9 @@ export default function AdminToursManager({ onNavigate, toast }: AdminToursManag
 
             {/* TAB 3: HIGHLIGHTS */}
             {activeSection === 'highlights' && (
-              <div style={{ backgroundColor: '#ffffff', borderRadius: '24px', padding: '28px', border: '1px solid rgba(8, 31, 19, 0.06)', boxShadow: '0 4px 20px -2px rgba(8, 31, 19, 0.05)' }}>
+              <div style={{ backgroundColor: '#ffffff', borderRadius: '24px', padding: '28px', border: '1px solid rgba(34, 74, 73, 0.06)', boxShadow: '0 4px 20px -2px rgba(34, 74, 73, 0.05)' }}>
                 <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '20px' }}>
-                  <h3 style={{ fontFamily: "'Playfair Display', Georgia, serif", fontSize: '20px', color: '#081f13', margin: 0, fontWeight: 600 }}>
+                  <h3 style={{ fontFamily: "'Playfair Display', Georgia, serif", fontSize: '20px', color: '#224a49', margin: 0, fontWeight: 600 }}>
                     Danh Sách Điểm Nổi Bật (Highlights)
                   </h3>
                   <button
@@ -2513,7 +2513,7 @@ export default function AdminToursManager({ onNavigate, toast }: AdminToursManag
                       const newHighlights = [...(tourDraft.highlights || []), 'Điểm nổi bật trải nghiệm mới...'];
                       setTourDraft({ ...tourDraft, highlights: newHighlights });
                     }}
-                    style={{ backgroundColor: '#081f13', color: '#ffffff', border: 'none', borderRadius: '10px', padding: '8px 16px', fontSize: '13px', fontWeight: 700, cursor: 'pointer' }}
+                    style={{ backgroundColor: '#224a49', color: '#ffffff', border: 'none', borderRadius: '10px', padding: '8px 16px', fontSize: '13px', fontWeight: 700, cursor: 'pointer' }}
                   >
                     + Thêm Điểm Nổi Bật
                   </button>
@@ -2521,7 +2521,7 @@ export default function AdminToursManager({ onNavigate, toast }: AdminToursManag
 
                 <div style={{ display: 'flex', flexDirection: 'column', gap: '12px' }}>
                   {(tourDraft.highlights || []).map((hl, idx) => (
-                    <div key={idx} style={{ display: 'flex', alignItems: 'center', gap: '12px', padding: '12px 16px', backgroundColor: '#f9faf7', borderRadius: '12px', border: '1px solid rgba(8, 31, 19, 0.08)' }}>
+                    <div key={idx} style={{ display: 'flex', alignItems: 'center', gap: '12px', padding: '12px 16px', backgroundColor: '#f9faf7', borderRadius: '12px', border: '1px solid rgba(34, 74, 73, 0.08)' }}>
                       <span style={{ fontSize: '13px', fontWeight: 700, color: '#059669' }}>#{idx + 1}</span>
                       <input
                         type="text"
@@ -2532,7 +2532,7 @@ export default function AdminToursManager({ onNavigate, toast }: AdminToursManag
                           updated[idx] = e.target.value;
                           setTourDraft({ ...tourDraft, highlights: updated });
                         }}
-                        style={{ flex: 1, border: '1px solid rgba(8, 31, 19, 0.12)', borderRadius: '8px', padding: '8px 12px', fontSize: '14px', backgroundColor: '#ffffff' }}
+                        style={{ flex: 1, border: '1px solid rgba(34, 74, 73, 0.12)', borderRadius: '8px', padding: '8px 12px', fontSize: '14px', backgroundColor: '#ffffff' }}
                       />
                       <button
                         type="button"
@@ -2555,7 +2555,7 @@ export default function AdminToursManager({ onNavigate, toast }: AdminToursManag
             {activeSection === 'itinerary' && (
               <div style={{ display: 'flex', flexDirection: 'column', gap: '24px' }}>
                 <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
-                  <h3 style={{ fontFamily: "'Playfair Display', Georgia, serif", fontSize: '22px', color: '#081f13', margin: 0, fontWeight: 600 }}>
+                  <h3 style={{ fontFamily: "'Playfair Display', Georgia, serif", fontSize: '22px', color: '#224a49', margin: 0, fontWeight: 600 }}>
                     Lịch Trình Chi Tiết ({tourDraft.itinerary?.length || 0} Ngày)
                   </h3>
                   <button
@@ -2572,14 +2572,14 @@ export default function AdminToursManager({ onNavigate, toast }: AdminToursManag
                       };
                       setTourDraft({ ...tourDraft, itinerary: [...(tourDraft.itinerary || []), newDay] });
                     }}
-                    style={{ backgroundColor: '#081f13', color: '#ffffff', border: 'none', borderRadius: '10px', padding: '10px 20px', fontSize: '13px', fontWeight: 700, cursor: 'pointer' }}
+                    style={{ backgroundColor: '#224a49', color: '#ffffff', border: 'none', borderRadius: '10px', padding: '10px 20px', fontSize: '13px', fontWeight: 700, cursor: 'pointer' }}
                   >
                     + Thêm Ngày Mới
                   </button>
                 </div>
 
                 {(tourDraft.itinerary || []).map((dayItem, dayIdx) => (
-                  <div key={dayIdx} style={{ backgroundColor: '#ffffff', borderRadius: '24px', padding: '24px', border: '1px solid rgba(8, 31, 19, 0.08)', boxShadow: '0 4px 20px -2px rgba(8, 31, 19, 0.05)', display: 'flex', flexDirection: 'column', gap: '16px' }}>
+                  <div key={dayIdx} style={{ backgroundColor: '#ffffff', borderRadius: '24px', padding: '24px', border: '1px solid rgba(34, 74, 73, 0.08)', boxShadow: '0 4px 20px -2px rgba(34, 74, 73, 0.05)', display: 'flex', flexDirection: 'column', gap: '16px' }}>
                     <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
                       <span style={{ fontSize: '14px', fontWeight: 800, color: '#059669', backgroundColor: '#dcfce7', padding: '4px 12px', borderRadius: '999px' }}>
                         NGÀY {dayItem.day}
@@ -2613,7 +2613,7 @@ export default function AdminToursManager({ onNavigate, toast }: AdminToursManag
                           updated[dayIdx].title = e.target.value;
                           setTourDraft({ ...tourDraft, itinerary: updated });
                         }}
-                        style={{ width: '100%', padding: '10px 14px', borderRadius: '10px', border: '1px solid rgba(8, 31, 19, 0.15)', fontSize: '14px', fontWeight: 700, boxSizing: 'border-box' }}
+                        style={{ width: '100%', padding: '10px 14px', borderRadius: '10px', border: '1px solid rgba(34, 74, 73, 0.15)', fontSize: '14px', fontWeight: 700, boxSizing: 'border-box' }}
                       />
                     </div>
 
@@ -2630,7 +2630,7 @@ export default function AdminToursManager({ onNavigate, toast }: AdminToursManag
                           updated[dayIdx].description = e.target.value;
                           setTourDraft({ ...tourDraft, itinerary: updated });
                         }}
-                        style={{ width: '100%', padding: '10px 14px', borderRadius: '10px', border: '1px solid rgba(8, 31, 19, 0.15)', fontSize: '13.5px', resize: 'vertical', boxSizing: 'border-box' }}
+                        style={{ width: '100%', padding: '10px 14px', borderRadius: '10px', border: '1px solid rgba(34, 74, 73, 0.15)', fontSize: '13.5px', resize: 'vertical', boxSizing: 'border-box' }}
                       />
                     </div>
 
@@ -2784,7 +2784,7 @@ export default function AdminToursManager({ onNavigate, toast }: AdminToursManag
                             if (el) el.click();
                           }}
                           style={{
-                            backgroundColor: '#081f13',
+                            backgroundColor: '#224a49',
                             color: '#ffffff',
                             border: 'none',
                             borderRadius: '8px',
@@ -2831,9 +2831,9 @@ export default function AdminToursManager({ onNavigate, toast }: AdminToursManag
 
             {/* TAB 5: GALLERY */}
             {activeSection === 'gallery' && (
-              <div style={{ backgroundColor: '#ffffff', borderRadius: '24px', padding: '28px', border: '1px solid rgba(8, 31, 19, 0.06)', boxShadow: '0 4px 20px -2px rgba(8, 31, 19, 0.05)' }}>
+              <div style={{ backgroundColor: '#ffffff', borderRadius: '24px', padding: '28px', border: '1px solid rgba(34, 74, 73, 0.06)', boxShadow: '0 4px 20px -2px rgba(34, 74, 73, 0.05)' }}>
                 <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '20px' }}>
-                  <h3 style={{ fontFamily: "'Playfair Display', Georgia, serif", fontSize: '20px', color: '#081f13', margin: 0, fontWeight: 600 }}>
+                  <h3 style={{ fontFamily: "'Playfair Display', Georgia, serif", fontSize: '20px', color: '#224a49', margin: 0, fontWeight: 600 }}>
                     Bộ Sưu Tập Ảnh Tour ({tourDraft.gallery?.length || 0} Ảnh)
                   </h3>
 
@@ -2847,7 +2847,7 @@ export default function AdminToursManager({ onNavigate, toast }: AdminToursManag
                   <button
                     type="button"
                     onClick={() => galleryFileRef.current?.click()}
-                    style={{ backgroundColor: '#081f13', color: '#ffffff', border: 'none', borderRadius: '10px', padding: '8px 18px', fontSize: '13px', fontWeight: 700, cursor: 'pointer' }}
+                    style={{ backgroundColor: '#224a49', color: '#ffffff', border: 'none', borderRadius: '10px', padding: '8px 18px', fontSize: '13px', fontWeight: 700, cursor: 'pointer' }}
                   >
                     + Upload Ảnh Mới
                   </button>
@@ -2855,7 +2855,7 @@ export default function AdminToursManager({ onNavigate, toast }: AdminToursManag
 
                 <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(180px, 1fr))', gap: '16px' }}>
                   {(tourDraft.gallery || []).map((imgUrl, imgIdx) => (
-                    <div key={imgIdx} style={{ position: 'relative', height: '140px', borderRadius: '16px', overflow: 'hidden', border: '1px solid rgba(8,31,19,0.1)' }}>
+                    <div key={imgIdx} style={{ position: 'relative', height: '140px', borderRadius: '16px', overflow: 'hidden', border: '1px solid rgba(34, 74, 73,0.1)' }}>
                       <img src={getImageUrl(imgUrl)} alt="Gallery Item" style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
                       <button
                         type="button"
@@ -2896,7 +2896,7 @@ export default function AdminToursManager({ onNavigate, toast }: AdminToursManag
                           Vật phẩm mua kèm khi đặt tour
                         </span>
                       </div>
-                      <h3 style={{ fontFamily: "'Playfair Display', Georgia, serif", fontSize: '22px', color: '#081f13', margin: '0 0 6px 0', fontWeight: 700 }}>
+                      <h3 style={{ fontFamily: "'Playfair Display', Georgia, serif", fontSize: '22px', color: '#224a49', margin: '0 0 6px 0', fontWeight: 700 }}>
                         🛍️ Cài Đặt Kollection Đề Xuất Cho Tour Này
                       </h3>
                       <p style={{ fontSize: '13.5px', color: '#475569', margin: 0, maxWidth: '720px', lineHeight: 1.5 }}>
@@ -3190,7 +3190,7 @@ export default function AdminToursManager({ onNavigate, toast }: AdminToursManag
                                 <div style={{ fontSize: '13.5px', fontWeight: 800, color: '#004532' }}>
                                   {crossSellPrice.toLocaleString('vi-VN')} ₫
                                   {currentDiscount > 0 && (
-                                    <span style={{ fontSize: '10px', color: '#16a34a', marginLeft: '4px', fontWeight: 700 }}>(-{currentDiscount}%)</span>
+                                    <span style={{ fontSize: '10px', color: '#b95c3e', marginLeft: '4px', fontWeight: 700 }}>(-{currentDiscount}%)</span>
                                   )}
                                 </div>
                                 <div style={{ fontSize: '11px', color: '#94a3b8', textDecoration: 'line-through' }}>
@@ -3320,7 +3320,7 @@ export default function AdminToursManager({ onNavigate, toast }: AdminToursManag
 
             {/* TAB 6: LIVE PREVIEW */}
             {activeSection === 'live-preview' && (
-              <div style={{ backgroundColor: '#ffffff', borderRadius: '24px', padding: '24px', border: '1px solid rgba(8, 31, 19, 0.08)' }}>
+              <div style={{ backgroundColor: '#ffffff', borderRadius: '24px', padding: '24px', border: '1px solid rgba(34, 74, 73, 0.08)' }}>
                 <div style={{ marginBottom: '16px', padding: '10px 16px', backgroundColor: '#e0f2fe', borderRadius: '12px', color: '#0369a1', fontSize: '13px', fontWeight: 600 }}>
                   💡 Xem trước trực tiếp giao diện hiển thị cho khách hàng (Client Detail View)
                 </div>

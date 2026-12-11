@@ -44,14 +44,14 @@ export default function KollectionSection({ onNavigate }: KollectionSectionProps
     <section
       id="kollection-4u-section"
       style={{
-        background: '#e5efe8',
-        color: '#10201B',
+        background: '#fff5e3',
+        color: '#224a49',
         padding: '120px 0 130px',
         position: 'relative',
         overflow: 'hidden',
         width: '100%',
         borderTop: '1px solid rgba(16, 32, 27, 0.08)',
-        fontFamily: "'Work Sans', 'Plus Jakarta Sans', sans-serif"
+        fontFamily: "'Work Sans', 'Source Sans 3', 'Source Sans Pro', sans-serif"
       }}
     >
       <style>{`
@@ -87,9 +87,9 @@ export default function KollectionSection({ onNavigate }: KollectionSectionProps
           font-weight: 700;
           letter-spacing: 0.14em;
           text-transform: uppercase;
-          color: #10201B;
+          color: #224a49;
           text-decoration: none;
-          border-bottom: 1.5px solid #10201B;
+          border-bottom: 1.5px solid #224a49;
           padding-bottom: 3px;
           cursor: pointer;
           transition: all 0.3s ease;
@@ -97,8 +97,8 @@ export default function KollectionSection({ onNavigate }: KollectionSectionProps
         }
         .kollection-card:hover .kollection-underline-link,
         .kollection-underline-link:hover {
-          color: #006d36;
-          border-bottom-color: #006d36;
+          color: #224a49;
+          border-bottom-color: #224a49;
           letter-spacing: 0.18em;
         }
 
@@ -116,9 +116,9 @@ export default function KollectionSection({ onNavigate }: KollectionSectionProps
         }
         .kollection-filter-btn:hover,
         .kollection-filter-btn.active {
-          background: #10201B;
+          background: #224a49;
           color: #ffffff;
-          border-color: #10201B;
+          border-color: #224a49;
           font-weight: 700;
           box-shadow: 0 4px 16px rgba(16, 32, 27, 0.18);
           transform: translateY(-1px);
@@ -163,9 +163,9 @@ export default function KollectionSection({ onNavigate }: KollectionSectionProps
                 display: 'inline-flex',
                 alignItems: 'center',
                 gap: '8px',
-                background: 'rgba(0, 109, 54, 0.1)',
-                border: '1px solid rgba(0, 109, 54, 0.25)',
-                color: '#006d36',
+                background: 'rgba(34, 74, 73, 0.1)',
+                border: '1px solid rgba(34, 74, 73, 0.25)',
+                color: '#224a49',
                 fontSize: '12px',
                 fontWeight: 800,
                 letterSpacing: '0.18em',
@@ -183,7 +183,7 @@ export default function KollectionSection({ onNavigate }: KollectionSectionProps
               className="kollection-title-italic"
               style={{
                 fontSize: 'clamp(34px, 4.4vw, 56px)',
-                color: '#10201B',
+                color: '#224a49',
                 lineHeight: 1.18,
                 margin: '0 0 16px 0',
                 letterSpacing: '-0.02em'
@@ -289,7 +289,7 @@ export default function KollectionSection({ onNavigate }: KollectionSectionProps
                       ) : p.isExclusive ? (
                         <span
                           style={{
-                            background: '#006d36',
+                            background: '#224a49',
                             color: '#ffffff',
                             fontSize: '11px',
                             fontWeight: 800,
@@ -304,7 +304,7 @@ export default function KollectionSection({ onNavigate }: KollectionSectionProps
                       ) : p.isNewArrival ? (
                         <span
                           style={{
-                            background: '#10201B',
+                            background: '#224a49',
                             color: '#ffffff',
                             fontSize: '11px',
                             fontWeight: 800,
@@ -345,7 +345,7 @@ export default function KollectionSection({ onNavigate }: KollectionSectionProps
                           fontWeight: 600,
                           letterSpacing: '0.12em',
                           textTransform: 'uppercase',
-                          color: '#527059'
+                          color: '#425c5a'
                         }}
                       >
                         {p.category || 'Vật phẩm 4U'}
@@ -361,7 +361,7 @@ export default function KollectionSection({ onNavigate }: KollectionSectionProps
                       className="kollection-title-italic"
                       style={{
                         fontSize: '30px',
-                        color: '#10201B',
+                        color: '#224a49',
                         margin: '0 0 12px 0',
                         lineHeight: 1.25
                       }}
@@ -392,7 +392,7 @@ export default function KollectionSection({ onNavigate }: KollectionSectionProps
                       }}
                     >
                       <div style={{ display: 'flex', alignItems: 'baseline', gap: '10px' }}>
-                        <span style={{ fontSize: '20px', fontWeight: 800, color: '#006d36' }}>
+                        <span style={{ fontSize: '20px', fontWeight: 800, color: '#224a49' }}>
                           {formatPrice(p.price)}
                         </span>
                         {hasDiscount && (
@@ -421,7 +421,7 @@ export default function KollectionSection({ onNavigate }: KollectionSectionProps
                 if (onNavigate) onNavigate('/kollection-4u');
               }}
               style={{
-                background: '#1E4A3D',
+                background: '#224a49',
                 color: '#ffffff',
                 border: 'none',
                 padding: '16px 42px',
@@ -433,7 +433,7 @@ export default function KollectionSection({ onNavigate }: KollectionSectionProps
                 display: 'inline-flex',
                 alignItems: 'center',
                 gap: '10px',
-                boxShadow: '0 10px 30px rgba(30, 74, 61, 0.25)',
+                boxShadow: '0 10px 30px rgba(34, 74, 73, 0.25)',
                 transition: 'all 0.3s ease'
               }}
               onMouseEnter={e => e.currentTarget.style.transform = 'translateY(-2px)'}

@@ -1013,7 +1013,7 @@ export default function AdminCategoriesManager({ toast }: AdminCategoriesManager
             </button>
           </div>
           <div style={{ overflowX: 'auto' }}>
-            <table style={{ width: '100%', borderCollapse: 'collapse', textAlign: 'left', fontFamily: "'Plus Jakarta Sans', sans-serif" }}>
+            <table style={{ width: '100%', borderCollapse: 'collapse', textAlign: 'left', fontFamily: "'Source Sans 3', 'Source Sans Pro', sans-serif" }}>
               <thead>
                 <tr style={{ backgroundColor: '#f8fafc', borderBottom: '1px solid #e5e7eb', fontSize: '12px', fontWeight: 800, color: '#4b5563', textTransform: 'uppercase', letterSpacing: '0.05em' }}>
                   <th style={{ padding: '14px 20px', width: '60px' }}>Icon</th>
@@ -1193,7 +1193,7 @@ export default function AdminCategoriesManager({ toast }: AdminCategoriesManager
             }}
           >
             <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', paddingBottom: '14px', marginBottom: '18px', borderBottom: '1px solid #f1f5f9' }}>
-              <h2 style={{ fontSize: '17px', fontWeight: 800, color: '#081f13', display: 'flex', alignItems: 'center', gap: '8px', margin: 0 }}>
+              <h2 style={{ fontSize: '17px', fontWeight: 800, color: '#224a49', display: 'flex', alignItems: 'center', gap: '8px', margin: 0 }}>
                 <span className="material-symbols-outlined" style={{ color: '#15766e', fontSize: '22px' }}>
                   {isEditing ? 'edit_note' : 'add_circle'}
                 </span>

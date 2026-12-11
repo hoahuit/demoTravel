@@ -91,37 +91,37 @@ export default function AboutPage({ onNavigate, onOpenBooking }: AboutPageProps)
       num: '01',
       title: 'Hành Trình May Đo Giới Hạn',
       desc: 'Nói không với tour công nghiệp đông đúc. Mỗi đoàn tối đa 8 - 12 thành viên để đảm bảo sự riêng tư, tĩnh lặng và phục vụ chu đáo nhất.',
-      icon: <Users size={24} color="#006d36" />
+      icon: <Users size={24} color="#224a49" />
     },
     {
       num: '02',
       title: 'Tọa Độ Nghỉ Dưỡng Biệt Lập',
       desc: 'Tuyển chọn các resort 5 sao ẩn mình giữa thiên nhiên kiệt tác: Six Senses, Amanoi, Legacy Yên Tử, du thuyền Paradise Elegance Hạ Long.',
-      icon: <Compass size={24} color="#006d36" />
+      icon: <Compass size={24} color="#224a49" />
     },
     {
       num: '03',
       title: 'Chuyên Gia Chữa Lành Đồng Hành',
       desc: 'Đội ngũ Huấn luyện viên Yoga, Bác sĩ dinh dưỡng & Master Thiền tận tâm hướng dẫn bạn từng nhịp thở, từng bữa ăn thực dưỡng an lành.',
-      icon: <Heart size={24} color="#006d36" />
+      icon: <Heart size={24} color="#224a49" />
     },
     {
       num: '04',
       title: 'Dịch Vụ Hậu Cần VIP Trọn Gói',
       desc: 'Xe VIP Limousine đưa đón tận nhà, thủ tục check-in đặc quyền không chờ đợi, dịch vụ chăm sóc hành lý và hỗ trợ 24/7 suốt chuyến đi.',
-      icon: <ShieldCheck size={24} color="#006d36" />
+      icon: <ShieldCheck size={24} color="#224a49" />
     },
     {
       num: '05',
       title: 'Ẩm Thực Thực Dưỡng Cao Cấp',
       desc: 'Mỗi món ăn là một vị thuốc tự nhiên từ nông trại hữu cơ chuẩn VietGAP/GlobalGAP, mang lại hương vị thanh khiết và năng lượng sống tích cực.',
-      icon: <Leaf size={24} color="#006d36" />
+      icon: <Leaf size={24} color="#224a49" />
     },
     {
       num: '06',
       title: 'Uy Tín Pháp Lý & Cam Kết Hoàn Hảo',
       desc: 'Giấy phép Lữ Hành Quốc Tế số 79-367/2012/TCDL-GP LHQT, bảo hiểm du lịch quốc tế hạn mức 2.000.000.000 VNĐ bảo chứng sự an tâm tuyệt đối.',
-      icon: <Award size={24} color="#006d36" />
+      icon: <Award size={24} color="#224a49" />
     }
   ];
 
@@ -153,7 +153,7 @@ export default function AboutPage({ onNavigate, onOpenBooking }: AboutPageProps)
   ];
 
   return (
-    <div style={{ backgroundColor: '#ffffff', color: '#10201B', fontFamily: "'Plus Jakarta Sans', sans-serif", width: '100%', overflowX: 'hidden' }}>
+    <div style={{ backgroundColor: '#ffffff', color: '#224a49', fontFamily: "'Source Sans 3', 'Source Sans Pro', sans-serif", width: '100%', overflowX: 'hidden' }}>
 
       {/* 1. CINEMATIC HERO SECTION */}
       <section style={{
@@ -219,7 +219,7 @@ export default function AboutPage({ onNavigate, onOpenBooking }: AboutPageProps)
               <button
                 onClick={() => onOpenBooking ? onOpenBooking() : (onNavigate && onNavigate('/retreats-doc-quyen'))}
                 style={{
-                  background: '#006d36',
+                  background: '#224a49',
                   color: '#ffffff',
                   border: 'none',
                   padding: '15px 36px',
@@ -227,7 +227,7 @@ export default function AboutPage({ onNavigate, onOpenBooking }: AboutPageProps)
                   fontSize: '15px',
                   fontWeight: 700,
                   cursor: 'pointer',
-                  boxShadow: '0 8px 24px rgba(0, 109, 54, 0.4)',
+                  boxShadow: '0 8px 24px rgba(34, 74, 73, 0.4)',
                   transition: 'all 0.3s ease',
                   display: 'inline-flex',
                   alignItems: 'center',
@@ -281,19 +281,19 @@ export default function AboutPage({ onNavigate, onOpenBooking }: AboutPageProps)
           textAlign: 'center'
         }}>
           <div>
-            <div style={{ fontFamily: "'Playfair Display', Georgia, serif", fontSize: '44px', fontWeight: 800, color: '#006d36', lineHeight: 1 }}>14+</div>
+            <div style={{ fontFamily: "'Playfair Display', Georgia, serif", fontSize: '44px', fontWeight: 800, color: '#224a49', lineHeight: 1 }}>14+</div>
             <div style={{ fontSize: '13px', fontWeight: 700, color: '#64748b', marginTop: '8px', textTransform: 'uppercase', letterSpacing: '0.05em' }}>Năm Kinh Nghiệm Lữ Hành</div>
           </div>
           <div>
-            <div style={{ fontFamily: "'Playfair Display', Georgia, serif", fontSize: '44px', fontWeight: 800, color: '#006d36', lineHeight: 1 }}>100%</div>
+            <div style={{ fontFamily: "'Playfair Display', Georgia, serif", fontSize: '44px', fontWeight: 800, color: '#224a49', lineHeight: 1 }}>100%</div>
             <div style={{ fontSize: '13px', fontWeight: 700, color: '#64748b', marginTop: '8px', textTransform: 'uppercase', letterSpacing: '0.05em' }}>Điểm Đến Biệt Lập Nguyên Sơ</div>
           </div>
           <div>
-            <div style={{ fontFamily: "'Playfair Display', Georgia, serif", fontSize: '44px', fontWeight: 800, color: '#006d36', lineHeight: 1 }}>4.98 / 5</div>
+            <div style={{ fontFamily: "'Playfair Display', Georgia, serif", fontSize: '44px', fontWeight: 800, color: '#224a49', lineHeight: 1 }}>4.98 / 5</div>
             <div style={{ fontSize: '13px', fontWeight: 700, color: '#64748b', marginTop: '8px', textTransform: 'uppercase', letterSpacing: '0.05em' }}>Mức Độ Hài Lòng Tuyệt Đối</div>
           </div>
           <div>
-            <div style={{ fontFamily: "'Playfair Display', Georgia, serif", fontSize: '44px', fontWeight: 800, color: '#006d36', lineHeight: 1 }}>1 : 1</div>
+            <div style={{ fontFamily: "'Playfair Display', Georgia, serif", fontSize: '44px', fontWeight: 800, color: '#224a49', lineHeight: 1 }}>1 : 1</div>
             <div style={{ fontSize: '13px', fontWeight: 700, color: '#64748b', marginTop: '8px', textTransform: 'uppercase', letterSpacing: '0.05em' }}>Thiết Kế May Đo Chuyên Sâu</div>
           </div>
         </div>
@@ -310,8 +310,8 @@ export default function AboutPage({ onNavigate, onOpenBooking }: AboutPageProps)
                 gap: '6px',
                 padding: '6px 16px',
                 borderRadius: '999px',
-                background: 'rgba(0, 109, 54, 0.08)',
-                color: '#006d36',
+                background: 'rgba(34, 74, 73, 0.08)',
+                color: '#224a49',
                 fontSize: '12px',
                 fontWeight: 800,
                 letterSpacing: '0.12em',
@@ -325,7 +325,7 @@ export default function AboutPage({ onNavigate, onOpenBooking }: AboutPageProps)
                 fontSize: 'clamp(32px, 4vw, 48px)',
                 fontStyle: 'italic',
                 fontWeight: 600,
-                color: '#10201B',
+                color: '#224a49',
                 margin: '0 0 16px 0'
               }}>
                 Nền Tảng Trải Nghiệm Tại 4U Retreat
@@ -348,8 +348,8 @@ export default function AboutPage({ onNavigate, onOpenBooking }: AboutPageProps)
                   gap: '8px',
                   padding: '12px 24px',
                   borderRadius: '999px',
-                  border: activePillarTab === idx ? '2px solid #006d36' : '1px solid #e2e8f0',
-                  background: activePillarTab === idx ? '#006d36' : '#ffffff',
+                  border: activePillarTab === idx ? '2px solid #224a49' : '1px solid #e2e8f0',
+                  background: activePillarTab === idx ? '#224a49' : '#ffffff',
                   color: activePillarTab === idx ? '#ffffff' : '#334155',
                   fontWeight: 700,
                   fontSize: '14px',
@@ -368,21 +368,21 @@ export default function AboutPage({ onNavigate, onOpenBooking }: AboutPageProps)
             <div style={{
               background: '#f8faf9',
               borderRadius: '28px',
-              border: '1px solid rgba(0, 109, 54, 0.12)',
+              border: '1px solid rgba(34, 74, 73, 0.12)',
               overflow: 'hidden',
               display: 'grid',
               gridTemplateColumns: 'repeat(auto-fit, minmax(340px, 1fr))',
               boxShadow: '0 12px 36px rgba(16, 32, 27, 0.05)'
             }}>
               <div style={{ padding: '48px 40px', display: 'flex', flexDirection: 'column', justifyContent: 'center' }}>
-                <div style={{ fontSize: '13px', fontWeight: 800, color: '#006d36', textTransform: 'uppercase', letterSpacing: '0.1em', marginBottom: '8px' }}>
+                <div style={{ fontSize: '13px', fontWeight: 800, color: '#224a49', textTransform: 'uppercase', letterSpacing: '0.1em', marginBottom: '8px' }}>
                   {pillars[activePillarTab].sub}
                 </div>
                 <h3 style={{
                   fontFamily: "'Playfair Display', Georgia, serif",
                   fontSize: '32px',
                   fontWeight: 700,
-                  color: '#10201B',
+                  color: '#224a49',
                   margin: '0 0 16px 0'
                 }}>
                   {pillars[activePillarTab].title}
@@ -394,7 +394,7 @@ export default function AboutPage({ onNavigate, onOpenBooking }: AboutPageProps)
                 <div style={{ display: 'flex', flexDirection: 'column', gap: '14px' }}>
                   {pillars[activePillarTab].points.map((pt, pIdx) => (
                     <div key={pIdx} style={{ display: 'flex', alignItems: 'flex-start', gap: '12px' }}>
-                      <CheckCircle2 size={18} color="#006d36" style={{ flexShrink: 0, marginTop: '3px' }} />
+                      <CheckCircle2 size={18} color="#224a49" style={{ flexShrink: 0, marginTop: '3px' }} />
                       <span style={{ fontSize: '14.5px', color: '#334155', lineHeight: 1.6 }}>{pt}</span>
                     </div>
                   ))}
@@ -414,7 +414,7 @@ export default function AboutPage({ onNavigate, onOpenBooking }: AboutPageProps)
       </section>
 
       {/* 4. WHY WE STAND OUT — 6 REASONS BENTO GRID */}
-      <section style={{ padding: '110px 0 120px', background: '#e5efe8' }}>
+      <section style={{ padding: '110px 0 120px', background: '#fff5e3' }}>
         <div style={{ maxWidth: '1240px', margin: '0 auto', padding: '0 24px' }}>
           <ScrollReveal>
             <div style={{ textAlign: 'center', marginBottom: '64px' }}>
@@ -424,8 +424,8 @@ export default function AboutPage({ onNavigate, onOpenBooking }: AboutPageProps)
                 gap: '6px',
                 padding: '6px 16px',
                 borderRadius: '999px',
-                background: 'rgba(45, 90, 54, 0.1)',
-                color: '#2d5a36',
+                background: 'rgba(34, 74, 73, 0.1)',
+                color: '#224a49',
                 fontSize: '12px',
                 fontWeight: 800,
                 letterSpacing: '0.12em',
@@ -439,12 +439,12 @@ export default function AboutPage({ onNavigate, onOpenBooking }: AboutPageProps)
                 fontSize: 'clamp(32px, 4vw, 48px)',
                 fontStyle: 'italic',
                 fontWeight: 600,
-                color: '#10201B',
+                color: '#224a49',
                 margin: '0 0 16px 0'
               }}>
                 6 Đặc Quyền Khác Biệt Tại 4U
               </h2>
-              <p style={{ maxWidth: '640px', margin: '0 auto', fontSize: '16px', color: '#527059', lineHeight: 1.7 }}>
+              <p style={{ maxWidth: '640px', margin: '0 auto', fontSize: '16px', color: '#425c5a', lineHeight: 1.7 }}>
                 Những tiêu chuẩn khắt khe tạo nên đẳng cấp và sự hài lòng trọn vẹn trong từng chuyến đi.
               </p>
             </div>
@@ -483,14 +483,14 @@ export default function AboutPage({ onNavigate, onOpenBooking }: AboutPageProps)
                       width: '52px',
                       height: '52px',
                       borderRadius: '14px',
-                      background: 'rgba(0, 109, 54, 0.08)',
+                      background: 'rgba(34, 74, 73, 0.08)',
                       display: 'flex',
                       alignItems: 'center',
                       justifyContent: 'center'
                     }}>
                       {item.icon}
                     </div>
-                    <span style={{ fontFamily: "'Playfair Display', Georgia, serif", fontSize: '28px', fontWeight: 800, color: 'rgba(0, 109, 54, 0.25)' }}>
+                    <span style={{ fontFamily: "'Playfair Display', Georgia, serif", fontSize: '28px', fontWeight: 800, color: 'rgba(34, 74, 73, 0.25)' }}>
                       {item.num}
                     </span>
                   </div>
@@ -498,7 +498,7 @@ export default function AboutPage({ onNavigate, onOpenBooking }: AboutPageProps)
                   <h3 style={{
                     fontSize: '20px',
                     fontWeight: 700,
-                    color: '#10201B',
+                    color: '#224a49',
                     margin: '0 0 12px 0',
                     lineHeight: 1.35
                   }}>
@@ -526,8 +526,8 @@ export default function AboutPage({ onNavigate, onOpenBooking }: AboutPageProps)
                 gap: '6px',
                 padding: '6px 16px',
                 borderRadius: '999px',
-                background: 'rgba(0, 109, 54, 0.08)',
-                color: '#006d36',
+                background: 'rgba(34, 74, 73, 0.08)',
+                color: '#224a49',
                 fontSize: '12px',
                 fontWeight: 800,
                 letterSpacing: '0.12em',
@@ -541,7 +541,7 @@ export default function AboutPage({ onNavigate, onOpenBooking }: AboutPageProps)
                 fontSize: 'clamp(32px, 4vw, 48px)',
                 fontStyle: 'italic',
                 fontWeight: 600,
-                color: '#10201B',
+                color: '#224a49',
                 margin: '0 0 16px 0'
               }}>
                 Hành Trình Tái Sinh Qua Lời Kể
@@ -558,7 +558,7 @@ export default function AboutPage({ onNavigate, onOpenBooking }: AboutPageProps)
               <ScrollReveal key={idx} delay={idx * 100}>
                 <div style={{
                   background: '#fcfdfc',
-                  border: '1px solid rgba(0, 109, 54, 0.12)',
+                  border: '1px solid rgba(34, 74, 73, 0.12)',
                   borderRadius: '24px',
                   padding: '36px 30px',
                   display: 'flex',
@@ -579,8 +579,8 @@ export default function AboutPage({ onNavigate, onOpenBooking }: AboutPageProps)
                   <div style={{
                     fontSize: '11.5px',
                     fontWeight: 700,
-                    color: '#006d36',
-                    background: 'rgba(0, 109, 54, 0.08)',
+                    color: '#224a49',
+                    background: 'rgba(34, 74, 73, 0.08)',
                     padding: '4px 10px',
                     borderRadius: '6px',
                     marginBottom: '18px',
@@ -596,7 +596,7 @@ export default function AboutPage({ onNavigate, onOpenBooking }: AboutPageProps)
                       style={{ width: '46px', height: '46px', borderRadius: '50%', objectFit: 'cover' }}
                     />
                     <div>
-                      <div style={{ fontSize: '15px', fontWeight: 700, color: '#10201B' }}>{item.author}</div>
+                      <div style={{ fontSize: '15px', fontWeight: 700, color: '#224a49' }}>{item.author}</div>
                       <div style={{ fontSize: '12.5px', color: '#64748b' }}>{item.role}</div>
                     </div>
                   </div>
@@ -611,7 +611,7 @@ export default function AboutPage({ onNavigate, onOpenBooking }: AboutPageProps)
       <section style={{ padding: '80px 0 100px', background: '#f8faf9', borderTop: '1px solid rgba(16, 32, 27, 0.06)' }}>
         <div style={{ maxWidth: '1240px', margin: '0 auto', padding: '0 24px', textAlign: 'center' }}>
           <div style={{ maxWidth: '780px', margin: '0 auto 48px' }}>
-            <h3 style={{ fontFamily: "'Playfair Display', Georgia, serif", fontSize: '26px', fontWeight: 700, color: '#10201B', margin: '0 0 12px 0' }}>
+            <h3 style={{ fontFamily: "'Playfair Display', Georgia, serif", fontSize: '26px', fontWeight: 700, color: '#224a49', margin: '0 0 12px 0' }}>
               Bảo Chứng Pháp Lý & An Toàn Tuyệt Đối
             </h3>
             <p style={{ fontSize: '14.5px', color: '#64748b', lineHeight: 1.6, margin: 0 }}>
@@ -638,7 +638,7 @@ export default function AboutPage({ onNavigate, onOpenBooking }: AboutPageProps)
 
       {/* 7. FINAL CTA BANNER */}
       <section style={{
-        background: 'linear-gradient(135deg, #006d36 0%, #142619 100%)',
+        background: 'linear-gradient(135deg, #224a49 0%, #224a49 100%)',
         color: '#ffffff',
         padding: '90px 24px',
         textAlign: 'center'
@@ -663,7 +663,7 @@ export default function AboutPage({ onNavigate, onOpenBooking }: AboutPageProps)
                 onClick={() => onOpenBooking ? onOpenBooking() : (onNavigate && onNavigate('/retreats-doc-quyen'))}
                 style={{
                   background: '#ffffff',
-                  color: '#006d36',
+                  color: '#224a49',
                   border: 'none',
                   padding: '16px 36px',
                   borderRadius: '999px',

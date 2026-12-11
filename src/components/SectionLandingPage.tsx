@@ -121,7 +121,7 @@ export default function SectionLandingPage({
         const text = str || fallback;
         if (!text) return '';
         const clean = text.trim().replace(/^["“”']+|["“”']+$/g, '');
-        return clean.charAt(0).toUpperCase() + clean.slice(1).toLowerCase();
+        return clean.charAt(0) + clean.slice(1).toLowerCase();
     };
 
     const getPillarSpanStyle = (idx: number, total: number): string => {
@@ -417,7 +417,7 @@ export default function SectionLandingPage({
                         <div className="zen-trust-container-full">
                             <div className="zen-section-header" style={{ marginBottom: '40px' }}>
                                 <h2 className="zen-headline-lg">
-                                    {trust.teacher.title ? trust.teacher.title.toUpperCase() : 'CHUYÊN GIA HƯỚNG DẪN'}
+                                    {trust.teacher.title ? trust.teacher.title : 'Chuyên gia hướng dẫn'}
                                 </h2>
                             </div>
 
@@ -439,7 +439,7 @@ export default function SectionLandingPage({
                                         <span style={{ fontFamily: 'var(--zen-font-serif)', fontWeight: 700, color: 'var(--zen-primary)' }}>
                                             {trust.organization?.title || '4U Wellness'}
                                         </span>
-                                        <span style={{ fontSize: '11px', backgroundColor: 'rgba(35, 79, 47, 0.12)', padding: '2px 8px', borderRadius: '4px', color: 'var(--zen-moss-darkest)', fontWeight: 600 }}>
+                                        <span style={{ fontSize: '11px', backgroundColor: 'rgba(34, 74, 73, 0.12)', padding: '2px 8px', borderRadius: '4px', color: 'var(--zen-moss-darkest)', fontWeight: 600 }}>
                                             {trust.organization?.badge || 'Non-profit'}
                                         </span>
                                     </div>

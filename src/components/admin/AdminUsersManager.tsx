@@ -312,7 +312,7 @@ export default function AdminUsersManager({ toast }: AdminUsersManagerProps) {
           </div>
           <h1
             style={{
-              fontFamily: "'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif",
+              fontFamily: "'Source Sans 3', 'Source Sans Pro', -apple-system, BlinkMacSystemFont, sans-serif",
               fontSize: '24px',
               margin: 0,
               color: '#0f172a',

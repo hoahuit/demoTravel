@@ -180,9 +180,9 @@ export default function DestinationsPage({ currentPath = '/diem-den', onNavigate
   return (
     <div
       style={{
-        background: '#e5efe8',
-        color: '#10201B',
-        fontFamily: "'Work Sans', 'Plus Jakarta Sans', sans-serif",
+        background: '#fff5e3',
+        color: '#224a49',
+        fontFamily: "'Work Sans', 'Source Sans 3', 'Source Sans Pro', sans-serif",
         minHeight: '100vh',
         width: '100%',
         overflowX: 'hidden'
@@ -234,9 +234,9 @@ export default function DestinationsPage({ currentPath = '/diem-den', onNavigate
           font-weight: 700;
           letter-spacing: 0.12em;
           text-transform: uppercase;
-          color: #10201B;
+          color: #224a49;
           text-decoration: none;
-          border-bottom: 1.5px solid #10201B;
+          border-bottom: 1.5px solid #224a49;
           padding-bottom: 3px;
           cursor: pointer;
           transition: all 0.3s ease;
@@ -244,15 +244,15 @@ export default function DestinationsPage({ currentPath = '/diem-den', onNavigate
         }
         .zannier-card:hover .zannier-underline-link,
         .zannier-underline-link:hover {
-          color: #006d36;
-          border-bottom-color: #006d36;
+          color: #224a49;
+          border-bottom-color: #224a49;
           letter-spacing: 0.16em;
         }
 
         .destination-search-input:focus {
           outline: none;
-          border-color: #006d36 !important;
-          box-shadow: 0 0 0 3px rgba(0, 109, 54, 0.15) !important;
+          border-color: #224a49 !important;
+          box-shadow: 0 0 0 3px rgba(34, 74, 73, 0.15) !important;
         }
 
         @media (max-width: 992px) {
@@ -308,7 +308,7 @@ export default function DestinationsPage({ currentPath = '/diem-den', onNavigate
                 style={{
                   position: 'absolute',
                   inset: 0,
-                  background: 'linear-gradient(180deg, rgba(6, 16, 11, 0.85) 0%, rgba(6, 16, 11, 0.45) 40%, rgba(16, 32, 27, 0.88) 75%, #e5efe8 100%)'
+                  background: 'linear-gradient(180deg, rgba(6, 16, 11, 0.85) 0%, rgba(6, 16, 11, 0.45) 40%, rgba(16, 32, 27, 0.88) 75%, #fff5e3 100%)'
                 }}
               />
             </div>
@@ -331,10 +331,10 @@ export default function DestinationsPage({ currentPath = '/diem-den', onNavigate
                       display: 'inline-flex',
                       alignItems: 'center',
                       gap: '8px',
-                      background: 'rgba(74, 222, 128, 0.22)',
-                      border: '1px solid rgba(74, 222, 128, 0.5)',
+                      background: 'rgba(185, 92, 62, 0.22)',
+                      border: '1px solid rgba(185, 92, 62, 0.5)',
                       backdropFilter: 'blur(12px)',
-                      color: '#4ade80',
+                      color: '#b95c3e',
                       fontSize: '12px',
                       fontWeight: 800,
                       letterSpacing: '0.18em',
@@ -346,7 +346,7 @@ export default function DestinationsPage({ currentPath = '/diem-den', onNavigate
                     }}
                   >
                     <Sparkles size={14} />
-                    {activeSingleDestination.region?.toUpperCase()} • {activeSingleDestination.country?.toUpperCase()}
+                    {activeSingleDestination.region} • {activeSingleDestination.country}
                   </span>
 
                   <h1
@@ -459,7 +459,7 @@ export default function DestinationsPage({ currentPath = '/diem-den', onNavigate
                               className="zannier-title-italic"
                               style={{
                                 fontSize: 'clamp(26px, 2.6vw, 36px)',
-                                color: '#10201B',
+                                color: '#224a49',
                                 margin: '0 0 14px 0',
                                 lineHeight: 1.25
                               }}
@@ -482,7 +482,7 @@ export default function DestinationsPage({ currentPath = '/diem-den', onNavigate
                                 else if (onOpenBooking) onOpenBooking({ city: activeSingleDestination.name, name: `Khám phá ${attName}` });
                               }}
                               style={{
-                                background: '#006d36',
+                                background: '#224a49',
                                 color: '#ffffff',
                                 border: 'none',
                                 padding: '10px 24px',
@@ -510,10 +510,10 @@ export default function DestinationsPage({ currentPath = '/diem-den', onNavigate
             <ScrollReveal>
               <div style={{ display: 'flex', alignItems: 'flex-end', justifyContent: 'space-between', marginBottom: '52px', flexWrap: 'wrap', gap: '20px' }}>
                 <div>
-                  <span style={{ color: '#006d36', fontSize: '12px', fontWeight: 800, letterSpacing: '0.16em', textTransform: 'uppercase', display: 'block', marginBottom: '10px' }}>
+                  <span style={{ color: '#224a49', fontSize: '12px', fontWeight: 800, letterSpacing: '0.16em', textTransform: 'uppercase', display: 'block', marginBottom: '10px' }}>
                     CURATED EXPERIENCES
                   </span>
-                  <h2 className="zannier-title-italic" style={{ fontSize: 'clamp(32px, 3.8vw, 48px)', color: '#10201B', margin: '0 0 10px 0', lineHeight: 1.2 }}>
+                  <h2 className="zannier-title-italic" style={{ fontSize: 'clamp(32px, 3.8vw, 48px)', color: '#224a49', margin: '0 0 10px 0', lineHeight: 1.2 }}>
                     Hành Trình Tĩnh Dưỡng Tuyển Chọn Tại {activeSingleDestination.name}
                   </h2>
                   <p style={{ fontSize: '16px', color: '#405246', margin: 0, lineHeight: 1.6 }}>
@@ -525,8 +525,8 @@ export default function DestinationsPage({ currentPath = '/diem-den', onNavigate
                   onClick={() => onNavigate(`/tours?city=${encodeURIComponent(activeSingleDestination.name)}`)}
                   style={{
                     background: 'transparent',
-                    border: '1.5px solid #006d36',
-                    color: '#006d36',
+                    border: '1.5px solid #224a49',
+                    color: '#224a49',
                     padding: '12px 26px',
                     borderRadius: '999px',
                     fontSize: '13px',
@@ -538,12 +538,12 @@ export default function DestinationsPage({ currentPath = '/diem-den', onNavigate
                     transition: 'all 0.2s ease'
                   }}
                   onMouseEnter={(e) => {
-                    e.currentTarget.style.background = '#006d36';
+                    e.currentTarget.style.background = '#224a49';
                     e.currentTarget.style.color = '#ffffff';
                   }}
                   onMouseLeave={(e) => {
                     e.currentTarget.style.background = 'transparent';
-                    e.currentTarget.style.color = '#006d36';
+                    e.currentTarget.style.color = '#224a49';
                   }}
                 >
                   <span>Xem Tất Cả Gói Tour</span>
@@ -593,7 +593,7 @@ export default function DestinationsPage({ currentPath = '/diem-den', onNavigate
                             alt={t.title}
                             style={{ width: '100%', height: '100%', objectFit: 'cover' }}
                           />
-                          <div style={{ position: 'absolute', top: '20px', left: '20px', background: '#006d36', color: '#ffffff', fontSize: '12px', fontWeight: 800, padding: '7px 18px', borderRadius: '999px' }}>
+                          <div style={{ position: 'absolute', top: '20px', left: '20px', background: '#224a49', color: '#ffffff', fontSize: '12px', fontWeight: 800, padding: '7px 18px', borderRadius: '999px' }}>
                             {t.duration}
                           </div>
                           <div style={{ position: 'absolute', bottom: '20px', right: '20px', background: 'rgba(0,0,0,0.8)', backdropFilter: 'blur(10px)', color: '#facc15', fontSize: '12.5px', fontWeight: 800, padding: '6px 16px', borderRadius: '999px', display: 'flex', alignItems: 'center', gap: '5px' }}>
@@ -604,14 +604,14 @@ export default function DestinationsPage({ currentPath = '/diem-den', onNavigate
 
                         {/* Tour Info directly on canvas */}
                         <div style={{ padding: '0 4px' }}>
-                          <span style={{ fontSize: '11.5px', fontWeight: 700, color: '#527059', textTransform: 'uppercase', letterSpacing: '0.12em', display: 'block', marginBottom: '8px' }}>
+                          <span style={{ fontSize: '11.5px', fontWeight: 700, color: '#425c5a', textTransform: 'uppercase', letterSpacing: '0.12em', display: 'block', marginBottom: '8px' }}>
                             {t.hotel || 'Resort 5 Sao Biệt Lập'}
                           </span>
                           <h3
                             className="zannier-title-italic"
                             style={{
                               fontSize: 'clamp(26px, 2.6vw, 36px)',
-                              color: '#10201B',
+                              color: '#224a49',
                               margin: '0 0 12px 0',
                               lineHeight: 1.25
                             }}
@@ -627,7 +627,7 @@ export default function DestinationsPage({ currentPath = '/diem-den', onNavigate
                             <div style={{ marginBottom: '20px', display: 'flex', flexDirection: 'column', gap: '8px' }}>
                               {t.highlights.slice(0, 2).map((hl, hlIdx) => (
                                 <div key={hlIdx} style={{ display: 'flex', alignItems: 'center', gap: '8px', fontSize: '13.5px', color: '#2d3d34' }}>
-                                  <CheckCircle2 size={15} style={{ color: '#006d36', flexShrink: 0 }} />
+                                  <CheckCircle2 size={15} style={{ color: '#224a49', flexShrink: 0 }} />
                                   <span style={{ whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>{hl}</span>
                                 </div>
                               ))}
@@ -638,8 +638,8 @@ export default function DestinationsPage({ currentPath = '/diem-den', onNavigate
 
                       <div style={{ padding: '16px 4px 0 4px', borderTop: '1px solid rgba(16,32,27,0.12)', display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '14px' }}>
                         <div>
-                          <span style={{ fontSize: '11px', color: '#527059', display: 'block', textTransform: 'uppercase', letterSpacing: '0.08em', fontWeight: 600 }}>Giá trọn gói / khách</span>
-                          <span style={{ fontSize: '24px', fontWeight: 800, color: '#006d36' }}>
+                          <span style={{ fontSize: '11px', color: '#425c5a', display: 'block', textTransform: 'uppercase', letterSpacing: '0.08em', fontWeight: 600 }}>Giá trọn gói / khách</span>
+                          <span style={{ fontSize: '24px', fontWeight: 800, color: '#224a49' }}>
                             {typeof t.price === 'number' ? `${t.price.toLocaleString('vi-VN')} VNĐ` : 'Liên hệ'}
                           </span>
                         </div>
@@ -647,7 +647,7 @@ export default function DestinationsPage({ currentPath = '/diem-den', onNavigate
                           <button
                             onClick={() => onNavigate(`/tours/${t.slug || t.id}`)}
                             style={{
-                              background: '#10201B',
+                              background: '#224a49',
                               color: '#ffffff',
                               border: 'none',
                               padding: '11px 24px',
@@ -666,7 +666,7 @@ export default function DestinationsPage({ currentPath = '/diem-den', onNavigate
                               else onNavigate(`/tours/${t.slug || t.id}`);
                             }}
                             style={{
-                              background: '#006d36',
+                              background: '#224a49',
                               color: '#ffffff',
                               border: 'none',
                               padding: '11px 26px',
@@ -674,7 +674,7 @@ export default function DestinationsPage({ currentPath = '/diem-den', onNavigate
                               fontSize: '13px',
                               fontWeight: 700,
                               cursor: 'pointer',
-                              boxShadow: '0 4px 14px rgba(0, 109, 54, 0.3)',
+                              boxShadow: '0 4px 14px rgba(34, 74, 73, 0.3)',
                               transition: 'all 0.2s ease'
                             }}
                           >
@@ -689,8 +689,8 @@ export default function DestinationsPage({ currentPath = '/diem-den', onNavigate
             ) : (
               /* Fallback showcase card */
               <div style={{ background: 'transparent', borderRadius: '24px', padding: '64px 40px', textAlign: 'center', border: '1px dashed rgba(16,32,27,0.2)' }}>
-                <Compass size={48} style={{ color: '#006d36', margin: '0 auto 18px' }} />
-                <h3 className="zannier-title-italic" style={{ fontSize: '32px', color: '#10201B', margin: '0 0 14px 0' }}>
+                <Compass size={48} style={{ color: '#224a49', margin: '0 auto 18px' }} />
+                <h3 className="zannier-title-italic" style={{ fontSize: '32px', color: '#224a49', margin: '0 0 14px 0' }}>
                   Hành Trình Tĩnh Dưỡng Signature Tại {activeSingleDestination.name}
                 </h3>
                 <p style={{ fontSize: '16px', color: '#405246', maxWidth: '680px', margin: '0 auto 30px auto', lineHeight: 1.7 }}>
@@ -699,7 +699,7 @@ export default function DestinationsPage({ currentPath = '/diem-den', onNavigate
                 <button
                   onClick={() => handleDestinationAction(activeSingleDestination)}
                   style={{
-                    background: '#006d36',
+                    background: '#224a49',
                     color: '#ffffff',
                     border: 'none',
                     padding: '16px 40px',
@@ -710,7 +710,7 @@ export default function DestinationsPage({ currentPath = '/diem-den', onNavigate
                     display: 'inline-flex',
                     alignItems: 'center',
                     gap: '10px',
-                    boxShadow: '0 6px 22px rgba(0, 109, 54, 0.35)'
+                    boxShadow: '0 6px 22px rgba(34, 74, 73, 0.35)'
                   }}
                 >
                   <span>Yêu Cầu Thiết Kế Tour Tại {activeSingleDestination.name}</span>
@@ -724,10 +724,10 @@ export default function DestinationsPage({ currentPath = '/diem-den', onNavigate
           <section style={{ width: '100%', maxWidth: '100%', boxSizing: 'border-box', padding: '90px 48px 120px', borderTop: '1px solid rgba(16,32,27,0.12)' }}>
             <ScrollReveal>
               <div style={{ textAlign: 'center', marginBottom: '56px' }}>
-                <span style={{ color: '#006d36', fontSize: '12px', fontWeight: 800, letterSpacing: '0.16em', textTransform: 'uppercase', display: 'block', marginBottom: '10px' }}>
+                <span style={{ color: '#224a49', fontSize: '12px', fontWeight: 800, letterSpacing: '0.16em', textTransform: 'uppercase', display: 'block', marginBottom: '10px' }}>
                   MORE TO EXPLORE
                 </span>
-                <h2 className="zannier-title-italic" style={{ fontSize: 'clamp(32px, 3.8vw, 48px)', color: '#10201B', margin: 0 }}>
+                <h2 className="zannier-title-italic" style={{ fontSize: 'clamp(32px, 3.8vw, 48px)', color: '#224a49', margin: 0 }}>
                   Khám Phá Các Miền Danh Thắng Tuyệt Mỹ Khác
                 </h2>
               </div>
@@ -779,10 +779,10 @@ export default function DestinationsPage({ currentPath = '/diem-den', onNavigate
                           />
                         </div>
                         <div style={{ padding: '0 4px' }}>
-                          <span style={{ fontSize: '11px', fontWeight: 700, color: '#527059', textTransform: 'uppercase', letterSpacing: '0.12em', display: 'block', marginBottom: '8px' }}>
+                          <span style={{ fontSize: '11px', fontWeight: 700, color: '#425c5a', textTransform: 'uppercase', letterSpacing: '0.12em', display: 'block', marginBottom: '8px' }}>
                             {otherDest.region}
                           </span>
-                          <h3 className="zannier-title-italic" style={{ fontSize: 'clamp(26px, 2.6vw, 36px)', color: '#10201B', margin: '0 0 10px 0', lineHeight: 1.25 }}>
+                          <h3 className="zannier-title-italic" style={{ fontSize: 'clamp(26px, 2.6vw, 36px)', color: '#224a49', margin: '0 0 10px 0', lineHeight: 1.25 }}>
                             {otherDest.name}
                           </h3>
                           <p style={{ fontSize: '15.5px', color: '#405246', lineHeight: 1.75, margin: '0 0 18px 0', display: '-webkit-box', WebkitLineClamp: 2, WebkitBoxOrient: 'vertical', overflow: 'hidden' }}>
@@ -838,7 +838,7 @@ export default function DestinationsPage({ currentPath = '/diem-den', onNavigate
                 style={{
                   position: 'absolute',
                   inset: 0,
-                  background: 'linear-gradient(180deg, rgba(6, 16, 11, 0.85) 0%, rgba(6, 16, 11, 0.45) 40%, rgba(16, 32, 27, 0.88) 75%, #e5efe8 100%)'
+                  background: 'linear-gradient(180deg, rgba(6, 16, 11, 0.85) 0%, rgba(6, 16, 11, 0.45) 40%, rgba(16, 32, 27, 0.88) 75%, #fff5e3 100%)'
                 }}
               />
             </div>
@@ -859,9 +859,9 @@ export default function DestinationsPage({ currentPath = '/diem-den', onNavigate
                     display: 'inline-flex',
                     alignItems: 'center',
                     gap: '8px',
-                    background: 'rgba(74, 222, 128, 0.22)',
+                    background: 'rgba(185, 92, 62, 0.22)',
                     backdropFilter: 'blur(12px)',
-                    color: '#4ade80',
+                    color: '#b95c3e',
                     fontSize: '12px',
                     fontWeight: 800,
                     letterSpacing: '0.18em',
@@ -869,7 +869,7 @@ export default function DestinationsPage({ currentPath = '/diem-den', onNavigate
                     borderRadius: '999px',
                     textTransform: 'uppercase',
                     marginBottom: '20px',
-                    border: '1px solid rgba(74, 222, 128, 0.4)',
+                    border: '1px solid rgba(185, 92, 62, 0.4)',
                     boxShadow: '0 4px 18px rgba(0, 0, 0, 0.2)'
                   }}
                 >
@@ -960,17 +960,17 @@ export default function DestinationsPage({ currentPath = '/diem-den', onNavigate
                         style={{
                           padding: '10px 20px',
                           borderRadius: '999px',
-                          border: isActive ? '1px solid #006d36' : '1px solid rgba(16, 32, 27, 0.12)',
+                          border: isActive ? '1px solid #224a49' : '1px solid rgba(16, 32, 27, 0.12)',
                           fontSize: '13px',
                           fontWeight: isActive ? 700 : 600,
                           cursor: 'pointer',
                           transition: 'all 0.25s ease',
-                          background: isActive ? '#006d36' : '#ffffff',
+                          background: isActive ? '#224a49' : '#ffffff',
                           color: isActive ? '#ffffff' : '#334155',
                           display: 'inline-flex',
                           alignItems: 'center',
                           gap: '8px',
-                          boxShadow: isActive ? '0 6px 20px rgba(0, 109, 54, 0.3)' : 'none'
+                          boxShadow: isActive ? '0 6px 20px rgba(34, 74, 73, 0.3)' : 'none'
                         }}
                       >
                         <span>{cat.icon}</span>
@@ -1005,7 +1005,7 @@ export default function DestinationsPage({ currentPath = '/diem-den', onNavigate
                       border: '1px solid rgba(16, 32, 27, 0.15)',
                       fontSize: '13px',
                       background: '#ffffff',
-                      color: '#10201B',
+                      color: '#224a49',
                       boxSizing: 'border-box',
                       transition: 'all 0.25s ease'
                     }}
@@ -1032,9 +1032,9 @@ export default function DestinationsPage({ currentPath = '/diem-den', onNavigate
               </div>
 
               {/* Results stats */}
-              <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', fontSize: '13px', color: '#527059', paddingTop: '12px', borderTop: '1px solid rgba(16, 32, 27, 0.06)' }}>
+              <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', fontSize: '13px', color: '#425c5a', paddingTop: '12px', borderTop: '1px solid rgba(16, 32, 27, 0.06)' }}>
                 <span>
-                  Hiển thị <strong style={{ color: '#006d36' }}>{filteredDestinations.length}</strong> điểm đến tuyển chọn
+                  Hiển thị <strong style={{ color: '#224a49' }}>{filteredDestinations.length}</strong> điểm đến tuyển chọn
                 </span>
                 <span style={{ fontStyle: 'italic' }}>
                   Click vào từng điểm đến để xem các thắng cảnh và gói tour độc bản
@@ -1063,8 +1063,8 @@ export default function DestinationsPage({ currentPath = '/diem-den', onNavigate
                   margin: '40px 0'
                 }}
               >
-                <Compass size={48} style={{ color: '#006d36', margin: '0 auto 16px', opacity: 0.7 }} />
-                <h3 className="zannier-title-italic" style={{ fontSize: '28px', color: '#10201B', margin: '0 0 12px 0' }}>
+                <Compass size={48} style={{ color: '#224a49', margin: '0 auto 16px', opacity: 0.7 }} />
+                <h3 className="zannier-title-italic" style={{ fontSize: '28px', color: '#224a49', margin: '0 0 12px 0' }}>
                   Không tìm thấy điểm đến phù hợp
                 </h3>
                 <p style={{ fontSize: '15px', color: '#64748b', maxWidth: '480px', margin: '0 auto 24px auto' }}>
@@ -1076,7 +1076,7 @@ export default function DestinationsPage({ currentPath = '/diem-den', onNavigate
                     setSearchQuery('');
                   }}
                   style={{
-                    background: '#006d36',
+                    background: '#224a49',
                     color: '#fff',
                     border: 'none',
                     padding: '12px 28px',
@@ -1155,7 +1155,7 @@ export default function DestinationsPage({ currentPath = '/diem-den', onNavigate
                               position: 'absolute',
                               bottom: '20px',
                               right: '20px',
-                              background: '#006d36',
+                              background: '#224a49',
                               color: '#ffffff',
                               fontSize: '12px',
                               fontWeight: 800,
@@ -1177,18 +1177,18 @@ export default function DestinationsPage({ currentPath = '/diem-den', onNavigate
                               fontWeight: 700,
                               letterSpacing: '0.12em',
                               textTransform: 'uppercase',
-                              color: '#527059',
+                              color: '#425c5a',
                               marginBottom: '8px'
                             }}
                           >
-                            🗓️ Mùa đẹp nhất: <strong style={{ color: '#006d36' }}>{dest.bestTime || 'Quanh năm'}</strong>
+                            🗓️ Mùa đẹp nhất: <strong style={{ color: '#224a49' }}>{dest.bestTime || 'Quanh năm'}</strong>
                           </span>
 
                           <h2
                             className="zannier-title-italic"
                             style={{
                               fontSize: 'clamp(28px, 2.8vw, 38px)',
-                              color: '#10201B',
+                              color: '#224a49',
                               margin: '0 0 12px 0',
                               lineHeight: 1.25
                             }}
@@ -1259,7 +1259,7 @@ export default function DestinationsPage({ currentPath = '/diem-den', onNavigate
                             handleDestinationAction(dest);
                           }}
                           style={{
-                            background: '#006d36',
+                            background: '#224a49',
                             border: 'none',
                             color: '#ffffff',
                             padding: '10px 24px',
@@ -1268,7 +1268,7 @@ export default function DestinationsPage({ currentPath = '/diem-den', onNavigate
                             fontWeight: 700,
                             cursor: 'pointer',
                             transition: 'all 0.2s ease',
-                            boxShadow: '0 4px 14px rgba(0, 109, 54, 0.25)'
+                            boxShadow: '0 4px 14px rgba(34, 74, 73, 0.25)'
                           }}
                         >
                           Thiết Kế Tour Riêng
@@ -1288,7 +1288,7 @@ export default function DestinationsPage({ currentPath = '/diem-den', onNavigate
       ══════════════════════════════════════════════════════════════ */}
       <section
         style={{
-          background: '#10201B',
+          background: '#224a49',
           color: '#ffffff',
           padding: '100px 32px',
           position: 'relative',
@@ -1308,9 +1308,9 @@ export default function DestinationsPage({ currentPath = '/diem-den', onNavigate
             <span
               style={{
                 display: 'inline-block',
-                background: 'rgba(74, 222, 128, 0.15)',
-                border: '1px solid rgba(74, 222, 128, 0.3)',
-                color: '#4ade80',
+                background: 'rgba(185, 92, 62, 0.15)',
+                border: '1px solid rgba(185, 92, 62, 0.3)',
+                color: '#b95c3e',
                 fontSize: '12px',
                 fontWeight: 800,
                 letterSpacing: '0.16em',
@@ -1365,7 +1365,7 @@ export default function DestinationsPage({ currentPath = '/diem-den', onNavigate
                   else if (onOpenBooking) onOpenBooking(activeSingleDestination ? { city: activeSingleDestination.name } : undefined);
                 }}
                 style={{
-                  background: '#006d36',
+                  background: '#224a49',
                   color: '#ffffff',
                   border: 'none',
                   padding: '16px 36px',
@@ -1373,7 +1373,7 @@ export default function DestinationsPage({ currentPath = '/diem-den', onNavigate
                   fontSize: '14px',
                   fontWeight: 800,
                   cursor: 'pointer',
-                  boxShadow: '0 10px 30px rgba(0, 109, 54, 0.4)',
+                  boxShadow: '0 10px 30px rgba(34, 74, 73, 0.4)',
                   display: 'inline-flex',
                   alignItems: 'center',
                   gap: '10px',

@@ -112,7 +112,7 @@ export default function ProductDetail({ productSlug = 'retreat-chua-lanh', custo
         flexDirection: 'column',
         alignItems: 'center',
         justifyContent: 'center',
-        backgroundColor: '#dce7df',
+        backgroundColor: '#fff5e3',
         padding: '60px 20px',
         gap: '18px'
       }}>
@@ -120,15 +120,15 @@ export default function ProductDetail({ productSlug = 'retreat-chua-lanh', custo
           width: '52px',
           height: '52px',
           borderRadius: '50%',
-          border: '4px solid rgba(8, 31, 19, 0.12)',
-          borderTopColor: '#081f13',
+          border: '4px solid rgba(34, 74, 73, 0.12)',
+          borderTopColor: '#224a49',
           animation: 'spin 0.8s linear infinite'
         }} />
         <div style={{ textAlign: 'center' }}>
-          <h3 style={{ fontFamily: "'Playfair Display', Georgia, serif", fontSize: '20px', color: '#081f13', margin: '0 0 6px 0', fontWeight: 600 }}>
+          <h3 style={{ fontFamily: "'Playfair Display', Georgia, serif", fontSize: '20px', color: '#224a49', margin: '0 0 6px 0', fontWeight: 600 }}>
             Đang tải dữ liệu tour...
           </h3>
-          <p style={{ fontSize: '13px', color: '#4d6453', margin: 0 }}>
+          <p style={{ fontSize: '13px', color: '#425c5a', margin: 0 }}>
             4U Retreat • Vui lòng đợi trong giây lát
           </p>
         </div>
@@ -144,19 +144,19 @@ export default function ProductDetail({ productSlug = 'retreat-chua-lanh', custo
 
   if (!product) {
     return (
-      <div style={{ minHeight: '80vh', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', backgroundColor: '#dce7df', padding: '60px 20px', textAlign: 'center' }}>
-        <div style={{ maxWidth: 480, backgroundColor: '#ffffff', borderRadius: '24px', padding: '36px 28px', boxShadow: '0 8px 30px rgba(8, 31, 19, 0.08)', border: '1px solid rgba(8, 31, 19, 0.08)' }}>
-          <h2 style={{ fontFamily: "'Playfair Display', Georgia, serif", fontSize: '22px', color: '#081f13', marginBottom: 12 }}>
+      <div style={{ minHeight: '80vh', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', backgroundColor: '#fff5e3', padding: '60px 20px', textAlign: 'center' }}>
+        <div style={{ maxWidth: 480, backgroundColor: '#ffffff', borderRadius: '24px', padding: '36px 28px', boxShadow: '0 8px 30px rgba(34, 74, 73, 0.08)', border: '1px solid rgba(34, 74, 73, 0.08)' }}>
+          <h2 style={{ fontFamily: "'Playfair Display', Georgia, serif", fontSize: '22px', color: '#224a49', marginBottom: 12 }}>
             Tour Chưa Sẵn Sàng Hoặc Không Tồn Tại
           </h2>
-          <p style={{ fontSize: '13px', color: '#4d6453', lineHeight: 1.6, marginBottom: 24 }}>
-            Không tìm thấy thông tin tour với định danh: <strong style={{ color: '#081f13' }}>{normalizedSlug}</strong>
+          <p style={{ fontSize: '13px', color: '#425c5a', lineHeight: 1.6, marginBottom: 24 }}>
+            Không tìm thấy thông tin tour với định danh: <strong style={{ color: '#224a49' }}>{normalizedSlug}</strong>
           </p>
           {onBackHome && (
             <button
               onClick={onBackHome}
               style={{
-                backgroundColor: '#081f13',
+                backgroundColor: '#224a49',
                 color: '#ffffff',
                 border: 'none',
                 borderRadius: '10px',
@@ -214,8 +214,8 @@ function ProductDetailView({
 
   const pageData = {
     slug: product.slug,
-    badge1: primaryCategory.toUpperCase(),
-    badge2: product.isExclusive ? 'ĐỘC QUYỀN' : (product.isHot ? 'HOT SELECTION' : '5 STAR'),
+    badge1: primaryCategory,
+    badge2: product.isExclusive ? 'Độc quyền' : (product.isHot ? 'HOT SELECTION' : '5 STAR'),
     title: product.title,
     subtitle: product.subtitle,
     location: product.city,
@@ -270,26 +270,26 @@ function ProductDetailView({
   };
 
   const tabs = [
-    { id: 'Highlight', label: 'TRẢI NGHIỆM ĐỘC BẢN' },
-    { id: 'Itinerary', label: 'LỊCH TRÌNH CHI TIẾT' },
-    { id: 'PriceDescription', label: 'CHI TIẾT BẢNG GIÁ' },
-    { id: 'MapsArea', label: 'BẢN ĐỒ & KHU VỰC' },
+    { id: 'Highlight', label: 'Exclusive Experiences' },
+    { id: 'PriceDescription', label: 'Special Offer' },
+    { id: 'Itinerary', label: 'Classic Car Kollection' },
+    { id: 'MapsArea', label: 'Memories in Motion' },
   ];
 
-  const accentColors = ['#006d36', '#B08A46', '#2E86AB', '#C4956A', '#4ade80', '#D4A955', '#7A9E7E'];
+  const accentColors = ['#224a49', '#b95c3e', '#5b0e5d', '#224a49', '#b95c3e', '#5b0e5d', '#224a49'];
 
   const experienceSlides: SlideData[] = useMemo(() => {
     if (Array.isArray(pageData.highlights) && pageData.highlights.length > 0) {
       return pageData.highlights.map((hl, idx) => {
         const image = (pageData.galleryImages && pageData.galleryImages.length > 0)
           ? pageData.galleryImages[idx % pageData.galleryImages.length]
-          : pageData.heroImage;
+          : (pageData.heroImage || '/images/retro/retro_hero_saigon.jpg');
         return {
           title: hl,
-          subtitle: pageData.location || 'Trải Nghiệm Độc Bản',
+          subtitle: pageData.location || 'Exclusive Experiences',
           description: hl,
           accent: accentColors[idx % accentColors.length],
-          imageUrl: image,
+          imageUrl: image || '/images/retro/retro_hero_saigon.jpg',
         };
       });
     }
@@ -298,8 +298,8 @@ function ProductDetailView({
         title: pageData.title,
         subtitle: pageData.location || pageData.subtitle,
         description: pageData.experiencePara1 || pageData.subtitle,
-        accent: '#006d36',
-        imageUrl: pageData.galleryImages?.[0] || pageData.heroImage,
+        accent: '#224a49',
+        imageUrl: pageData.galleryImages?.[0] || pageData.heroImage || '/images/retro/retro_hero_saigon.jpg',
       }
     ];
   }, [pageData]);
@@ -330,7 +330,7 @@ function ProductDetailView({
     (Array.isArray(product.categories) && product.categories.includes('doc-quyen'));
 
   return (
-    <div style={{ background: '#e5efe8', color: '#191c1c', minHeight: '100vh', fontFamily: '"Be Vietnam Pro", "Plus Jakarta Sans", -apple-system, sans-serif' }}>
+    <div style={{ background: '#fff5e3', color: '#191c1c', minHeight: '100vh', fontFamily: '"Source Sans 3", "Source Sans Pro", -apple-system, sans-serif' }}>
 
       {/* ── 1. HERO SECTION WITH SCROLL EXPANSION ANIMATION ── */}
       <ScrollExpandMedia
@@ -354,21 +354,21 @@ function ProductDetailView({
 
         {/* Subtitle inside Hero container */}
         <div style={{ maxWidth: '1280px', margin: '0 auto', width: '100%', padding: '0 20px 8px', textAlign: 'center' }}>
-          <p style={{ fontSize: 'clamp(1rem, 2.5vw, 1.25rem)', color: '#142619', fontWeight: '700', maxWidth: '760px', margin: '0 auto 16px', lineHeight: '1.55' }}>
+          <p style={{ fontSize: 'clamp(1rem, 2.5vw, 1.25rem)', color: '#224a49', fontWeight: '700', maxWidth: '760px', margin: '0 auto 16px', lineHeight: '1.55' }}>
             {pageData.subtitle}
           </p>
 
-          <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '18px', fontSize: '0.9rem', color: '#415a47', flexWrap: 'wrap', fontWeight: '600' }}>
+          <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '18px', fontSize: '0.9rem', color: '#425c5a', flexWrap: 'wrap', fontWeight: '600' }}>
             <span style={{ display: 'inline-flex', alignItems: 'center', gap: '6px' }}>
-              <MapPin size={16} style={{ color: '#006d36' }} /> {pageData.location}
+              <MapPin size={16} style={{ color: '#224a49' }} /> {pageData.location}
             </span>
             <span>•</span>
             <span style={{ display: 'inline-flex', alignItems: 'center', gap: '6px' }}>
-              <Clock size={16} style={{ color: '#006d36' }} /> {pageData.duration}
+              <Clock size={16} style={{ color: '#224a49' }} /> {pageData.duration}
             </span>
             <span>•</span>
             <span style={{ display: 'inline-flex', alignItems: 'center', gap: '6px' }}>
-              <Star size={16} style={{ color: '#e5a100', fill: '#e5a100' }} /> <strong style={{ color: '#142619' }}>{pageData.ratingValue}</strong>
+              <Star size={16} style={{ color: '#e5a100', fill: '#e5a100' }} /> <strong style={{ color: '#224a49' }}>{pageData.ratingValue}</strong>
             </span>
           </div>
         </div>
@@ -381,16 +381,18 @@ function ProductDetailView({
                 <button
                   key={tab.id}
                   onClick={() => handleTabClick(tab.id)}
+                  className={`pd-subnav-tab-btn ${activeTab === tab.id ? 'active' : ''}`}
                   style={{
                     border: 'none',
                     background: 'none',
-                    fontSize: '0.8rem',
-                    fontWeight: activeTab === tab.id ? '800' : '600',
-                    color: activeTab === tab.id ? '#006d36' : '#5b6561',
-                    borderBottom: activeTab === tab.id ? '2.5px solid #006d36' : '2.5px solid transparent',
+                    fontFamily: "'Source Sans 3', 'Source Sans Pro', sans-serif",
+                    fontSize: '20px',
+                    fontWeight: 600,
+                    color: activeTab === tab.id ? '#b95c3e' : '#224a49',
+                    borderBottom: activeTab === tab.id ? '3px solid #b95c3e' : '3px solid transparent',
                     cursor: 'pointer',
-                    letterSpacing: '0.08em',
-                    padding: '0 6px',
+                    letterSpacing: '0.01em',
+                    padding: '0 8px',
                     height: '100%',
                     whiteSpace: 'nowrap',
                     transition: 'all 0.2s ease',
@@ -405,7 +407,7 @@ function ProductDetailView({
               <div className="pd-subnav-price-box" style={{ textAlign: 'right' }}>
                 <div style={{ fontSize: '0.75rem', color: '#64748b', textTransform: 'uppercase', letterSpacing: '0.04em' }}>Giá trọn gói từ</div>
                 <div style={{ display: 'flex', alignItems: 'baseline', gap: '8px', justifyContent: 'flex-end' }}>
-                  <div style={{ fontSize: '1.1rem', fontWeight: '800', color: '#006d36' }}>{pageData.priceText}</div>
+                  <div style={{ fontSize: '1.1rem', fontWeight: '800', color: '#224a49' }}>{pageData.priceText}</div>
                   {pageData.originalPriceText && (
                     <div style={{ fontSize: '0.85rem', color: '#94a3b8', textDecoration: 'line-through' }}>{pageData.originalPriceText}</div>
                   )}
@@ -416,7 +418,7 @@ function ProductDetailView({
                 className="pd-subnav-cta-btn"
                 onClick={() => onOpenBooking && onOpenBooking(product)}
                 style={{
-                  background: '#062c23',
+                  background: '#224a49',
                   color: '#ffffff',
                   border: 'none',
                   padding: '10px 20px',
@@ -424,7 +426,7 @@ function ProductDetailView({
                   fontWeight: '700',
                   fontSize: '0.85rem',
                   cursor: 'pointer',
-                  boxShadow: '0 4px 14px rgba(6, 44, 35, 0.25)',
+                  boxShadow: '0 4px 14px rgba(34, 74, 73, 0.25)',
                   transition: 'all 0.2s ease',
                 }}
               >
@@ -451,7 +453,7 @@ function ProductDetailView({
                     {/* 4 Core Pillars Highlights */}
                     <div className="pd-highlights-grid">
                       <div className="pd-highlight-item">
-                        <div style={{ width: '40px', height: '40px', borderRadius: '12px', background: 'rgba(0, 109, 54, 0.08)', color: '#006d36', display: 'flex', alignItems: 'center', justifyContent: 'center', marginBottom: '14px' }}>
+                        <div style={{ width: '40px', height: '40px', borderRadius: '12px', background: 'rgba(34, 74, 73, 0.08)', color: '#224a49', display: 'flex', alignItems: 'center', justifyContent: 'center', marginBottom: '14px' }}>
                           <Heart size={20} />
                         </div>
                         <h4 style={{ fontSize: '1.05rem', fontWeight: '800', color: '#191c1c', margin: '0 0 6px' }}>Phục hồi thân tâm</h4>
@@ -475,7 +477,7 @@ function ProductDetailView({
                       </div>
 
                       <div className="pd-highlight-item">
-                        <div style={{ width: '40px', height: '40px', borderRadius: '12px', background: 'rgba(0, 109, 54, 0.08)', color: '#006d36', display: 'flex', alignItems: 'center', justifyContent: 'center', marginBottom: '14px' }}>
+                        <div style={{ width: '40px', height: '40px', borderRadius: '12px', background: 'rgba(34, 74, 73, 0.08)', color: '#224a49', display: 'flex', alignItems: 'center', justifyContent: 'center', marginBottom: '14px' }}>
                           <Tag size={20} />
                         </div>
                         <h4 style={{ fontSize: '1.05rem', fontWeight: '800', color: '#191c1c', margin: '0 0 6px' }}>Thực dưỡng bản địa</h4>
@@ -537,7 +539,7 @@ function ProductDetailView({
                     </div>
                   </div>
 
-                  {/* Main Two-Column Days Navigation & Content Panel */}
+                  {/* Main Two-Column Days Navigation & Content Panel (API-driven) */}
                   <div className="pd-itinerary-layout">
 
                     {/* Left Days Sidebar / Mobile Horizontal Tabs */}
@@ -624,10 +626,10 @@ function ProductDetailView({
                                     {dayMoments.slice(0, 6).map((imgUrl: string, imgIdx: number) => (
                                       <div key={imgIdx} className="pd-itinerary-moment-card">
                                         <img
-                                          src={imgUrl}
+                                          src={imgUrl || '/images/retro/retro_hero_saigon.jpg'}
                                           alt={`Khoảnh khắc ${imgIdx + 1}`}
                                           onError={(e) => {
-                                            (e.currentTarget as HTMLImageElement).src = pageData.heroImage || 'https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1200&q=80';
+                                            (e.currentTarget as HTMLImageElement).src = pageData.heroImage || '/images/retro/retro_hero_saigon.jpg';
                                           }}
                                         />
                                       </div>
@@ -696,7 +698,7 @@ function ProductDetailView({
               {activeTab === 'PriceDescription' && (
                 <div className="pd-price-table-wrapper">
                   <h3 style={{ fontSize: '1.6rem', fontWeight: '800', color: '#191c1c', marginBottom: '24px', display: 'flex', alignItems: 'center', gap: '12px' }}>
-                    <Tag size={24} style={{ color: '#006d36' }} />
+                    <Tag size={24} style={{ color: '#224a49' }} />
                     Chi tiết bảng giá & quyền lợi chuyến đi
                   </h3>
 
@@ -705,9 +707,9 @@ function ProductDetailView({
                     <table className="pd-price-table">
                       <thead>
                         <tr>
-                          <th>HẠNG KHÁCH</th>
-                          <th>ĐƠN GIÁ CHUẨN</th>
-                          <th>GHI CHÚ DỊCH VỤ & QUYỀN LỢI</th>
+                          <th>Hạng khách</th>
+                          <th>Đơn giá chuẩn</th>
+                          <th>Ghi chú dịch vụ & quyền lợi</th>
                         </tr>
                       </thead>
                       <tbody>
@@ -756,14 +758,14 @@ function ProductDetailView({
                   </h4>
                   <div className="pd-inclusions-grid" style={{ marginBottom: '32px' }}>
                     {pageData.inclusions?.map((inc: string, idx: number) => (
-                      <div key={idx} style={{ display: 'flex', alignItems: 'flex-start', gap: '12px', fontSize: '0.98rem', color: '#1e4a3d', background: '#cbe0d0', padding: '12px 16px', borderRadius: '14px', border: '1px solid rgba(45, 90, 54, 0.18)' }}>
-                        <CheckCircle size={20} style={{ color: '#006d36', flexShrink: 0, marginTop: '2px' }} />
+                      <div key={idx} style={{ display: 'flex', alignItems: 'flex-start', gap: '12px', fontSize: '0.98rem', color: '#224a49', background: '#fff5e3', padding: '12px 16px', borderRadius: '14px', border: '1px solid rgba(34, 74, 73, 0.18)' }}>
+                        <CheckCircle size={20} style={{ color: '#224a49', flexShrink: 0, marginTop: '2px' }} />
                         <span style={{ fontWeight: '700' }}>{inc}</span>
                       </div>
                     ))}
                   </div>
 
-                  <div style={{ background: 'rgba(0, 109, 54, 0.05)', border: '1px dashed #006d36', borderRadius: '16px', padding: '20px 24px', fontSize: '0.95rem', color: '#062c23', lineHeight: '1.6' }}>
+                  <div style={{ background: 'rgba(34, 74, 73, 0.05)', border: '1px dashed #224a49', borderRadius: '16px', padding: '20px 24px', fontSize: '0.95rem', color: '#224a49', lineHeight: '1.6' }}>
                     <strong>Chính sách bảo lưu & Đổi ngày đặc quyền:</strong> {pageData.bookingPolicyNotes}
                   </div>
                 </div>
@@ -774,14 +776,14 @@ function ProductDetailView({
                 <div style={{ width: '100%', maxWidth: '100%', margin: 0 }}>
                   <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', flexWrap: 'wrap', gap: '16px', marginBottom: '24px' }}>
                     <div>
-                      <div style={{ display: 'inline-flex', alignItems: 'center', gap: '6px', backgroundColor: '#cbe0d0', color: '#1e4a3d', padding: '4px 14px', borderRadius: '20px', fontSize: '0.78rem', fontWeight: 800, marginBottom: '12px' }}>
-                        <Compass size={14} /> TỌA ĐỘ NGHỈ DƯỠNG
+                      <div style={{ display: 'inline-flex', alignItems: 'center', gap: '6px', backgroundColor: '#fff5e3', color: '#224a49', padding: '4px 14px', borderRadius: '20px', fontSize: '0.78rem', fontWeight: 800, marginBottom: '12px' }}>
+                        <Compass size={14} /> Tọa độ nghỉ dưỡng
                       </div>
-                      <h3 style={{ fontSize: '1.8rem', fontWeight: '800', color: '#10201B', margin: '0 0 8px 0', display: 'flex', alignItems: 'center', gap: '10px' }}>
-                        <MapPin size={28} style={{ color: '#1e4a3d' }} />
+                      <h3 style={{ fontSize: '1.8rem', fontWeight: '800', color: '#224a49', margin: '0 0 8px 0', display: 'flex', alignItems: 'center', gap: '10px' }}>
+                        <MapPin size={28} style={{ color: '#224a49' }} />
                         Vị Trí & Bản Đồ Tọa Độ {pageData.location}
                       </h3>
-                      <p style={{ fontSize: '1rem', color: '#415a47', margin: 0, lineHeight: '1.6', fontWeight: 500 }}>
+                      <p style={{ fontSize: '1rem', color: '#425c5a', margin: 0, lineHeight: '1.6', fontWeight: 500 }}>
                         {pageData.title} — {pageData.location} ({product.country || 'Việt Nam'}). Di chuyển thuận tiện với xe đưa đón VIP riêng biệt.
                       </p>
                     </div>
@@ -794,7 +796,7 @@ function ProductDetailView({
                         display: 'inline-flex',
                         alignItems: 'center',
                         gap: '8px',
-                        backgroundColor: '#10201B',
+                        backgroundColor: '#224a49',
                         color: '#ffffff',
                         padding: '12px 22px',
                         borderRadius: '30px',
@@ -805,7 +807,7 @@ function ProductDetailView({
                         transition: 'all 0.2s ease'
                       }}
                     >
-                      <Navigation size={16} color="#4ade80" />
+                      <Navigation size={16} color="#b95c3e" />
                       <span>Mở Chỉ Đường Google Maps</span>
                     </a>
                   </div>
@@ -818,9 +820,9 @@ function ProductDetailView({
                       height: '520px',
                       borderRadius: '24px',
                       overflow: 'hidden',
-                      border: '1px solid rgba(45, 90, 54, 0.18)',
+                      border: '1px solid rgba(34, 74, 73, 0.18)',
                       boxShadow: '0 10px 30px rgba(0, 0, 0, 0.04)',
-                      backgroundColor: '#dce7df'
+                      backgroundColor: '#fff5e3'
                     }}
                   >
                     <iframe
@@ -837,17 +839,17 @@ function ProductDetailView({
 
                   {/* Location Quick Facts Info Box */}
                   <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: '16px', marginTop: '24px' }}>
-                    <div style={{ background: '#dce7df', padding: '18px 22px', borderRadius: '20px', border: '1px solid rgba(45, 90, 54, 0.18)' }}>
-                      <div style={{ fontSize: '0.78rem', color: '#527059', fontWeight: 800, textTransform: 'uppercase', marginBottom: '4px' }}>Điểm đến</div>
-                      <div style={{ fontSize: '1.1rem', fontWeight: 800, color: '#10201B' }}>{pageData.location}</div>
+                    <div style={{ background: '#fff5e3', padding: '18px 22px', borderRadius: '20px', border: '1px solid rgba(34, 74, 73, 0.18)' }}>
+                      <div style={{ fontSize: '0.78rem', color: '#425c5a', fontWeight: 800, textTransform: 'uppercase', marginBottom: '4px' }}>Điểm đến</div>
+                      <div style={{ fontSize: '1.1rem', fontWeight: 800, color: '#224a49' }}>{pageData.location}</div>
                     </div>
-                    <div style={{ background: '#dce7df', padding: '18px 22px', borderRadius: '20px', border: '1px solid rgba(45, 90, 54, 0.18)' }}>
-                      <div style={{ fontSize: '0.78rem', color: '#527059', fontWeight: 800, textTransform: 'uppercase', marginBottom: '4px' }}>Phương tiện vận chuyển</div>
-                      <div style={{ fontSize: '1.1rem', fontWeight: 800, color: '#10201B' }}>{product.transportation || 'Xe VIP Limousine 4U'}</div>
+                    <div style={{ background: '#fff5e3', padding: '18px 22px', borderRadius: '20px', border: '1px solid rgba(34, 74, 73, 0.18)' }}>
+                      <div style={{ fontSize: '0.78rem', color: '#425c5a', fontWeight: 800, textTransform: 'uppercase', marginBottom: '4px' }}>Phương tiện vận chuyển</div>
+                      <div style={{ fontSize: '1.1rem', fontWeight: 800, color: '#224a49' }}>{product.transportation || 'Xe VIP Limousine 4U'}</div>
                     </div>
-                    <div style={{ background: '#dce7df', padding: '18px 22px', borderRadius: '20px', border: '1px solid rgba(45, 90, 54, 0.18)' }}>
-                      <div style={{ fontSize: '0.78rem', color: '#527059', fontWeight: 800, textTransform: 'uppercase', marginBottom: '4px' }}>Khách sạn / Resort</div>
-                      <div style={{ fontSize: '1.1rem', fontWeight: 800, color: '#10201B' }}>{product.hotel || 'Resort 5 Sao Cao Cấp'}</div>
+                    <div style={{ background: '#fff5e3', padding: '18px 22px', borderRadius: '20px', border: '1px solid rgba(34, 74, 73, 0.18)' }}>
+                      <div style={{ fontSize: '0.78rem', color: '#425c5a', fontWeight: 800, textTransform: 'uppercase', marginBottom: '4px' }}>Khách sạn / Resort</div>
+                      <div style={{ fontSize: '1.1rem', fontWeight: 800, color: '#224a49' }}>{product.hotel || 'Resort 5 Sao Cao Cấp'}</div>
                     </div>
                   </div>
                 </div>
@@ -858,11 +860,11 @@ function ProductDetailView({
             {activeTab === 'PriceDescription' && (
               <div>
                 <div className="pd-sidebar-card">
-                  <div style={{ fontSize: '0.75rem', fontWeight: '700', color: '#5b6561', textTransform: 'uppercase', letterSpacing: '0.1em', marginBottom: '6px' }}>
-                    GIÁ CHUYẾN ĐỊNH
+                  <div style={{ fontSize: '0.75rem', fontWeight: '700', color: '#5b6561', letterSpacing: '0.02em', marginBottom: '6px' }}>
+                    Giá chuyến đi
                   </div>
                   <div style={{ display: 'flex', alignItems: 'baseline', gap: '8px', flexWrap: 'wrap' }}>
-                    <span style={{ fontSize: '2rem', fontWeight: '800', color: '#006d36' }}>{pageData.priceText}</span>
+                    <span style={{ fontSize: '2rem', fontWeight: '800', color: '#224a49' }}>{pageData.priceText}</span>
                     {pageData.originalPriceText && (
                       <span style={{ fontSize: '1.1rem', color: '#94a3b8', textDecoration: 'line-through' }}>{pageData.originalPriceText}</span>
                     )}
@@ -936,7 +938,7 @@ function ProductDetailView({
                     }}
                     style={{
                       width: '100%',
-                      background: 'linear-gradient(135deg, #062c23 0%, #006d36 100%)',
+                      background: 'linear-gradient(135deg, #224a49 0%, #224a49 100%)',
                       color: '#ffffff',
                       border: 'none',
                       padding: '16px',
@@ -944,7 +946,7 @@ function ProductDetailView({
                       fontWeight: '800',
                       fontSize: '1rem',
                       cursor: 'pointer',
-                      boxShadow: '0 6px 20px rgba(6, 44, 35, 0.35)',
+                      boxShadow: '0 6px 20px rgba(34, 74, 73, 0.35)',
                       display: 'flex',
                       alignItems: 'center',
                       justifyContent: 'center',
@@ -960,20 +962,20 @@ function ProductDetailView({
 
                   {/* Why choose us */}
                   <div style={{ borderTop: '1px solid #e1e3e2', paddingTop: '24px', marginTop: '24px', display: 'flex', flexDirection: 'column', gap: '14px' }}>
-                    <p style={{ fontSize: '0.72rem', fontWeight: '700', color: '#414845', textTransform: 'uppercase', letterSpacing: '0.1em', textAlign: 'center', margin: 0 }}>
-                      VÌ SAO CHỌN 4U TOURS
+                    <p style={{ fontSize: '0.72rem', fontWeight: '700', color: '#414845', letterSpacing: '0.02em', textAlign: 'center', margin: 0 }}>
+                      Vì sao chọn 4U Tours
                     </p>
 
                     <div style={{ display: 'flex', alignItems: 'center', gap: '10px', color: '#414845', fontSize: '0.9rem', fontWeight: '500' }}>
-                      <CheckCircle size={18} style={{ color: '#006d36', flexShrink: 0 }} />
+                      <CheckCircle size={18} style={{ color: '#224a49', flexShrink: 0 }} />
                       <span>Hướng dẫn viên & Chuyên gia bản địa am hiểu</span>
                     </div>
                     <div style={{ display: 'flex', alignItems: 'center', gap: '10px', color: '#414845', fontSize: '0.9rem', fontWeight: '500' }}>
-                      <CheckCircle size={18} style={{ color: '#006d36', flexShrink: 0 }} />
+                      <CheckCircle size={18} style={{ color: '#224a49', flexShrink: 0 }} />
                       <span>Xe di chuyển riêng tư cao cấp suốt tuyến</span>
                     </div>
                     <div style={{ display: 'flex', alignItems: 'center', gap: '10px', color: '#414845', fontSize: '0.9rem', fontWeight: '500' }}>
-                      <CheckCircle size={18} style={{ color: '#006d36', flexShrink: 0 }} />
+                      <CheckCircle size={18} style={{ color: '#224a49', flexShrink: 0 }} />
                       <span>Quy mô nhóm nhỏ ấm cúng, thiết kế riêng</span>
                     </div>
                   </div>
@@ -1000,7 +1002,7 @@ function ProductDetailView({
           background: 'rgba(255, 255, 255, 0.96)',
           backdropFilter: 'blur(20px)',
           WebkitBackdropFilter: 'blur(20px)',
-          borderTop: '1px solid rgba(45, 90, 54, 0.15)',
+          borderTop: '1px solid rgba(34, 74, 73, 0.15)',
           padding: '12px 20px',
           display: 'none',
           alignItems: 'center',
@@ -1010,7 +1012,7 @@ function ProductDetailView({
       >
         <div>
           <div style={{ fontSize: '0.72rem', color: '#64748b', fontWeight: 600, textTransform: 'uppercase', letterSpacing: '0.04em' }}>Giá trọn gói từ</div>
-          <div style={{ fontSize: '1.15rem', fontWeight: 800, color: '#006d36' }}>{pageData.priceAdult}</div>
+          <div style={{ fontSize: '1.15rem', fontWeight: 800, color: '#224a49' }}>{pageData.priceAdult}</div>
         </div>
         <button
           type="button"
@@ -1029,13 +1031,13 @@ function ProductDetailView({
           style={{
             padding: '12px 26px',
             borderRadius: '999px',
-            background: 'linear-gradient(135deg, #062c23 0%, #006d36 100%)',
+            background: 'linear-gradient(135deg, #224a49 0%, #224a49 100%)',
             color: '#ffffff',
             fontWeight: 800,
             fontSize: '0.92rem',
             border: 'none',
             cursor: 'pointer',
-            boxShadow: '0 4px 14px rgba(0, 109, 54, 0.35)',
+            boxShadow: '0 4px 14px rgba(34, 74, 73, 0.35)',
             display: 'flex',
             alignItems: 'center',
             gap: '6px'

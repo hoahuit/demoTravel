@@ -504,15 +504,15 @@ export default function AdminVisualLandingEditor({
         <div className="zen-root admin-visual-editor-root" style={{ width: '100%', maxWidth: '100%', margin: 0, position: 'relative' }}>
             <style>{`
                 .admin-inline-editable:hover {
-                    outline: 2px dashed #006d36 !important;
-                    background-color: rgba(0, 109, 54, 0.08) !important;
-                    box-shadow: 0 0 0 2px rgba(0, 109, 54, 0.15);
+                    outline: 2px dashed #224a49 !important;
+                    background-color: rgba(34, 74, 73, 0.08) !important;
+                    box-shadow: 0 0 0 2px rgba(34, 74, 73, 0.15);
                 }
                 .admin-inline-editable:focus {
-                    outline: 2px solid #006d36 !important;
+                    outline: 2px solid #224a49 !important;
                     background-color: #ffffff !important;
                     color: #0f172a !important;
-                    box-shadow: 0 4px 16px rgba(0, 109, 54, 0.2);
+                    box-shadow: 0 4px 16px rgba(34, 74, 73, 0.2);
                     padding: 2px 6px;
                 }
                 .admin-card-container {
@@ -554,8 +554,8 @@ export default function AdminVisualLandingEditor({
                     padding: 28px 20px;
                     border-radius: 20px;
                     border: 2px dashed #86efac;
-                    background-color: rgba(0, 109, 54, 0.03);
-                    color: #006d36;
+                    background-color: rgba(34, 74, 73, 0.03);
+                    color: #224a49;
                     cursor: pointer;
                     font-size: 14px;
                     font-weight: 700;
@@ -563,10 +563,10 @@ export default function AdminVisualLandingEditor({
                     min-height: 140px;
                 }
                 .admin-add-item-card:hover {
-                    background-color: rgba(0, 109, 54, 0.08);
-                    border-color: #006d36;
+                    background-color: rgba(34, 74, 73, 0.08);
+                    border-color: #224a49;
                     transform: translateY(-2px);
-                    box-shadow: 0 6px 20px rgba(0, 109, 54, 0.1);
+                    box-shadow: 0 6px 20px rgba(34, 74, 73, 0.1);
                 }
                 .admin-img-overlay {
                     position: absolute;
@@ -731,9 +731,9 @@ export default function AdminVisualLandingEditor({
                                 style={{
                                     padding: '10px 24px',
                                     borderRadius: '999px',
-                                    border: '1.5px dashed #006d36',
+                                    border: '1.5px dashed #224a49',
                                     backgroundColor: '#e8f5e9',
-                                    color: '#006d36',
+                                    color: '#224a49',
                                     fontSize: '13.5px',
                                     fontWeight: 700,
                                     cursor: 'pointer',
@@ -779,7 +779,7 @@ export default function AdminVisualLandingEditor({
                                         }}
                                         disabled={isUploadingAboutImg}
                                         style={{
-                                            background: '#006d36',
+                                            background: '#224a49',
                                             color: '#fff',
                                             border: 'none',
                                             padding: '8px 18px',
@@ -891,9 +891,9 @@ export default function AdminVisualLandingEditor({
                                         style={{
                                             padding: '7px 16px',
                                             borderRadius: '8px',
-                                            border: '1.5px dashed #006d36',
+                                            border: '1.5px dashed #224a49',
                                             backgroundColor: '#e8f5e9',
-                                            color: '#006d36',
+                                            color: '#224a49',
                                             fontSize: '12.5px',
                                             fontWeight: 700,
                                             cursor: 'pointer',
@@ -974,9 +974,9 @@ export default function AdminVisualLandingEditor({
                                 style={{
                                     padding: '10px 24px',
                                     borderRadius: '999px',
-                                    border: '1.5px dashed #006d36',
+                                    border: '1.5px dashed #224a49',
                                     backgroundColor: '#e8f5e9',
-                                    color: '#006d36',
+                                    color: '#224a49',
                                     fontSize: '13.5px',
                                     fontWeight: 700,
                                     cursor: 'pointer',
@@ -1054,9 +1054,9 @@ export default function AdminVisualLandingEditor({
                                 style={{
                                     padding: '10px 24px',
                                     borderRadius: '999px',
-                                    border: '1.5px dashed #006d36',
+                                    border: '1.5px dashed #224a49',
                                     backgroundColor: '#e8f5e9',
-                                    color: '#006d36',
+                                    color: '#224a49',
                                     fontSize: '13.5px',
                                     fontWeight: 700,
                                     cursor: 'pointer',
@@ -1112,7 +1112,7 @@ export default function AdminVisualLandingEditor({
                                             }}
                                             disabled={isUploadingTeacherImg}
                                             style={{
-                                                background: '#006d36',
+                                                background: '#224a49',
                                                 color: '#fff',
                                                 border: 'none',
                                                 padding: '6px 14px',
@@ -1172,7 +1172,7 @@ export default function AdminVisualLandingEditor({
                                                 onSave={(val) => updateOrganizationField('title', val)}
                                             />
                                         </span>
-                                        <span style={{ fontSize: '11px', backgroundColor: 'rgba(35, 79, 47, 0.12)', padding: '2px 8px', borderRadius: '4px', color: 'var(--zen-moss-darkest)', fontWeight: 600 }}>
+                                        <span style={{ fontSize: '11px', backgroundColor: 'rgba(34, 74, 73, 0.12)', padding: '2px 8px', borderRadius: '4px', color: 'var(--zen-moss-darkest)', fontWeight: 600 }}>
                                             <EditableText
                                                 value={trust.organization?.badge || 'Non-profit'}
                                                 onSave={(val) => updateOrganizationField('badge', val)}
@@ -1264,9 +1264,9 @@ export default function AdminVisualLandingEditor({
                                     style={{
                                         padding: '10px 24px',
                                         borderRadius: '999px',
-                                        border: '1.5px dashed #006d36',
+                                        border: '1.5px dashed #224a49',
                                         backgroundColor: '#e8f5e9',
-                                        color: '#006d36',
+                                        color: '#224a49',
                                         fontSize: '13.5px',
                                         fontWeight: 700,
                                         cursor: 'pointer',
@@ -1348,9 +1348,9 @@ export default function AdminVisualLandingEditor({
                                     style={{
                                         padding: '12px 28px',
                                         borderRadius: '12px',
-                                        border: '2px dashed #006d36',
-                                        backgroundColor: 'rgba(0, 109, 54, 0.04)',
-                                        color: '#006d36',
+                                        border: '2px dashed #224a49',
+                                        backgroundColor: 'rgba(34, 74, 73, 0.04)',
+                                        color: '#224a49',
                                         fontSize: '14px',
                                         fontWeight: 700,
                                         cursor: 'pointer',
@@ -1359,8 +1359,8 @@ export default function AdminVisualLandingEditor({
                                         gap: '8px',
                                         transition: 'all 0.15s ease'
                                     }}
-                                    onMouseEnter={(e) => (e.currentTarget.style.backgroundColor = 'rgba(0, 109, 54, 0.1)')}
-                                    onMouseLeave={(e) => (e.currentTarget.style.backgroundColor = 'rgba(0, 109, 54, 0.04)')}
+                                    onMouseEnter={(e) => (e.currentTarget.style.backgroundColor = 'rgba(34, 74, 73, 0.1)')}
+                                    onMouseLeave={(e) => (e.currentTarget.style.backgroundColor = 'rgba(34, 74, 73, 0.04)')}
                                 >
                                     <PlusCircle size={18} />
                                     <span>+ Thêm Câu Hỏi & Trả Lời FAQ Mới</span>

@@ -56,10 +56,10 @@ export interface FixedBadgeItem {
 }
 
 const DEFAULT_FIXED_PARENT_MENUS: FixedBadgeItem[] = [
-  { label: 'Retreats ĐỘC QUYỀN', href: '/retreat/docquyen', isHighlight: true, icon: 'workspace_premium', color: '#facc15', iconColor: '#facc15' },
+  { label: 'Retreats độc quyền', href: '/retreat/docquyen', isHighlight: true, icon: 'workspace_premium', color: '#facc15', iconColor: '#facc15' },
   { label: 'Retreats Mới', href: '/retreat/sapkhoihanh', isHighlight: false, icon: 'calendar_today', color: '#ffffff', iconColor: '#ffffff' },
-  { label: 'KHÔNG THỂ BỎ LỠ', href: '/retreat/khongthebolo', isHighlight: false, icon: 'local_fire_department', color: '#ffffff', iconColor: '#ffffff' },
-  { label: 'Ưu Đãi GIỜ CHÓT', href: '/retreat/uudaigiochot', isHighlight: false, icon: 'timer', color: '#ffffff', iconColor: '#ffffff' }
+  { label: 'Không thể bỏ lỡ', href: '/retreat/khongthebolo', isHighlight: false, icon: 'local_fire_department', color: '#ffffff', iconColor: '#ffffff' },
+  { label: 'Ưu đãi giờ chót', href: '/retreat/uudaigiochot', isHighlight: false, icon: 'timer', color: '#ffffff', iconColor: '#ffffff' }
 ];
 
 const ICON_MAP: Record<string, LucideIcon> = {
@@ -380,7 +380,7 @@ export default function Header({
           title: parent.name,
           hasSubmenu: false,
           href: `/${parent.slug}`,
-          headerTitle: parent.name.toUpperCase(),
+          headerTitle: parent.name,
           icon: getCategoryIcon(parent),
           color: parent.color || '#ffffff',
           iconColor: parent.iconColor || parent.color || '#ffffff',
@@ -424,9 +424,9 @@ export default function Header({
           title: child.name,
           subtitle: child.description,
           icon: getCategoryIcon(child),
-          color: child.color || '#4ade80',
-          iconColor: child.iconColor || child.color || '#4ade80',
-          borderColor: child.color ? `${child.color}55` : 'rgba(74, 222, 128, 0.3)',
+          color: child.color || '#b95c3e',
+          iconColor: child.iconColor || child.color || '#b95c3e',
+          borderColor: child.color ? `${child.color}55` : 'rgba(185, 92, 62, 0.3)',
           directHref: items.length === 0 ? `/${parent.slug}/${child.slug}` : undefined,
           items
         };
@@ -437,7 +437,7 @@ export default function Header({
         title: parent.name,
         hasSubmenu: true,
         href: `/${parent.slug}`,
-        headerTitle: parent.name.toUpperCase(),
+        headerTitle: parent.name,
         icon: getCategoryIcon(parent),
         color: parent.color || '#ffffff',
         iconColor: parent.iconColor || parent.color || '#ffffff',
@@ -465,16 +465,16 @@ export default function Header({
         }}
         style={{
           background: activeCategory
-            ? 'rgba(13, 23, 16, 0.88)'
+            ? 'rgba(34, 74, 73, 0.88)'
             : scrolled
-              ? 'rgba(13, 23, 16, 0.88)'
+              ? 'rgba(34, 74, 73, 0.88)'
               : 'linear-gradient(to bottom, rgba(0, 0, 0, 0.75) 0%, rgba(0, 0, 0, 0) 100%)',
           backdropFilter:
             activeCategory || scrolled ? 'blur(24px) saturate(180%)' : 'none',
           WebkitBackdropFilter:
             activeCategory || scrolled ? 'blur(24px) saturate(180%)' : 'none',
           borderBottom: scrolled
-            ? '1px solid rgba(74, 124, 89, 0.28)'
+            ? '1px solid rgba(34, 74, 73, 0.28)'
             : 'none',
           boxShadow: scrolled ? '0 10px 30px rgba(0, 0, 0, 0.45)' : 'none'
         }}
@@ -495,8 +495,8 @@ export default function Header({
             onMouseLeave={(e) => (e.currentTarget.style.opacity = '0.92')}
           >
             <img
-              src="/Logo-4U-Wellness.png"
-              alt="4U Wellness Logo"
+              src="/images/retro-rides-logo.png"
+              alt="Retro Rides Logo"
               className="main-header-logo-img"
             />
           </a>
@@ -522,18 +522,18 @@ export default function Header({
                   className="main-header-badge-link"
                   style={{
                     color:
-                      b.color || (b.isHighlight && !activeCategory ? '#4ade80' : '#ffffff'),
+                      b.color || (b.isHighlight && !activeCategory ? '#b95c3e' : '#ffffff'),
                     fontWeight: b.isHighlight ? 800 : 700
                   }}
                   onMouseEnter={(e) => {
                     setActiveCategory(null);
                     e.currentTarget.style.transform = 'translateY(-1px)';
-                    e.currentTarget.style.color = '#4ade80';
+                    e.currentTarget.style.color = '#b95c3e';
                   }}
                   onMouseLeave={(e) => {
                     e.currentTarget.style.transform = 'none';
                     e.currentTarget.style.color =
-                      b.color || (b.isHighlight && !activeCategory ? '#4ade80' : '#ffffff');
+                      b.color || (b.isHighlight && !activeCategory ? '#b95c3e' : '#ffffff');
                   }}
                 >
                   {renderMenuIcon(b.icon, 16, b.iconColor || b.color || (b.isHighlight ? '#facc15' : undefined))}
@@ -592,13 +592,13 @@ export default function Header({
                           onClick={() => handleScrollToLandingSection(item.targetId)}
                           style={{
                             background: isActive
-                              ? 'linear-gradient(135deg, rgba(74, 222, 128, 0.22) 0%, rgba(34, 197, 94, 0.15) 100%)'
+                              ? 'linear-gradient(135deg, rgba(185, 92, 62, 0.22) 0%, rgba(34, 197, 94, 0.15) 100%)'
                               : 'transparent',
                             border: isActive
-                              ? '1px solid rgba(74, 222, 128, 0.45)'
+                              ? '1px solid rgba(185, 92, 62, 0.45)'
                               : '1px solid transparent',
                             borderRadius: '9999px',
-                            color: isActive ? '#4ade80' : 'rgba(255, 255, 255, 0.72)',
+                            color: isActive ? '#b95c3e' : 'rgba(255, 255, 255, 0.72)',
                             fontSize: '0.88rem',
                             fontWeight: isActive ? 700 : 500,
                             letterSpacing: '0.01em',
@@ -610,7 +610,7 @@ export default function Header({
                             whiteSpace: 'nowrap',
                             outline: 'none',
                             transition: 'all 0.2s cubic-bezier(0.16, 1, 0.3, 1)',
-                            boxShadow: isActive ? '0 2px 10px rgba(74, 222, 128, 0.2)' : 'none'
+                            boxShadow: isActive ? '0 2px 10px rgba(185, 92, 62, 0.2)' : 'none'
                           }}
                         >
                           <span>{item.label}</span>
@@ -647,17 +647,17 @@ export default function Header({
                           className="main-header-menu-btn"
                           style={{
                             color:
-                              activeCategory === item.id ? '#4ade80' : (item.color || '#ffffff')
+                              activeCategory === item.id ? '#b95c3e' : (item.color || '#ffffff')
                           }}
                           onMouseEnter={(e) =>
-                            (e.currentTarget.style.color = '#4ade80')
+                            (e.currentTarget.style.color = '#b95c3e')
                           }
                           onMouseLeave={(e) => {
                             if (activeCategory !== item.id)
                               e.currentTarget.style.color = item.color || '#ffffff';
                           }}
                         >
-                          {item.icon && renderMenuIcon(item.icon, 16, activeCategory === item.id ? '#4ade80' : (item.iconColor || item.color))}
+                          {item.icon && renderMenuIcon(item.icon, 16, activeCategory === item.id ? '#b95c3e' : (item.iconColor || item.color))}
                           <span style={{ whiteSpace: 'nowrap' }}>
                             {item.title}
                           </span>
@@ -672,7 +672,7 @@ export default function Header({
                               opacity: 0.85,
                               color:
                                 activeCategory === item.id
-                                  ? '#4ade80'
+                                  ? '#b95c3e'
                                   : (item.color || 'currentColor'),
                               flexShrink: 0
                             }}
@@ -693,7 +693,7 @@ export default function Header({
                             color: item.color || '#ffffff'
                           }}
                           onMouseEnter={(e) =>
-                            (e.currentTarget.style.color = '#4ade80')
+                            (e.currentTarget.style.color = '#b95c3e')
                           }
                           onMouseLeave={(e) => {
                             if (activeCategory !== item.id)
@@ -797,10 +797,10 @@ export default function Header({
               top: '100%',
               left: 0,
               right: 0,
-              background: 'rgba(13, 23, 16, 0.94)',
+              background: 'rgba(34, 74, 73, 0.94)',
               backdropFilter: 'blur(28px) saturate(190%)',
               WebkitBackdropFilter: 'blur(28px) saturate(190%)',
-              borderBottom: '1px solid rgba(74, 124, 89, 0.28)',
+              borderBottom: '1px solid rgba(34, 74, 73, 0.28)',
               boxShadow: '0 25px 50px rgba(0, 0, 0, 0.55)',
               zIndex: 9995,
               animation: 'fadeInFlyout 0.25s cubic-bezier(0.16, 1, 0.3, 1)'
@@ -1042,11 +1042,11 @@ export default function Header({
                   setMobileMenuOpen(false);
                 }}
                 style={{
-                  backgroundColor: b.isHighlight ? 'rgba(74, 222, 128, 0.15)' : 'rgba(255, 255, 255, 0.05)',
-                  border: b.isHighlight ? '1px solid rgba(74, 222, 128, 0.4)' : '1px solid rgba(255, 255, 255, 0.1)',
+                  backgroundColor: b.isHighlight ? 'rgba(185, 92, 62, 0.15)' : 'rgba(255, 255, 255, 0.05)',
+                  border: b.isHighlight ? '1px solid rgba(185, 92, 62, 0.4)' : '1px solid rgba(255, 255, 255, 0.1)',
                   borderRadius: '10px',
                   padding: '10px 12px',
-                  color: b.isHighlight ? '#4ade80' : '#ffffff',
+                  color: b.isHighlight ? '#b95c3e' : '#ffffff',
                   fontSize: '0.85rem',
                   fontWeight: 700,
                   textDecoration: 'none',
@@ -1082,11 +1082,11 @@ export default function Header({
                       type="button"
                       onClick={() => handleScrollToLandingSection(item.targetId)}
                       style={{
-                        background: isActive ? 'rgba(74, 222, 128, 0.18)' : 'rgba(255, 255, 255, 0.04)',
-                        border: isActive ? '1px solid rgba(74, 222, 128, 0.45)' : '1px solid rgba(255, 255, 255, 0.06)',
+                        background: isActive ? 'rgba(185, 92, 62, 0.18)' : 'rgba(255, 255, 255, 0.04)',
+                        border: isActive ? '1px solid rgba(185, 92, 62, 0.45)' : '1px solid rgba(255, 255, 255, 0.06)',
                         borderRadius: '10px',
                         padding: '9px 12px',
-                        color: isActive ? '#4ade80' : 'rgba(255, 255, 255, 0.75)',
+                        color: isActive ? '#b95c3e' : 'rgba(255, 255, 255, 0.75)',
                         fontSize: '0.85rem',
                         fontWeight: isActive ? 700 : 500,
                         cursor: 'pointer',
@@ -1145,7 +1145,7 @@ export default function Header({
                             ? 'rotate(180deg)'
                             : 'none',
                         transition: 'transform 0.2s',
-                        color: '#4ade80'
+                        color: '#b95c3e'
                       }}
                     />
                   </button>
@@ -1300,7 +1300,7 @@ export default function Header({
                 cursor: 'pointer'
               }}
             >
-              <Calendar size={16} style={{ color: '#4ade80' }} />
+              <Calendar size={16} style={{ color: '#b95c3e' }} />
               <span>Lịch khởi hành</span>
             </button>
 
@@ -1317,7 +1317,7 @@ export default function Header({
                 gap: '6px',
                 padding: '12px 16px',
                 borderRadius: '999px',
-                background: 'linear-gradient(135deg, #4ade80 0%, #22c55e 100%)',
+                background: 'linear-gradient(135deg, #b95c3e 0%, #b95c3e 100%)',
                 color: '#09150c',
                 fontWeight: '800',
                 fontSize: '0.88rem',

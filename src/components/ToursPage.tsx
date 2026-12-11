@@ -198,14 +198,14 @@ export default function ToursPage({ currentPath = '/series-retreat', onNavigate,
       if (subFilter !== 'all' && SUB_NAMES[subFilter]) {
         const subInfo = SUB_NAMES[subFilter];
         return {
-          badge: `SERIES RETREAT · ${sInfo.name.toUpperCase()} · ${subInfo.tag}`,
+          badge: `SERIES RETREAT · ${sInfo.name} · ${subInfo.tag}`,
           title: `${sInfo.name} — ${subInfo.label}`,
           subtitle: sInfo.desc,
           heroImage: sInfo.hero
         };
       }
       return {
-        badge: `SERIES RETREAT · ${sInfo.name.toUpperCase()}`,
+        badge: `SERIES RETREAT · ${sInfo.name}`,
         title: sInfo.name,
         subtitle: sInfo.desc,
         heroImage: sInfo.hero
@@ -228,7 +228,7 @@ export default function ToursPage({ currentPath = '/series-retreat', onNavigate,
 
     if (currentPath.includes('/retreat/docquyen') || currentPath.includes('/retreats-doc-quyen')) {
       return {
-        badge: 'RETREATS ĐỘC QUYỀN · EXCLUSIVE',
+        badge: 'Retreats độc quyền · EXCLUSIVE',
         title: 'Bộ Sưu Tập Retreat Độc Bản 4U Wellness',
         subtitle: 'Hành trình tĩnh lặng, chăm sóc Thân - Tâm - Trí giữa đại ngàn Nam Cát Tiên & Hồ Lắk',
         heroImage: 'https://images.unsplash.com/photo-1540555700478-4be289fbecef?q=85&w=2560&auto=format&fit=crop'
@@ -252,7 +252,7 @@ export default function ToursPage({ currentPath = '/series-retreat', onNavigate,
     }
     if (currentPath.includes('/retreat/khongthebolo') || currentPath.includes('/khong-the-khong-co')) {
       return {
-        badge: 'KHÔNG THỂ BỎ LỠ',
+        badge: 'Không thể bỏ lỡ',
         title: 'Trải Nghiệm Retreat Không Thể Bỏ Lỡ',
         subtitle: 'Tuyển tập những tour nghỉ dưỡng chữa lành được đánh giá tuyệt đối từ du khách',
         heroImage: 'https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=85&w=2560&auto=format&fit=crop'
@@ -260,7 +260,7 @@ export default function ToursPage({ currentPath = '/series-retreat', onNavigate,
     }
     if (currentPath.includes('/retreat/uudaigiochot') || currentPath.includes('/uu-dai-gio-chot') || currentPath.includes('/uu-dai') || currentPath.includes('/promotions')) {
       return {
-        badge: 'ƯU ĐÃI GIỜ CHÓT · PROMOTIONS',
+        badge: 'Ưu đãi giờ chót · PROMOTIONS',
         title: 'Ưu Đãi Giờ Chót — Gói Retreat Đặc Quyền',
         subtitle: 'Cơ hội sở hữu chuyến nghỉ dưỡng 5 sao với mức giá ưu đãi tốt nhất',
         heroImage: 'https://images.unsplash.com/photo-1571896349842-33c89424de2d?q=85&w=2560&auto=format&fit=crop'
@@ -381,7 +381,7 @@ export default function ToursPage({ currentPath = '/series-retreat', onNavigate,
   const activeSeriesKey = parsedRoute.series !== 'All' ? parsedRoute.series : (selectedSeries !== 'All' ? selectedSeries : null);
 
   return (
-    <div style={{ backgroundColor: '#e5efe8', color: '#1a1714', minHeight: '100vh', paddingTop: '0', fontFamily: "'Be Vietnam Pro', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif", width: '100%', overflowX: 'hidden' }}>
+    <div style={{ backgroundColor: '#fff5e3', color: '#1a1714', minHeight: '100vh', paddingTop: '0', fontFamily: "'Source Sans 3', 'Source Sans Pro', -apple-system, BlinkMacSystemFont, sans-serif", width: '100%', overflowX: 'hidden' }}>
 
       {/* ── LIGHTBOX MODAL ── */}
       {activeGalleryTour && (
@@ -639,7 +639,7 @@ export default function ToursPage({ currentPath = '/series-retreat', onNavigate,
                           fontWeight: 800,
                           letterSpacing: '-0.04em',
                           lineHeight: 1.15,
-                          color: '#1E4A3D',
+                          color: '#224a49',
                           margin: '0 0 16px 0',
                           cursor: 'pointer',
                           wordBreak: 'break-word'
@@ -671,7 +671,7 @@ export default function ToursPage({ currentPath = '/series-retreat', onNavigate,
                         </div>
 
                         <div style={{ display: 'flex', alignItems: 'center', gap: '12px', flexWrap: 'wrap' }}>
-                          <span style={{ fontSize: '18px', fontWeight: 800, color: '#006d36' }}>
+                          <span style={{ fontSize: '18px', fontWeight: 800, color: '#224a49' }}>
                             {feat.price > 0 ? `${feat.price.toLocaleString('vi-VN')} VNĐ` : '--'}
                           </span>
                           {feat.originalPrice && feat.originalPrice > feat.price && (
@@ -745,7 +745,7 @@ export default function ToursPage({ currentPath = '/series-retreat', onNavigate,
                         </div>
 
                         <div style={{ textAlign: 'right' }}>
-                          <span style={{ fontSize: '17px', fontWeight: 800, color: '#006d36', display: 'block' }}>
+                          <span style={{ fontSize: '17px', fontWeight: 800, color: '#224a49', display: 'block' }}>
                             {tour.price > 0 ? `${tour.price.toLocaleString('vi-VN')} VNĐ` : '--'}
                           </span>
                           {tour.originalPrice && tour.originalPrice > tour.price && (
@@ -774,7 +774,7 @@ export default function ToursPage({ currentPath = '/series-retreat', onNavigate,
         {viewMode === 'grid' && (
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(2, 1fr)', gap: '48px 36px', padding: '0 48px', width: '100%', boxSizing: 'border-box' }}>
             {filteredTours.map(tour => (
-              <article key={tour.id} style={{ background: '#dce7df', borderRadius: '20px', overflow: 'hidden', boxShadow: '0 8px 30px rgba(26,23,20,0.06)', border: '1px solid rgba(45,90,54,0.18)', display: 'flex', flexDirection: 'column' }}>
+              <article key={tour.id} style={{ background: '#fff5e3', borderRadius: '20px', overflow: 'hidden', boxShadow: '0 8px 30px rgba(26,23,20,0.06)', border: '1px solid rgba(34, 74, 73,0.18)', display: 'flex', flexDirection: 'column' }}>
 
                 {/* Photo Frame (Scenic Landscape) */}
                 <div style={{ position: 'relative', aspectRatio: '16 / 10', overflow: 'hidden', cursor: 'pointer' }} onClick={() => onNavigate(`/sanpham/${tour.slug}`)}>
@@ -805,7 +805,7 @@ export default function ToursPage({ currentPath = '/series-retreat', onNavigate,
                         fontWeight: 800,
                         letterSpacing: '-0.03em',
                         lineHeight: 1.25,
-                        color: '#1E4A3D',
+                        color: '#224a49',
                         margin: '0 0 12px 0',
                         cursor: 'pointer'
                       }}
@@ -844,9 +844,9 @@ export default function ToursPage({ currentPath = '/series-retreat', onNavigate,
       </main>
 
       {/* ── TRAVELER TIPS & EXPERT EDITORIAL NOTES FULL-WIDTH SECTION ── */}
-      <section style={{ background: '#e5efe8', padding: '88px 4vw', borderTop: '1px solid rgba(26,23,20,0.08)', width: '100%' }}>
+      <section style={{ background: '#fff5e3', padding: '88px 4vw', borderTop: '1px solid rgba(26,23,20,0.08)', width: '100%' }}>
         <div style={{ width: '100%', maxWidth: '1400px', margin: '0 auto', textAlign: 'center' }}>
-          <span style={{ fontSize: '14px', fontWeight: 700, letterSpacing: '0.15em', textTransform: 'uppercase', color: '#1e4a3d', marginBottom: '12px', display: 'block' }}>
+          <span style={{ fontSize: '14px', fontWeight: 700, letterSpacing: '0.15em', textTransform: 'uppercase', color: '#224a49', marginBottom: '12px', display: 'block' }}>
             ✦ CẨM NANG & KINH NGHIỆM RETREAT
           </span>
           <h2 style={{ fontSize: '30px', fontWeight: 700, color: '#1a1714', margin: '0 0 16px 0' }}>
@@ -857,7 +857,7 @@ export default function ToursPage({ currentPath = '/series-retreat', onNavigate,
           </p>
 
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(340px, 1fr))', gap: '36px', textAlign: 'left', width: '100%' }}>
-            <div style={{ background: '#dce7df', borderRadius: '20px', padding: '36px', border: '1px solid rgba(45,90,54,0.18)', boxShadow: '0 4px 20px rgba(0,0,0,0.03)' }}>
+            <div style={{ background: '#fff5e3', borderRadius: '20px', padding: '36px', border: '1px solid rgba(34, 74, 73,0.18)', boxShadow: '0 4px 20px rgba(0,0,0,0.03)' }}>
               <h3 style={{ fontSize: '30px', fontWeight: 700, color: '#1a1714', margin: '0 0 12px 0' }}>
                 Thiền chuông xoay tác dụng thế nào?
               </h3>
@@ -866,7 +866,7 @@ export default function ToursPage({ currentPath = '/series-retreat', onNavigate,
               </p>
             </div>
 
-            <div style={{ background: '#dce7df', borderRadius: '20px', padding: '36px', border: '1px solid rgba(45,90,54,0.18)', boxShadow: '0 4px 20px rgba(0,0,0,0.03)' }}>
+            <div style={{ background: '#fff5e3', borderRadius: '20px', padding: '36px', border: '1px solid rgba(34, 74, 73,0.18)', boxShadow: '0 4px 20px rgba(0,0,0,0.03)' }}>
               <h3 style={{ fontSize: '30px', fontWeight: 700, color: '#1a1714', margin: '0 0 12px 0' }}>
                 Nghệ thuật tắm rừng Shinrin-Yoku
               </h3>
@@ -875,7 +875,7 @@ export default function ToursPage({ currentPath = '/series-retreat', onNavigate,
               </p>
             </div>
 
-            <div style={{ background: '#dce7df', borderRadius: '20px', padding: '36px', border: '1px solid rgba(45,90,54,0.18)', boxShadow: '0 4px 20px rgba(0,0,0,0.03)' }}>
+            <div style={{ background: '#fff5e3', borderRadius: '20px', padding: '36px', border: '1px solid rgba(34, 74, 73,0.18)', boxShadow: '0 4px 20px rgba(0,0,0,0.03)' }}>
               <h3 style={{ fontSize: '30px', fontWeight: 700, color: '#1a1714', margin: '0 0 12px 0' }}>
                 Chuẩn bị tâm lý buông bỏ digital
               </h3>

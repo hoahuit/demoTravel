@@ -298,7 +298,7 @@ export function CoverflowCarousel({
                   width: "var(--cf-card)",
                   borderRadius: "24px",
                   overflow: "hidden",
-                  boxShadow: index === selected ? "0 24px 60px rgba(8, 31, 19, 0.35)" : "0 12px 32px rgba(0, 0, 0, 0.18)",
+                  boxShadow: index === selected ? "0 24px 60px rgba(34, 74, 73, 0.35)" : "0 12px 32px rgba(0, 0, 0, 0.18)",
                   border: index === selected ? "2px solid rgba(255, 255, 255, 0.85)" : "1px solid rgba(255, 255, 255, 0.3)"
                 }}
               >
@@ -317,8 +317,8 @@ export function CoverflowCarousel({
                   <span
                     style={{
                       backgroundColor: 'rgba(6, 40, 28, 0.88)',
-                      color: '#4ade80',
-                      border: '1px solid rgba(74, 222, 128, 0.45)',
+                      color: '#b95c3e',
+                      border: '1px solid rgba(185, 92, 62, 0.45)',
                       padding: '4px 10px',
                       borderRadius: '999px',
                       fontSize: '11px',
@@ -341,7 +341,7 @@ export function CoverflowCarousel({
                     position: 'absolute',
                     inset: 0,
                     borderRadius: '24px',
-                    background: 'linear-gradient(180deg, rgba(0,0,0,0) 35%, rgba(8,31,19,0.92) 100%)',
+                    background: 'linear-gradient(180deg, rgba(0,0,0,0) 35%, rgba(34, 74, 73,0.92) 100%)',
                     padding: '16px 18px',
                     display: 'flex',
                     flexDirection: 'column',
@@ -350,7 +350,7 @@ export function CoverflowCarousel({
                   }}
                 >
                   {slide.subtitle && (
-                    <span style={{ fontSize: '11px', fontWeight: 800, textTransform: 'uppercase', color: '#4ade80', letterSpacing: '0.08em', marginBottom: '6px' }}>
+                    <span style={{ fontSize: '11px', fontWeight: 800, textTransform: 'uppercase', color: '#b95c3e', letterSpacing: '0.08em', marginBottom: '6px' }}>
                       {slide.subtitle}
                     </span>
                   )}
@@ -394,7 +394,7 @@ export function CoverflowCarousel({
                 height: '44px',
                 borderRadius: '50%',
                 backgroundColor: '#ffffff',
-                color: '#142619',
+                color: '#224a49',
                 border: '1px solid rgba(0,0,0,0.1)',
                 boxShadow: '0 8px 24px rgba(0,0,0,0.15)',
                 display: 'flex',
@@ -404,7 +404,7 @@ export function CoverflowCarousel({
                 transition: 'all 0.2s ease'
               }}
             >
-              <ChevronLeft size={22} color="#142619" />
+              <ChevronLeft size={22} color="#224a49" />
             </button>
             <button
               type="button"
@@ -420,7 +420,7 @@ export function CoverflowCarousel({
                 height: '44px',
                 borderRadius: '50%',
                 backgroundColor: '#ffffff',
-                color: '#142619',
+                color: '#224a49',
                 border: '1px solid rgba(0,0,0,0.1)',
                 boxShadow: '0 8px 24px rgba(0,0,0,0.15)',
                 display: 'flex',
@@ -430,7 +430,7 @@ export function CoverflowCarousel({
                 transition: 'all 0.2s ease'
               }}
             >
-              <ChevronRight size={22} color="#142619" />
+              <ChevronRight size={22} color="#224a49" />
             </button>
           </>
         )}
@@ -447,7 +447,7 @@ export function CoverflowCarousel({
               style={{
                 height: '8px',
                 borderRadius: '999px',
-                backgroundColor: index === selected ? '#1e4a3d' : 'rgba(0, 0, 0, 0.2)',
+                backgroundColor: index === selected ? '#224a49' : 'rgba(0, 0, 0, 0.2)',
                 width: index === selected ? '24px' : '8px',
                 border: 'none',
                 cursor: 'pointer',

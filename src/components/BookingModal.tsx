@@ -464,7 +464,7 @@ export default function BookingModal({ externalOpen, onExternalClose, selectedTo
               }}
             >
               <div>
-                <h2 style={{ fontSize: '18px', fontWeight: 800, color: '#081f13', margin: 0, letterSpacing: '-0.01em' }}>
+                <h2 style={{ fontSize: '18px', fontWeight: 800, color: '#224a49', margin: 0, letterSpacing: '-0.01em' }}>
                   {submitted ? 'Xác Nhận Đặt Tour Thành Công' : 'Xác Nhận Đặt Tour & Vật Phẩm'}
                 </h2>
                 <p style={{ fontSize: '12.5px', color: '#64748b', margin: '2px 0 0 0' }}>
@@ -902,7 +902,7 @@ export default function BookingModal({ externalOpen, onExternalClose, selectedTo
                     <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
                       <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
                         <QrCode size={18} style={{ color: '#065f46' }} />
-                        <span style={{ fontSize: '12.5px', fontWeight: 700, color: '#081f13', textTransform: 'uppercase' }}>
+                        <span style={{ fontSize: '12.5px', fontWeight: 700, color: '#224a49', textTransform: 'uppercase' }}>
                           QUÉT MÃ QR CHUYỂN KHOẢN NHANH
                         </span>
                       </div>
@@ -949,11 +949,11 @@ export default function BookingModal({ externalOpen, onExternalClose, selectedTo
                       <div style={{ flex: 1, minWidth: '170px', fontSize: '12px', color: '#334155', display: 'flex', flexDirection: 'column', gap: '3px' }}>
                         <div>
                           <span style={{ color: '#64748b' }}>Ngân hàng:</span>{' '}
-                          <strong style={{ color: '#081f13' }}>Ngân hàng TMCP Á Châu (ACB)</strong>
+                          <strong style={{ color: '#224a49' }}>Ngân hàng TMCP Á Châu (ACB)</strong>
                         </div>
                         <div>
                           <span style={{ color: '#64748b' }}>Chi nhánh:</span>{' '}
-                          <strong style={{ color: '#081f13' }}>ACB - PGD NGUYEN DU</strong>
+                          <strong style={{ color: '#224a49' }}>ACB - PGD NGUYEN DU</strong>
                         </div>
                         <div>
                           <span style={{ color: '#64748b' }}>Số tài khoản:</span>{' '}
@@ -961,7 +961,7 @@ export default function BookingModal({ externalOpen, onExternalClose, selectedTo
                         </div>
                         <div>
                           <span style={{ color: '#64748b' }}>Chủ tài khoản:</span>{' '}
-                          <strong style={{ color: '#081f13' }}>CONG TY CP THUONG MAI DU LICH BON TOI UU</strong>
+                          <strong style={{ color: '#224a49' }}>CONG TY CP THUONG MAI DU LICH BON TOI UU</strong>
                         </div>
                         <div>
                           <span style={{ color: '#64748b' }}>Số tiền:</span>{' '}
@@ -969,7 +969,7 @@ export default function BookingModal({ externalOpen, onExternalClose, selectedTo
                         </div>
                         <div>
                           <span style={{ color: '#64748b' }}>Nội dung CK:</span>{' '}
-                          <code style={{ backgroundColor: '#ffffff', padding: '2px 6px', borderRadius: '4px', border: '1px solid #cbd5e1', fontWeight: 700, color: '#081f13' }}>
+                          <code style={{ backgroundColor: '#ffffff', padding: '2px 6px', borderRadius: '4px', border: '1px solid #cbd5e1', fontWeight: 700, color: '#224a49' }}>
                             4U {orderForm.phone ? orderForm.phone.replace(/\s+/g, '') : 'TOUR'}
                           </code>
                         </div>

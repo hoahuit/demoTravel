@@ -78,14 +78,14 @@ export default function Footer({ onNavigate }: FooterProps = {}) {
                   aria-label="4U Retreats Home"
                 >
                   <img
-                    src="/images/white-logo-4u-retreats.png"
-                    alt="4U Retreats Logo"
+                    src="/images/retro-rides-logo.png"
+                    alt="Retro Rides Logo"
                     className="footer-logo-img"
                     onError={(e) => {
                       const target = e.currentTarget;
                       if (!target.dataset.fallback) {
                         target.dataset.fallback = 'true';
-                        target.src = '/Logo-4U-Wellness.png';
+                        target.src = '/images/retro-rides-logo.png';
                       }
                     }}
                   />
@@ -166,14 +166,14 @@ export default function Footer({ onNavigate }: FooterProps = {}) {
               </div>
             </div>
 
-            {/* Col 2: KHÔNG THỂ BỎ LỠ (Featured Retreats) */}
+            {/* Col 2: Không thể bỏ lỡ (Featured Retreats) */}
             <div className="footer-col footer-col-links">
               <a
                 href="/retreat/khongthebolo"
                 onClick={(e) => handleLinkClick(e, '/retreat/khongthebolo')}
                 className="footer-col-title-link"
               >
-                KHÔNG THỂ BỎ LỠ
+                Không thể bỏ lỡ
               </a>
 
               <ul className="footer-products-list">

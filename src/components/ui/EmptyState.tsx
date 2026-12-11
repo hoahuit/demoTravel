@@ -47,7 +47,7 @@ export default function EmptyState({
           font-family: 'Playfair Display', Georgia, serif;
           font-size: 22px;
           font-weight: 600;
-          color: #081f13;
+          color: #224a49;
           margin: 0 0 8px 0;
           line-height: 1.3;
         }
@@ -59,7 +59,7 @@ export default function EmptyState({
           line-height: 1.6;
         }
         .empty-state-btn {
-          background-color: #081f13;
+          background-color: #224a49;
           color: #ffffff;
           border: none;
           border-radius: 999px;
@@ -67,7 +67,7 @@ export default function EmptyState({
           font-size: 13px;
           font-weight: 700;
           cursor: pointer;
-          box-shadow: 0 4px 14px rgba(8, 31, 19, 0.15);
+          box-shadow: 0 4px 14px rgba(34, 74, 73, 0.15);
           transition: all 0.2s ease;
         }
       `}</style>

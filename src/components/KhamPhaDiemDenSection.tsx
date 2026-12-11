@@ -45,9 +45,9 @@ export default function KhamPhaDiemDenSection({
     <section
       id="kham-pha-diem-den"
       style={{
-        background: '#e5efe8',
-        color: '#10201B',
-        fontFamily: "'Work Sans', 'Plus Jakarta Sans', sans-serif",
+        background: '#fff5e3',
+        color: '#224a49',
+        fontFamily: "'Work Sans', 'Source Sans 3', 'Source Sans Pro', sans-serif",
         width: '100%',
         overflow: 'hidden',
         borderTop: '1px solid rgba(16, 32, 27, 0.06)'
@@ -87,9 +87,9 @@ export default function KhamPhaDiemDenSection({
           font-weight: 700;
           letter-spacing: 0.14em;
           text-transform: uppercase;
-          color: #10201B;
+          color: #224a49;
           text-decoration: none;
-          border-bottom: 1.5px solid #10201B;
+          border-bottom: 1.5px solid #224a49;
           padding-bottom: 3px;
           cursor: pointer;
           transition: all 0.3s ease;
@@ -97,8 +97,8 @@ export default function KhamPhaDiemDenSection({
         }
         .zannier-card:hover .zannier-underline-link,
         .zannier-underline-link:hover {
-          color: #006d36;
-          border-bottom-color: #006d36;
+          color: #224a49;
+          border-bottom-color: #224a49;
           letter-spacing: 0.18em;
         }
 
@@ -152,7 +152,7 @@ export default function KhamPhaDiemDenSection({
             style={{
               position: 'absolute',
               inset: 0,
-              background: 'linear-gradient(180deg, rgba(6, 16, 11, 0.85) 0%, rgba(6, 16, 11, 0.45) 40%, rgba(16, 32, 27, 0.88) 75%, #e5efe8 100%)'
+              background: 'linear-gradient(180deg, rgba(6, 16, 11, 0.85) 0%, rgba(6, 16, 11, 0.45) 40%, rgba(16, 32, 27, 0.88) 75%, #fff5e3 100%)'
             }}
           />
         </div>
@@ -173,10 +173,10 @@ export default function KhamPhaDiemDenSection({
                 display: 'inline-flex',
                 alignItems: 'center',
                 gap: '8px',
-                background: 'rgba(74, 222, 128, 0.22)',
-                border: '1px solid rgba(74, 222, 128, 0.5)',
+                background: 'rgba(185, 92, 62, 0.22)',
+                border: '1px solid rgba(185, 92, 62, 0.5)',
                 backdropFilter: 'blur(12px)',
-                color: '#4ade80',
+                color: '#b95c3e',
                 fontSize: '12px',
                 fontWeight: 800,
                 letterSpacing: '0.18em',
@@ -256,7 +256,7 @@ export default function KhamPhaDiemDenSection({
                   className="zannier-title-italic"
                   style={{
                     fontSize: 'clamp(32px, 3.6vw, 48px)',
-                    color: '#10201B',
+                    color: '#224a49',
                     lineHeight: 1.2,
                     margin: '0 0 28px 0'
                   }}
@@ -339,7 +339,7 @@ export default function KhamPhaDiemDenSection({
                           fontWeight: 600,
                           letterSpacing: '0.12em',
                           textTransform: 'uppercase',
-                          color: '#527059',
+                          color: '#425c5a',
                           marginBottom: '12px'
                         }}
                       >
@@ -350,7 +350,7 @@ export default function KhamPhaDiemDenSection({
                         className="zannier-title-italic"
                         style={{
                           fontSize: '32px',
-                          color: '#10201B',
+                          color: '#224a49',
                           margin: '0 0 14px 0',
                           lineHeight: 1.25
                         }}
@@ -419,7 +419,7 @@ export default function KhamPhaDiemDenSection({
                           fontWeight: 600,
                           letterSpacing: '0.12em',
                           textTransform: 'uppercase',
-                          color: '#527059',
+                          color: '#425c5a',
                           marginBottom: '12px'
                         }}
                       >
@@ -430,7 +430,7 @@ export default function KhamPhaDiemDenSection({
                         className="zannier-title-italic"
                         style={{
                           fontSize: '32px',
-                          color: '#10201B',
+                          color: '#224a49',
                           margin: '0 0 14px 0',
                           lineHeight: 1.25
                         }}
@@ -503,7 +503,7 @@ export default function KhamPhaDiemDenSection({
                         fontWeight: 600,
                         letterSpacing: '0.12em',
                         textTransform: 'uppercase',
-                        color: '#527059',
+                        color: '#425c5a',
                         marginBottom: '14px'
                       }}
                     >
@@ -514,7 +514,7 @@ export default function KhamPhaDiemDenSection({
                       className="zannier-title-italic"
                       style={{
                         fontSize: 'clamp(32px, 3.8vw, 48px)',
-                        color: '#10201B',
+                        color: '#224a49',
                         margin: '0 0 16px 0',
                         lineHeight: 1.2
                       }}
@@ -593,7 +593,7 @@ export default function KhamPhaDiemDenSection({
                           fontWeight: 600,
                           letterSpacing: '0.12em',
                           textTransform: 'uppercase',
-                          color: '#527059',
+                          color: '#425c5a',
                           marginBottom: '12px'
                         }}
                       >
@@ -604,7 +604,7 @@ export default function KhamPhaDiemDenSection({
                         className="zannier-title-italic"
                         style={{
                           fontSize: '32px',
-                          color: '#10201B',
+                          color: '#224a49',
                           margin: '0 0 14px 0',
                           lineHeight: 1.25
                         }}
@@ -673,7 +673,7 @@ export default function KhamPhaDiemDenSection({
                           fontWeight: 600,
                           letterSpacing: '0.12em',
                           textTransform: 'uppercase',
-                          color: '#527059',
+                          color: '#425c5a',
                           marginBottom: '12px'
                         }}
                       >
@@ -684,7 +684,7 @@ export default function KhamPhaDiemDenSection({
                         className="zannier-title-italic"
                         style={{
                           fontSize: '32px',
-                          color: '#10201B',
+                          color: '#224a49',
                           margin: '0 0 14px 0',
                           lineHeight: 1.25
                         }}
@@ -729,7 +729,7 @@ export default function KhamPhaDiemDenSection({
                 else if (onOpenBooking) onOpenBooking();
               }}
               style={{
-                background: '#1E4A3D',
+                background: '#224a49',
                 color: '#ffffff',
                 border: 'none',
                 padding: '16px 42px',
@@ -741,7 +741,7 @@ export default function KhamPhaDiemDenSection({
                 display: 'inline-flex',
                 alignItems: 'center',
                 gap: '10px',
-                boxShadow: '0 10px 30px rgba(30, 74, 61, 0.25)',
+                boxShadow: '0 10px 30px rgba(34, 74, 73, 0.25)',
                 transition: 'all 0.3s ease'
               }}
               onMouseEnter={e => e.currentTarget.style.transform = 'translateY(-2px)'}

@@ -90,7 +90,7 @@ export default function PartnerLogos() {
     <section className="partner-logos-section">
       <div className="partner-logos-header">
         <div className="partner-logos-title">
-          <ShieldCheck size={16} color="#1E4A3D" /> ĐỐI TÁC DOANH NGHIỆP & THƯƠNG HIỆU ĐỒNG HÀNH
+          <ShieldCheck size={16} color="#224a49" /> ĐỐI TÁC DOANH NGHIỆP & THƯƠNG HIỆU ĐỒNG HÀNH
         </div>
       </div>
 
@@ -135,7 +135,7 @@ export default function PartnerLogos() {
                         style={{ height: '38px', width: '130px', objectFit: 'contain', display: 'block' }}
                       />
                     ) : (
-                      <span style={{ fontSize: '18px', fontWeight: 700, color: '#1E4A3D', maxWidth: '140px', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
+                      <span style={{ fontSize: '18px', fontWeight: 700, color: '#224a49', maxWidth: '140px', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
                         {brand.name || brand.logoText}
                       </span>
                     )}

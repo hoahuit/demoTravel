@@ -183,7 +183,7 @@ export default function AdminExcelImportModal({
                   fontSize: '18px',
                   fontWeight: 700,
                   color: '#0f172a',
-                  fontFamily: "'Plus Jakarta Sans', sans-serif",
+                  fontFamily: "'Source Sans 3', 'Source Sans Pro', sans-serif",
                 }}
               >
                 {title}
@@ -237,7 +237,7 @@ export default function AdminExcelImportModal({
                   height: '36px',
                   borderRadius: '8px',
                   backgroundColor: '#ffffff',
-                  color: '#16a34a',
+                  color: '#b95c3e',
                   display: 'flex',
                   alignItems: 'center',
                   justifyContent: 'center',
@@ -264,7 +264,7 @@ export default function AdminExcelImportModal({
               onClick={handleDownload}
               disabled={isDownloading}
               style={{
-                backgroundColor: '#16a34a',
+                backgroundColor: '#b95c3e',
                 color: '#ffffff',
                 border: 'none',
                 borderRadius: '8px',
@@ -282,7 +282,7 @@ export default function AdminExcelImportModal({
                 if (!isDownloading) e.currentTarget.style.backgroundColor = '#15803d';
               }}
               onMouseLeave={(e) => {
-                if (!isDownloading) e.currentTarget.style.backgroundColor = '#16a34a';
+                if (!isDownloading) e.currentTarget.style.backgroundColor = '#b95c3e';
               }}
             >
               {isDownloading ? <Loader2 size={15} className="animate-spin" /> : <Download size={15} />}
@@ -472,7 +472,7 @@ export default function AdminExcelImportModal({
                   gap: '14px',
                 }}
               >
-                <CheckCircle2 size={32} color="#16a34a" style={{ flexShrink: 0 }} />
+                <CheckCircle2 size={32} color="#b95c3e" style={{ flexShrink: 0 }} />
                 <div>
                   <div style={{ fontSize: '16px', fontWeight: 700, color: '#14532d' }}>
                     Quá Trình Import Đã Hoàn Tất!

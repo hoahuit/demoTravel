@@ -133,7 +133,7 @@ export default function AdminCustomToursManager({
   }, [customToursList]);
 
   return (
-    <div style={{ width: '100%', boxSizing: 'border-box', fontFamily: "'Plus Jakarta Sans', sans-serif" }}>
+    <div style={{ width: '100%', boxSizing: 'border-box', fontFamily: "'Source Sans 3', 'Source Sans Pro', sans-serif" }}>
       {/* HEADER BAR */}
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', flexWrap: 'wrap', gap: '16px', marginBottom: '24px', paddingBottom: '20px', borderBottom: '1px solid #e2e8f0' }}>
         <div>
@@ -202,7 +202,7 @@ export default function AdminCustomToursManager({
             <span style={{ fontSize: '13px', fontWeight: 600, color: '#6b7280' }}>Tổng Yêu Cầu May Đo</span>
             <Compass size={18} color="#059669" />
           </div>
-          <div style={{ fontSize: '26px', fontWeight: 800, color: '#081f13' }}>{stats.total}</div>
+          <div style={{ fontSize: '26px', fontWeight: 800, color: '#224a49' }}>{stats.total}</div>
         </div>
 
         <div style={{ background: '#ffffff', padding: '18px 22px', borderRadius: '14px', border: '1px solid #fed7aa', boxShadow: '0 2px 6px rgba(0,0,0,0.02)' }}>
@@ -224,9 +224,9 @@ export default function AdminCustomToursManager({
         <div style={{ background: '#ffffff', padding: '18px 22px', borderRadius: '14px', border: '1px solid #bbf7d0', boxShadow: '0 2px 6px rgba(0,0,0,0.02)' }}>
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '8px' }}>
             <span style={{ fontSize: '13px', fontWeight: 600, color: '#15803d' }}>Đã Chốt & Hoàn Tất</span>
-            <CheckCircle2 size={18} color="#16a34a" />
+            <CheckCircle2 size={18} color="#b95c3e" />
           </div>
-          <div style={{ fontSize: '26px', fontWeight: 800, color: '#16a34a' }}>{stats.completed}</div>
+          <div style={{ fontSize: '26px', fontWeight: 800, color: '#b95c3e' }}>{stats.completed}</div>
         </div>
       </div>
 
@@ -246,7 +246,7 @@ export default function AdminCustomToursManager({
             { id: 'all', label: 'Tất Cả', count: stats.total },
             { id: 'pending', label: 'Chờ Tiếp Nhận', count: stats.pending, color: '#c2410c' },
             { id: 'processing', label: 'Đang Thiết Kế', count: stats.processing, color: '#0284c7' },
-            { id: 'completed', label: 'Đã Hoàn Tất', count: stats.completed, color: '#16a34a' }
+            { id: 'completed', label: 'Đã Hoàn Tất', count: stats.completed, color: '#b95c3e' }
           ].map((tab) => {
             const isActive = selectedStatusTab === tab.id;
             return (
@@ -338,7 +338,7 @@ export default function AdminCustomToursManager({
               {filteredItems.map((item, idx) => {
                 const statusColor =
                   item.status === 'Đã hoàn tất' || item.status === 'Đã chốt tour'
-                    ? '#16a34a'
+                    ? '#b95c3e'
                     : item.status === 'Đang thiết kế'
                       ? '#0284c7'
                       : '#ea580c';
@@ -369,7 +369,7 @@ export default function AdminCustomToursManager({
                           title="Sao chép SĐT"
                           style={{ border: 'none', background: 'transparent', cursor: 'pointer', padding: 0, display: 'flex', alignItems: 'center' }}
                         >
-                          {copiedKey === `phone-${item.id}` ? <Check size={12} color="#16a34a" /> : <Copy size={12} color="#9ca3af" />}
+                          {copiedKey === `phone-${item.id}` ? <Check size={12} color="#b95c3e" /> : <Copy size={12} color="#9ca3af" />}
                         </button>
                       </div>
                       {item.customerEmail ? (
@@ -389,7 +389,7 @@ export default function AdminCustomToursManager({
                             title="Sao chép Email"
                             style={{ border: 'none', background: 'transparent', cursor: 'pointer', padding: 0, display: 'flex', alignItems: 'center' }}
                           >
-                            {copiedKey === `email-${item.id}` ? <Check size={12} color="#16a34a" /> : <Copy size={12} color="#9ca3af" />}
+                            {copiedKey === `email-${item.id}` ? <Check size={12} color="#b95c3e" /> : <Copy size={12} color="#9ca3af" />}
                           </button>
                         </div>
                       ) : (
@@ -556,7 +556,7 @@ export default function AdminCustomToursManager({
                       title="Sao chép Email"
                       style={{ border: 'none', background: 'transparent', cursor: 'pointer', padding: 0, display: 'flex', alignItems: 'center' }}
                     >
-                      {copiedKey === 'modal-email' ? <Check size={12} color="#16a34a" /> : <Copy size={12} color="#9ca3af" />}
+                      {copiedKey === 'modal-email' ? <Check size={12} color="#b95c3e" /> : <Copy size={12} color="#9ca3af" />}
                     </button>
                   </div>
                 ) : (

@@ -39,7 +39,7 @@ export default function AdminDestinationsManager({
               Danh Thắng & Kỳ Quan
             </span>
           </div>
-          <h1 style={{ fontFamily: "'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif", fontSize: '24px', margin: 0, color: '#0f172a', fontWeight: 700, letterSpacing: '-0.02em', lineHeight: 1.3 }}>
+          <h1 style={{ fontFamily: "'Source Sans 3', 'Source Sans Pro', -apple-system, BlinkMacSystemFont, sans-serif", fontSize: '24px', margin: 0, color: '#0f172a', fontWeight: 700, letterSpacing: '-0.02em', lineHeight: 1.3 }}>
             Quản Lý Điểm Đến ({filtered.length})
           </h1>
           <p style={{ margin: '4px 0 0 0', fontSize: '13.5px', color: '#64748b' }}>
@@ -120,11 +120,11 @@ export default function AdminDestinationsManager({
               <div style={{ padding: '16px', display: 'flex', flexDirection: 'column', flex: 1, justifyContent: 'space-between' }}>
                 <div>
                   <span style={{ fontSize: '10px', fontWeight: 700, color: '#059669', textTransform: 'uppercase' }}>{dest.country}</span>
-                  <h3 style={{ fontFamily: "'Playfair Display', Georgia, serif", fontSize: '18px', color: '#081f13', margin: '4px 0 6px 0' }}>{dest.name}</h3>
+                  <h3 style={{ fontFamily: "'Playfair Display', Georgia, serif", fontSize: '18px', color: '#224a49', margin: '4px 0 6px 0' }}>{dest.name}</h3>
                   <p style={{ fontSize: '13px', color: '#525a54', margin: 0, display: '-webkit-box', WebkitLineClamp: 2, WebkitBoxOrient: 'vertical', overflow: 'hidden' }}>{dest.overview}</p>
                 </div>
                 <div style={{ marginTop: '16px', display: 'flex', justifyContent: 'flex-end', gap: '8px' }}>
-                  <button onClick={() => openEditModal('destinations', dest)} style={{ width: '50px', height: '32px', backgroundColor: '#081f13', color: '#ffffff', border: 'none', borderRadius: '6px', cursor: 'pointer', display: 'inline-flex', alignItems: 'center', justifyContent: 'center' }} title="Chỉnh sửa"><Edit2 size={14} /></button>
+                  <button onClick={() => openEditModal('destinations', dest)} style={{ width: '50px', height: '32px', backgroundColor: '#224a49', color: '#ffffff', border: 'none', borderRadius: '6px', cursor: 'pointer', display: 'inline-flex', alignItems: 'center', justifyContent: 'center' }} title="Chỉnh sửa"><Edit2 size={14} /></button>
                   <button onClick={() => handleDeleteItem('destinations', dest.slug)} style={{ width: '50px', height: '32px', backgroundColor: '#fee2e2', color: '#dc2626', border: '1px solid #fca5a5', borderRadius: '6px', cursor: 'pointer', display: 'inline-flex', alignItems: 'center', justifyContent: 'center' }} title="Xóa"><Trash2 size={14} /></button>
                 </div>
               </div>

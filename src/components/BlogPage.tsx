@@ -150,9 +150,9 @@ export default function BlogPage({
   return (
     <div
       style={{
-        background: '#e5efe8',
-        color: '#10201B',
-        fontFamily: "'Work Sans', 'Plus Jakarta Sans', sans-serif",
+        background: '#fff5e3',
+        color: '#224a49',
+        fontFamily: "'Work Sans', 'Source Sans 3', 'Source Sans Pro', sans-serif",
         minHeight: '100vh',
         width: '100%',
         maxWidth: '100%',
@@ -205,9 +205,9 @@ export default function BlogPage({
           font-weight: 700;
           letter-spacing: 0.12em;
           text-transform: uppercase;
-          color: #10201B;
+          color: #224a49;
           text-decoration: none;
-          border-bottom: 1.5px solid #10201B;
+          border-bottom: 1.5px solid #224a49;
           padding-bottom: 3px;
           cursor: pointer;
           transition: all 0.3s ease;
@@ -215,15 +215,15 @@ export default function BlogPage({
         }
         .zannier-card:hover .zannier-underline-link,
         .zannier-underline-link:hover {
-          color: #006d36;
-          border-bottom-color: #006d36;
+          color: #224a49;
+          border-bottom-color: #224a49;
           letter-spacing: 0.16em;
         }
 
         .destination-search-input:focus {
           outline: none;
-          border-color: #006d36 !important;
-          box-shadow: 0 0 0 3px rgba(0, 109, 54, 0.15) !important;
+          border-color: #224a49 !important;
+          box-shadow: 0 0 0 3px rgba(34, 74, 73, 0.15) !important;
         }
 
         .drop-cap::first-letter {
@@ -234,7 +234,7 @@ export default function BlogPage({
           padding-top: 4px;
           padding-right: 14px;
           padding-bottom: 4px;
-          color: #006d36;
+          color: #224a49;
           font-weight: 700;
         }
 
@@ -290,7 +290,7 @@ export default function BlogPage({
                   position: 'absolute',
                   inset: 0,
                   background:
-                    'linear-gradient(180deg, rgba(6, 16, 11, 0.85) 0%, rgba(6, 16, 11, 0.4) 40%, rgba(16, 32, 27, 0.88) 75%, #e5efe8 100%)'
+                    'linear-gradient(180deg, rgba(6, 16, 11, 0.85) 0%, rgba(6, 16, 11, 0.4) 40%, rgba(16, 32, 27, 0.88) 75%, #fff5e3 100%)'
                 }}
               />
             </div>
@@ -314,10 +314,10 @@ export default function BlogPage({
                       display: 'inline-flex',
                       alignItems: 'center',
                       gap: '8px',
-                      background: 'rgba(74, 222, 128, 0.22)',
-                      border: '1px solid rgba(74, 222, 128, 0.5)',
+                      background: 'rgba(185, 92, 62, 0.22)',
+                      border: '1px solid rgba(185, 92, 62, 0.5)',
                       backdropFilter: 'blur(12px)',
-                      color: '#4ade80',
+                      color: '#b95c3e',
                       fontSize: '12px',
                       fontWeight: 800,
                       letterSpacing: '0.18em',
@@ -329,7 +329,7 @@ export default function BlogPage({
                     }}
                   >
                     <Sparkles size={14} />
-                    {activeArticle.category?.toUpperCase()} • {activeArticle.readTime}
+                    {activeArticle.category} • {activeArticle.readTime}
                   </span>
 
                   <h1
@@ -380,8 +380,8 @@ export default function BlogPage({
                       style={{ width: '36px', height: '36px', borderRadius: '50%', objectFit: 'cover' }}
                     />
                     <div style={{ fontSize: '13px' }}>
-                      <strong style={{ color: '#10201B', display: 'block' }}>{getAuthorName(activeArticle)}</strong>
-                      <span style={{ color: '#527059', fontSize: '11.5px' }}>
+                      <strong style={{ color: '#224a49', display: 'block' }}>{getAuthorName(activeArticle)}</strong>
+                      <span style={{ color: '#425c5a', fontSize: '11.5px' }}>
                         {getAuthorRole(activeArticle)} • {activeArticle.publishedDate}
                       </span>
                     </div>
@@ -419,18 +419,18 @@ export default function BlogPage({
                     borderRadius: '24px',
                     padding: '36px 40px',
                     border: '1px solid rgba(16, 32, 27, 0.08)',
-                    borderLeft: '5px solid #006d36',
+                    borderLeft: '5px solid #224a49',
                     marginBottom: '54px',
                     boxShadow: '0 12px 35px rgba(16, 32, 27, 0.03)'
                   }}
                 >
-                  <Quote size={32} style={{ color: '#006d36', opacity: 0.35, marginBottom: '12px' }} />
+                  <Quote size={32} style={{ color: '#224a49', opacity: 0.35, marginBottom: '12px' }} />
                   <p
                     className="drop-cap"
                     style={{
                       margin: 0,
                       fontSize: 'clamp(18px, 1.85vw, 21px)',
-                      color: '#10201B',
+                      color: '#224a49',
                       lineHeight: '1.85',
                       fontWeight: 500,
                       fontStyle: 'italic'
@@ -455,7 +455,7 @@ export default function BlogPage({
                   <div style={{ display: 'flex', alignItems: 'center', gap: '12px', marginBottom: '14px' }}>
                     <span
                       style={{
-                        background: '#006d36',
+                        background: '#224a49',
                         color: '#ffffff',
                         fontSize: '11px',
                         fontWeight: 800,
@@ -474,7 +474,7 @@ export default function BlogPage({
                     className="zannier-title-italic"
                     style={{
                       fontSize: 'clamp(26px, 2.8vw, 36px)',
-                      color: '#10201B',
+                      color: '#224a49',
                       margin: '0 0 20px 0',
                       lineHeight: 1.28
                     }}
@@ -508,15 +508,15 @@ export default function BlogPage({
                       }}
                     >
                       <div style={{ display: 'flex', alignItems: 'center', gap: '8px', marginBottom: '12px' }}>
-                        <Leaf size={18} style={{ color: '#006d36' }} />
-                        <strong style={{ color: '#006d36', fontSize: '14.5px', textTransform: 'uppercase', letterSpacing: '0.06em' }}>
+                        <Leaf size={18} style={{ color: '#224a49' }} />
+                        <strong style={{ color: '#224a49', fontSize: '14.5px', textTransform: 'uppercase', letterSpacing: '0.06em' }}>
                           Lời Khuyên & Bí Quyết Thực Hành
                         </strong>
                       </div>
                       <div style={{ display: 'flex', flexDirection: 'column', gap: '10px' }}>
                         {sec.tips.map((tip, tIdx) => (
                           <div key={tIdx} style={{ display: 'flex', alignItems: 'flex-start', gap: '10px' }}>
-                            <CheckCircle2 size={16} style={{ color: '#006d36', flexShrink: 0, marginTop: '5px' }} />
+                            <CheckCircle2 size={16} style={{ color: '#224a49', flexShrink: 0, marginTop: '5px' }} />
                             <span style={{ fontSize: '15.5px', color: '#2d3d34', lineHeight: 1.65 }}>{tip}</span>
                           </div>
                         ))}
@@ -538,8 +538,8 @@ export default function BlogPage({
                   }}
                 >
                   <div style={{ display: 'flex', alignItems: 'center', gap: '8px', marginBottom: '14px' }}>
-                    <Compass size={20} style={{ color: '#006d36' }} />
-                    <h3 className="zannier-title-italic" style={{ fontSize: '22px', color: '#10201B', margin: 0 }}>
+                    <Compass size={20} style={{ color: '#224a49' }} />
+                    <h3 className="zannier-title-italic" style={{ fontSize: '22px', color: '#224a49', margin: 0 }}>
                       Cẩm Nang Hành Trang Cho Chuyến Đi
                     </h3>
                   </div>
@@ -557,16 +557,16 @@ export default function BlogPage({
               {activeArticle.conclusion && (
                 <div
                   style={{
-                    background: 'linear-gradient(135deg, rgba(0, 109, 54, 0.08) 0%, rgba(16, 32, 27, 0.04) 100%)',
+                    background: 'linear-gradient(135deg, rgba(34, 74, 73, 0.08) 0%, rgba(16, 32, 27, 0.04) 100%)',
                     borderRadius: '24px',
                     padding: '36px 40px',
-                    border: '1px solid rgba(0, 109, 54, 0.2)',
+                    border: '1px solid rgba(34, 74, 73, 0.2)',
                     marginTop: '20px',
                     textAlign: 'center'
                   }}
                 >
-                  <Feather size={28} style={{ color: '#006d36', margin: '0 auto 12px' }} />
-                  <h3 className="zannier-title-italic" style={{ fontSize: '26px', color: '#10201B', margin: '0 0 14px' }}>
+                  <Feather size={28} style={{ color: '#224a49', margin: '0 auto 12px' }} />
+                  <h3 className="zannier-title-italic" style={{ fontSize: '26px', color: '#224a49', margin: '0 0 14px' }}>
                     Lời Kết Từ Ban Biên Tập
                   </h3>
                   <p style={{ margin: 0, color: '#304237', lineHeight: 1.85, fontSize: '17.5px', fontStyle: 'italic' }}>
@@ -582,7 +582,7 @@ export default function BlogPage({
                 <div style={{ textAlign: 'center', marginBottom: '44px' }}>
                   <span
                     style={{
-                      color: '#006d36',
+                      color: '#224a49',
                       fontSize: '12px',
                       fontWeight: 800,
                       letterSpacing: '0.16em',
@@ -593,7 +593,7 @@ export default function BlogPage({
                   >
                     HÀNH TRÌNH ĐỀ XUẤT
                   </span>
-                  <h3 className="zannier-title-italic" style={{ fontSize: 'clamp(28px, 3.2vw, 42px)', color: '#10201B', margin: 0 }}>
+                  <h3 className="zannier-title-italic" style={{ fontSize: 'clamp(28px, 3.2vw, 42px)', color: '#224a49', margin: 0 }}>
                     Trải Nghiệm Các Gói Retreat Liên Quan
                   </h3>
                 </div>
@@ -642,7 +642,7 @@ export default function BlogPage({
                               position: 'absolute',
                               top: '16px',
                               left: '16px',
-                              background: '#006d36',
+                              background: '#224a49',
                               color: '#ffffff',
                               fontSize: '11.5px',
                               fontWeight: 800,
@@ -659,7 +659,7 @@ export default function BlogPage({
                             style={{
                               fontSize: '11.5px',
                               fontWeight: 700,
-                              color: '#527059',
+                              color: '#425c5a',
                               textTransform: 'uppercase',
                               letterSpacing: '0.12em',
                               display: 'block',
@@ -670,7 +670,7 @@ export default function BlogPage({
                           </span>
                           <h4
                             className="zannier-title-italic"
-                            style={{ fontSize: '24px', color: '#10201B', margin: '0 0 10px', lineHeight: 1.3 }}
+                            style={{ fontSize: '24px', color: '#224a49', margin: '0 0 10px', lineHeight: 1.3 }}
                           >
                             {t.title}
                           </h4>
@@ -689,8 +689,8 @@ export default function BlogPage({
                         }}
                       >
                         <div>
-                          <span style={{ fontSize: '11px', color: '#527059', display: 'block', textTransform: 'uppercase' }}>Giá trọn gói</span>
-                          <strong style={{ fontSize: '20px', color: '#006d36' }}>
+                          <span style={{ fontSize: '11px', color: '#425c5a', display: 'block', textTransform: 'uppercase' }}>Giá trọn gói</span>
+                          <strong style={{ fontSize: '20px', color: '#224a49' }}>
                             {typeof t.price === 'number' ? `${t.price.toLocaleString('vi-VN')} VNĐ` : 'Liên hệ'}
                           </strong>
                         </div>
@@ -698,7 +698,7 @@ export default function BlogPage({
                           <button
                             onClick={() => onNavigate(`/tours/${t.slug || t.id}`)}
                             style={{
-                              background: '#10201B',
+                              background: '#224a49',
                               color: '#ffffff',
                               border: 'none',
                               padding: '10px 22px',
@@ -716,7 +716,7 @@ export default function BlogPage({
                               else onNavigate(`/tours/${t.slug || t.id}`);
                             }}
                             style={{
-                              background: '#006d36',
+                              background: '#224a49',
                               color: '#ffffff',
                               border: 'none',
                               padding: '10px 24px',
@@ -724,7 +724,7 @@ export default function BlogPage({
                               fontSize: '12.5px',
                               fontWeight: 700,
                               cursor: 'pointer',
-                              boxShadow: '0 4px 14px rgba(0, 109, 54, 0.3)'
+                              boxShadow: '0 4px 14px rgba(34, 74, 73, 0.3)'
                             }}
                           >
                             Đặt Tour
@@ -776,7 +776,7 @@ export default function BlogPage({
                   position: 'absolute',
                   inset: 0,
                   background:
-                    'linear-gradient(180deg, rgba(6, 16, 11, 0.85) 0%, rgba(6, 16, 11, 0.45) 45%, rgba(16, 32, 27, 0.85) 75%, #e5efe8 100%)'
+                    'linear-gradient(180deg, rgba(6, 16, 11, 0.85) 0%, rgba(6, 16, 11, 0.45) 45%, rgba(16, 32, 27, 0.85) 75%, #fff5e3 100%)'
                 }}
               />
             </div>
@@ -788,10 +788,10 @@ export default function BlogPage({
                     display: 'inline-flex',
                     alignItems: 'center',
                     gap: '8px',
-                    background: 'rgba(74, 222, 128, 0.2)',
-                    border: '1px solid rgba(74, 222, 128, 0.45)',
+                    background: 'rgba(185, 92, 62, 0.2)',
+                    border: '1px solid rgba(185, 92, 62, 0.45)',
                     backdropFilter: 'blur(12px)',
-                    color: '#4ade80',
+                    color: '#b95c3e',
                     fontSize: '12px',
                     fontWeight: 800,
                     letterSpacing: '0.18em',
@@ -891,17 +891,17 @@ export default function BlogPage({
                         style={{
                           padding: '10px 20px',
                           borderRadius: '999px',
-                          border: isActive ? '1px solid #006d36' : '1px solid rgba(16, 32, 27, 0.15)',
+                          border: isActive ? '1px solid #224a49' : '1px solid rgba(16, 32, 27, 0.15)',
                           fontSize: '13px',
                           fontWeight: isActive ? 700 : 600,
                           cursor: 'pointer',
                           transition: 'all 0.25s ease',
-                          background: isActive ? '#006d36' : 'rgba(229, 239, 232, 0.85)',
-                          color: isActive ? '#ffffff' : '#10201B',
+                          background: isActive ? '#224a49' : 'rgba(229, 239, 232, 0.85)',
+                          color: isActive ? '#ffffff' : '#224a49',
                           display: 'inline-flex',
                           alignItems: 'center',
                           gap: '8px',
-                          boxShadow: isActive ? '0 6px 20px rgba(0, 109, 54, 0.3)' : 'none'
+                          boxShadow: isActive ? '0 6px 20px rgba(34, 74, 73, 0.3)' : 'none'
                         }}
                       >
                         <span>{cat.icon}</span>
@@ -920,7 +920,7 @@ export default function BlogPage({
                       left: '16px',
                       top: '50%',
                       transform: 'translateY(-50%)',
-                      color: '#527059'
+                      color: '#425c5a'
                     }}
                   />
                   <input
@@ -936,7 +936,7 @@ export default function BlogPage({
                       border: '1px solid rgba(16, 32, 27, 0.2)',
                       fontSize: '13.5px',
                       background: 'rgba(229, 239, 232, 0.95)',
-                      color: '#10201B',
+                      color: '#224a49',
                       boxSizing: 'border-box',
                       transition: 'all 0.25s ease'
                     }}
@@ -952,7 +952,7 @@ export default function BlogPage({
                         background: 'transparent',
                         border: 'none',
                         fontSize: '13px',
-                        color: '#527059',
+                        color: '#425c5a',
                         cursor: 'pointer'
                       }}
                     >
@@ -969,13 +969,13 @@ export default function BlogPage({
                   alignItems: 'center',
                   justifyContent: 'space-between',
                   fontSize: '13px',
-                  color: '#527059',
+                  color: '#425c5a',
                   paddingTop: '12px',
                   borderTop: '1px solid rgba(16, 32, 27, 0.08)'
                 }}
               >
                 <span>
-                  Hiển thị <strong style={{ color: '#006d36' }}>{filteredBlogs.length}</strong> bài viết tuyển chọn
+                  Hiển thị <strong style={{ color: '#224a49' }}>{filteredBlogs.length}</strong> bài viết tuyển chọn
                 </span>
                 <span style={{ fontStyle: 'italic' }}>
                   Click vào từng bài viết để đọc nội dung chuyên sâu và cẩm nang chi tiết
@@ -1007,11 +1007,11 @@ export default function BlogPage({
                   border: '1px solid rgba(16, 32, 27, 0.1)'
                 }}
               >
-                <BookOpen size={48} style={{ color: '#006d36', margin: '0 auto 16px', opacity: 0.7 }} />
-                <h3 className="zannier-title-italic" style={{ fontSize: '28px', color: '#10201B', margin: '0 0 12px 0' }}>
+                <BookOpen size={48} style={{ color: '#224a49', margin: '0 auto 16px', opacity: 0.7 }} />
+                <h3 className="zannier-title-italic" style={{ fontSize: '28px', color: '#224a49', margin: '0 0 12px 0' }}>
                   Không tìm thấy bài viết phù hợp
                 </h3>
-                <p style={{ fontSize: '15px', color: '#527059', maxWidth: '480px', margin: '0 auto 24px auto' }}>
+                <p style={{ fontSize: '15px', color: '#425c5a', maxWidth: '480px', margin: '0 auto 24px auto' }}>
                   Không có chuyên đề nào khớp với từ khóa "{searchQuery}".
                 </p>
                 <button
@@ -1020,7 +1020,7 @@ export default function BlogPage({
                     setSearchQuery('');
                   }}
                   style={{
-                    background: '#006d36',
+                    background: '#224a49',
                     color: '#fff',
                     border: 'none',
                     padding: '12px 28px',
@@ -1084,7 +1084,7 @@ export default function BlogPage({
                               position: 'absolute',
                               top: '20px',
                               left: '20px',
-                              background: '#006d36',
+                              background: '#224a49',
                               color: '#ffffff',
                               fontSize: '11.5px',
                               fontWeight: 800,
@@ -1124,7 +1124,7 @@ export default function BlogPage({
                             style={{
                               fontSize: '11.5px',
                               fontWeight: 700,
-                              color: '#527059',
+                              color: '#425c5a',
                               textTransform: 'uppercase',
                               letterSpacing: '0.12em',
                               display: 'block',
@@ -1138,7 +1138,7 @@ export default function BlogPage({
                             className="zannier-title-italic"
                             style={{
                               fontSize: 'clamp(26px, 2.6vw, 36px)',
-                              color: '#10201B',
+                              color: '#224a49',
                               margin: '0 0 12px 0',
                               lineHeight: 1.25
                             }}

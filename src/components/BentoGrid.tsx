@@ -61,10 +61,10 @@ export default function BentoGrid({ onOpenBooking, onNavigate }: BentoGridProps)
     <section
       id="sap-khoi-hanh"
       style={{
-        background: '#e5efe8',
+        background: '#fff5e3',
         padding: '120px 0 130px',
-        color: '#10201B',
-        fontFamily: "'Work Sans', 'Plus Jakarta Sans', sans-serif",
+        color: '#224a49',
+        fontFamily: "'Work Sans', 'Source Sans 3', 'Source Sans Pro', sans-serif",
         width: '100%',
         overflow: 'hidden',
         borderTop: '1px solid rgba(16, 32, 27, 0.08)'
@@ -106,22 +106,22 @@ export default function BentoGrid({ onOpenBooking, onNavigate }: BentoGridProps)
           font-weight: 700;
           letter-spacing: 0.16em;
           text-transform: uppercase;
-          color: #10201B;
+          color: #224a49;
           text-decoration: none;
-          border-bottom: 1.5px solid #10201B;
+          border-bottom: 1.5px solid #224a49;
           padding-bottom: 4px;
           transition: all 0.25s ease;
           margin-top: auto;
         }
         .dest-editorial-card:hover .dest-editorial-link {
-          color: #006d36;
-          border-bottom-color: #006d36;
+          color: #224a49;
+          border-bottom-color: #224a49;
         }
         .dest-editorial-btn-more {
           padding: 14px 38px;
-          border: 1.5px solid #10201B;
+          border: 1.5px solid #224a49;
           background: transparent;
-          color: #10201B;
+          color: #224a49;
           font-family: 'Work Sans', sans-serif;
           font-weight: 700;
           font-size: 12px;
@@ -134,7 +134,7 @@ export default function BentoGrid({ onOpenBooking, onNavigate }: BentoGridProps)
           gap: 10px;
         }
         .dest-editorial-btn-more:hover {
-          background: #10201B;
+          background: #224a49;
           color: #ffffff;
           transform: translateY(-2px);
           box-shadow: 0 10px 24px rgba(16, 32, 27, 0.18);
@@ -175,7 +175,7 @@ export default function BentoGrid({ onOpenBooking, onNavigate }: BentoGridProps)
                   fontWeight: 700,
                   letterSpacing: '0.18em',
                   textTransform: 'uppercase',
-                  color: '#527059',
+                  color: '#425c5a',
                   display: 'block',
                   marginBottom: '10px'
                 }}
@@ -188,7 +188,7 @@ export default function BentoGrid({ onOpenBooking, onNavigate }: BentoGridProps)
                   fontWeight: 400,
                   fontSize: 'clamp(32px, 4vw, 48px)',
                   lineHeight: 1.15,
-                  color: '#10201B',
+                  color: '#224a49',
                   margin: 0
                 }}
               >
@@ -292,7 +292,7 @@ export default function BentoGrid({ onOpenBooking, onNavigate }: BentoGridProps)
                         padding: '6px 14px',
                         textTransform: 'uppercase',
                         borderRadius: '6px',
-                        border: '1px solid rgba(74, 222, 128, 0.45)',
+                        border: '1px solid rgba(185, 92, 62, 0.45)',
                         boxShadow: '0 6px 20px rgba(0, 122, 61, 0.35)',
                         display: 'inline-flex',
                         alignItems: 'center'
@@ -311,7 +311,7 @@ export default function BentoGrid({ onOpenBooking, onNavigate }: BentoGridProps)
                         fontWeight: 700,
                         letterSpacing: '0.14em',
                         textTransform: 'uppercase',
-                        color: '#527059'
+                        color: '#425c5a'
                       }}
                     >
                       {item.location} • {item.category}
@@ -325,7 +325,7 @@ export default function BentoGrid({ onOpenBooking, onNavigate }: BentoGridProps)
                       fontSize: 'clamp(22px, 2.2vw, 28px)',
                       fontWeight: 400,
                       lineHeight: 1.25,
-                      color: '#10201B',
+                      color: '#224a49',
                       margin: '0 0 12px 0'
                     }}
                   >
@@ -365,7 +365,7 @@ export default function BentoGrid({ onOpenBooking, onNavigate }: BentoGridProps)
                           fontSize: '10.5px',
                           textTransform: 'uppercase',
                           letterSpacing: '0.12em',
-                          color: '#527059',
+                          color: '#425c5a',
                           fontWeight: 700,
                           marginBottom: '2px'
                         }}
@@ -377,7 +377,7 @@ export default function BentoGrid({ onOpenBooking, onNavigate }: BentoGridProps)
                           fontFamily: "'Libre Caslon Text', Georgia, serif",
                           fontSize: '22px',
                           fontWeight: 700,
-                          color: '#10201B'
+                          color: '#224a49'
                         }}
                       >
                         {item.price}

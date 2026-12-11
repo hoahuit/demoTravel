@@ -30,13 +30,13 @@ export default function AdminTeamManager({
           <p style={{ fontSize: '11px', fontWeight: 700, color: '#525a54', textTransform: 'uppercase', margin: '0 0 4px 0' }}>
             Nhân Sự & Chuyên Gia
           </p>
-          <h1 style={{ fontFamily: "'Playfair Display', Georgia, serif", fontSize: '28px', margin: 0, color: '#081f13', fontWeight: 600 }}>
+          <h1 style={{ fontFamily: "'Playfair Display', Georgia, serif", fontSize: '28px', margin: 0, color: '#224a49', fontWeight: 600 }}>
             Đội Ngũ Nhân Sự ({filtered.length})
           </h1>
         </div>
         <button
           onClick={() => openCreateModal('team')}
-          style={{ backgroundColor: '#081f13', color: '#ffffff', border: 'none', borderRadius: '8px', padding: '10px 20px', fontSize: '14px', fontWeight: 700, cursor: 'pointer' }}
+          style={{ backgroundColor: '#224a49', color: '#ffffff', border: 'none', borderRadius: '8px', padding: '10px 20px', fontSize: '14px', fontWeight: 700, cursor: 'pointer' }}
         >
           + Thêm Thành Viên Mới
         </button>
@@ -48,7 +48,7 @@ export default function AdminTeamManager({
             <div style={{ width: '80px', height: '80px', borderRadius: '50%', overflow: 'hidden', margin: '0 auto 12px auto' }}>
               <img src={getImageUrl(member.portrait)} alt={member.name} style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
             </div>
-            <h3 style={{ fontSize: '16px', fontWeight: 700, color: '#081f13', margin: '0 0 4px 0' }}>{member.name}</h3>
+            <h3 style={{ fontSize: '16px', fontWeight: 700, color: '#224a49', margin: '0 0 4px 0' }}>{member.name}</h3>
             <p style={{ fontSize: '12px', color: '#059669', fontWeight: 600, margin: '0 0 12px 0' }}>{member.role}</p>
             <div style={{ display: 'flex', justifyContent: 'center', gap: '8px' }}>
               <button
@@ -56,7 +56,7 @@ export default function AdminTeamManager({
                 style={{
                   width: '50px',
                   height: '32px',
-                  backgroundColor: '#081f13',
+                  backgroundColor: '#224a49',
                   color: '#ffffff',
                   border: 'none',
                   borderRadius: '8px',

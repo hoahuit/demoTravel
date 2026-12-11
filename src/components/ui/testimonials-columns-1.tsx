@@ -44,10 +44,10 @@ export const TestimonialsColumn: React.FC<TestimonialsColumnProps> = (props) => 
                   key={i}
                   style={{
                     background: '#ffffff',
-                    border: '1px solid rgba(74, 124, 89, 0.2)',
+                    border: '1px solid rgba(34, 74, 73, 0.2)',
                     borderRadius: '24px',
                     padding: '28px 24px',
-                    boxShadow: '0 10px 30px rgba(22, 48, 29, 0.05)',
+                    boxShadow: '0 10px 30px rgba(34, 74, 73, 0.05)',
                     width: '100%',
                     boxSizing: 'border-box',
                     transition: 'transform 0.3s ease, box-shadow 0.3s ease'
@@ -64,7 +64,7 @@ export const TestimonialsColumn: React.FC<TestimonialsColumnProps> = (props) => 
                   <p style={{
                     fontSize: '0.96rem',
                     lineHeight: '1.65',
-                    color: '#142619',
+                    color: '#224a49',
                     fontWeight: '400',
                     margin: '0 0 20px 0'
                   }}>
@@ -77,7 +77,7 @@ export const TestimonialsColumn: React.FC<TestimonialsColumnProps> = (props) => 
                     alignItems: 'center',
                     gap: '12px',
                     paddingTop: '16px',
-                    borderTop: '1px solid rgba(74, 124, 89, 0.12)'
+                    borderTop: '1px solid rgba(34, 74, 73, 0.12)'
                   }}>
                     <img
                       src={image}
@@ -87,7 +87,7 @@ export const TestimonialsColumn: React.FC<TestimonialsColumnProps> = (props) => 
                         height: '42px',
                         borderRadius: '50%',
                         objectFit: 'cover',
-                        border: '1.5px solid #2d5a36',
+                        border: '1.5px solid #224a49',
                         flexShrink: 0
                       }}
                     />
@@ -95,7 +95,7 @@ export const TestimonialsColumn: React.FC<TestimonialsColumnProps> = (props) => 
                       <div style={{
                         fontSize: '0.92rem',
                         fontWeight: '700',
-                        color: '#142619',
+                        color: '#224a49',
                         display: 'flex',
                         alignItems: 'center',
                         gap: '6px',
@@ -104,11 +104,11 @@ export const TestimonialsColumn: React.FC<TestimonialsColumnProps> = (props) => 
                         textOverflow: 'ellipsis'
                       }}>
                         {name}
-                        <CheckCircle2 size={14} color="#2d5a36" style={{ flexShrink: 0 }} />
+                        <CheckCircle2 size={14} color="#224a49" style={{ flexShrink: 0 }} />
                       </div>
                       <div style={{
                         fontSize: '0.78rem',
-                        color: '#527059',
+                        color: '#425c5a',
                         whiteSpace: 'nowrap',
                         overflow: 'hidden',
                         textOverflow: 'ellipsis'

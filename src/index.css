@@ -4,27 +4,38 @@
    4U TOURS - APPLE DESIGN SYSTEM CSS
    ============================================ */
 
-/* --- CSS Variables & Design Tokens (Moss Green Theme) --- */
+/* --- CSS Variables & Design Tokens (Retro Rides Theme) --- */
 :root {
-  --apple-bg: #ffffff;
+  /* Retro Rides Palette from Guidelines */
+  --retro-warm-cream: #fff5e3;
+  --retro-burnt-terracotta: #b95c3e;
+  --retro-deep-teal: #224a49;
+  --retro-footer-bg: #5b0e5d;
+  --retro-white: #ffffff;
+
+  /* Theme Tokens */
+  --apple-bg: #fff5e3;
   --apple-bg-card: #ffffff;
-  --apple-dark-card: #0d1710;
-  --apple-text: #142619;
-  --apple-text-secondary: #527059;
-  --apple-accent-blue: #2d5a36;
-  --apple-accent-moss: #4ade80;
-  --apple-accent-gold: #c9a050;
-  --apple-gold-light: #f8f4e9;
-  --apple-border: rgba(74, 124, 89, 0.18);
-  --apple-border-dark: rgba(74, 222, 128, 0.25);
-  --apple-glass-bg: rgba(243, 247, 244, 0.85);
-  --apple-glass-border: rgba(74, 124, 89, 0.25);
-  --apple-shadow-subtle: 0 4px 20px rgba(22, 48, 29, 0.05);
-  --apple-shadow-card: 0 12px 32px rgba(22, 48, 29, 0.08);
-  --apple-shadow-hover: 0 20px 48px rgba(22, 48, 29, 0.15);
-  --apple-radius-squircle: 28px;
-  --font-main: 'Be Vietnam Pro', 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-  --font-editorial: 'Playfair Display', 'Lora', Georgia, serif;
+  --apple-dark-card: #224a49;
+  --apple-text: #224a49;
+  --apple-text-secondary: #5a756f;
+  --apple-accent-blue: #224a49;
+  --apple-accent-moss: #b95c3e;
+  --apple-accent-gold: #b95c3e;
+  --apple-gold-light: #fff5e3;
+  --apple-border: rgba(34, 74, 73, 0.15);
+  --apple-border-dark: rgba(185, 92, 62, 0.25);
+  --apple-glass-bg: rgba(255, 245, 227, 0.95);
+  --apple-glass-border: rgba(34, 74, 73, 0.15);
+  --apple-shadow-subtle: 0 4px 20px rgba(34, 74, 73, 0.05);
+  --apple-shadow-card: 0 12px 32px rgba(34, 74, 73, 0.08);
+  --apple-shadow-hover: 0 20px 48px rgba(34, 74, 73, 0.14);
+  --apple-radius-squircle: 24px;
+
+  /* Typography Tokens */
+  --font-h1: 'Loubag', 'Playfair Display', Georgia, serif;
+  --font-main: 'Source Sans 3', 'Source Sans Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-editorial: 'Loubag', 'Playfair Display', Georgia, serif;
 }
 
 
@@ -36,6 +47,154 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+}
+
+/* Guideline: Sentence Case across app, Text không được IN HOA */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+span,
+a,
+button,
+li,
+label {
+  text-transform: none !important;
+}
+
+/* Guideline Typography Specifications */
+h1,
+.font-h1,
+.retro-h1 {
+  font-family: var(--font-h1);
+  font-weight: 600;
+  font-size: 50px;
+  line-height: 1.15;
+  color: var(--retro-deep-teal);
+}
+
+h2,
+.font-h2,
+.retro-h2 {
+  font-family: var(--font-main);
+  font-weight: 500;
+  font-size: 30px;
+  line-height: 1.25;
+  color: var(--retro-deep-teal);
+}
+
+h3,
+.font-h3,
+.retro-h3 {
+  font-family: var(--font-main);
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 1.35;
+  color: var(--retro-deep-teal);
+}
+
+body,
+p,
+.font-body,
+.retro-body {
+  font-family: var(--font-main);
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.retro-nav-item {
+  font-family: var(--font-main);
+  font-weight: 500;
+  font-size: 18px;
+}
+
+/* Guideline Navigation Bar & Menu Colors */
+.main-header-bar,
+.main-header-bar.is-scrolled {
+  background: #fff5e3 !important;
+  border-bottom: 1px solid rgba(34, 74, 73, 0.14) !important;
+  box-shadow: 0 4px 20px rgba(34, 74, 73, 0.08) !important;
+}
+
+.main-header-badge-link,
+.main-header-badge-link span,
+.main-header-badge-link svg {
+  color: #b95c3e !important;
+  font-family: var(--font-main) !important;
+  font-weight: 500 !important;
+  font-size: 18px !important;
+}
+
+.main-header-badge-link:hover,
+.main-header-badge-link:hover span,
+.main-header-badge-link:hover svg {
+  color: #5b0e5d !important;
+}
+
+.main-header-menu-btn,
+.main-header-menu-btn span,
+.main-header-menu-btn svg {
+  color: #224a49 !important;
+  font-family: var(--font-main) !important;
+  font-weight: 500 !important;
+  font-size: 18px !important;
+}
+
+.main-header-menu-btn:hover,
+.main-header-menu-btn:hover span,
+.main-header-menu-btn:hover svg {
+  color: #5b0e5d !important;
+}
+
+/* Guideline Buttons: Deep Teal (#224a49), text Warm Cream (#fff5e3), hover #5b0e5d */
+.retro-btn,
+.apple-btn-primary,
+button.apple-btn-primary,
+.header-btn-calendar,
+.header-btn-exclusive,
+.pd-subnav-cta-btn,
+.zen-btn-primary {
+  font-family: var(--font-main) !important;
+  font-weight: 600 !important;
+  font-size: 18px !important;
+  background: #224a49 !important;
+  background-color: #224a49 !important;
+  color: #fff5e3 !important;
+  border-color: #224a49 !important;
+  transition: all 0.25s ease;
+}
+
+.retro-btn,
+.apple-btn-primary,
+button.apple-btn-primary {
+  padding: 12px 28px;
+  border-radius: 9999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border: none;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.retro-btn:hover,
+.apple-btn-primary:hover,
+button.apple-btn-primary:hover,
+.header-btn-calendar:hover,
+.header-btn-exclusive:hover,
+.pd-subnav-cta-btn:hover,
+.zen-btn-primary:hover {
+  background: #5b0e5d !important;
+  background-color: #5b0e5d !important;
+  color: #fff5e3 !important;
+  border-color: #5b0e5d !important;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(91, 14, 93, 0.28) !important;
 }
 
 html {
@@ -194,7 +353,7 @@ body {
   align-items: center;
   justify-content: center;
   gap: 8px;
-  background: linear-gradient(135deg, #2d5a36 0%, #16301d 100%);
+  background: linear-gradient(135deg, #224a49 0%, #16301d 100%);
   color: #ffffff;
   padding: 14px 28px;
   border-radius: var(--apple-radius-pill);
@@ -202,15 +361,15 @@ body {
   font-size: 0.95rem;
   text-decoration: none;
   transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
-  border: 1px solid rgba(74, 222, 128, 0.3);
+  border: 1px solid rgba(185, 92, 62, 0.3);
   cursor: pointer;
-  box-shadow: 0 4px 16px rgba(22, 48, 29, 0.25);
+  box-shadow: 0 4px 16px rgba(34, 74, 73, 0.25);
 }
 
 .apple-btn-primary:hover {
   background: linear-gradient(135deg, #376d42 0%, #1c3b24 100%);
   transform: scale(1.03);
-  box-shadow: 0 8px 24px rgba(74, 222, 128, 0.3);
+  box-shadow: 0 8px 24px rgba(185, 92, 62, 0.3);
 }
 
 .apple-btn-secondary {
@@ -388,7 +547,7 @@ body {
   right: 0;
   z-index: 10000;
   padding: 14px 28px;
-  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Plus Jakarta Sans", sans-serif;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", 'Source Sans 3', 'Source Sans Pro', sans-serif;
   transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
   box-sizing: border-box;
 }
@@ -550,32 +709,40 @@ body {
   .main-header-bar {
     padding: 10px 20px;
   }
+
   .main-header-bar.is-scrolled {
     padding: 8px 20px;
   }
+
   .main-header-inner {
     gap: 14px;
   }
+
   .main-header-logo-img {
     height: 42px;
   }
+
   .main-header-badges-row {
     gap: 20px;
     font-size: 0.85rem;
     min-height: 28px;
   }
+
   .main-header-menu-nav {
     gap: 16px;
   }
+
   .main-header-menu-btn {
     font-size: 0.94rem;
     gap: 5px;
   }
+
   .header-btn-calendar {
     height: 36px;
     padding: 0 14px;
     font-size: 0.82rem;
   }
+
   .header-btn-booking {
     height: 36px;
     padding: 0 15px;
@@ -588,32 +755,40 @@ body {
   .main-header-bar {
     padding: 8px 14px;
   }
+
   .main-header-bar.is-scrolled {
     padding: 6px 14px;
   }
+
   .main-header-inner {
     gap: 10px;
   }
+
   .main-header-logo-img {
     height: 38px;
   }
+
   .main-header-badges-row {
     gap: 14px;
     font-size: 0.80rem;
   }
+
   .main-header-menu-nav {
     gap: 10px;
   }
+
   .main-header-menu-btn {
     font-size: 0.86rem;
     gap: 3px;
   }
+
   .header-btn-calendar {
     height: 34px;
     padding: 0 11px;
     font-size: 0.78rem;
     gap: 5px;
   }
+
   .header-btn-booking {
     height: 34px;
     padding: 0 11px;
@@ -914,8 +1089,8 @@ body {
   position: sticky;
   top: 72px;
   z-index: 100;
-  background: #e5efe8;
-  border-bottom: 1px solid rgba(45, 90, 54, 0.18);
+  background: #fff5e3;
+  border-bottom: 1px solid rgba(34, 74, 73, 0.18);
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
 }
 
@@ -1014,8 +1189,8 @@ body {
 .pd-sidebar-card {
   position: sticky;
   top: 150px;
-  background: #dce7df;
-  border: 1px solid rgba(45, 90, 54, 0.18);
+  background: #fff5e3;
+  border: 1px solid rgba(34, 74, 73, 0.18);
   border-radius: 24px;
   padding: 32px;
   box-shadow: 0 12px 32px rgba(0, 0, 0, 0.06);
@@ -1198,11 +1373,11 @@ body {
 }
 
 .carousel-arrow-btn:hover {
-  background: #006d36;
+  background: #224a49;
   color: #ffffff;
-  border-color: #006d36;
+  border-color: #224a49;
   transform: translateY(-2px);
-  box-shadow: 0 6px 18px rgba(0, 109, 54, 0.2);
+  box-shadow: 0 6px 18px rgba(34, 74, 73, 0.2);
 }
 
 .carousel-arrow-btn:active {
@@ -1392,15 +1567,15 @@ body {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  background: rgba(0, 109, 54, 0.08);
-  color: #006d36;
+  background: rgba(34, 74, 73, 0.08);
+  color: #224a49;
   font-size: 0.8rem;
   font-weight: 800;
   letter-spacing: 0.12em;
   text-transform: uppercase;
   padding: 6px 16px;
   border-radius: 30px;
-  border: 1px solid rgba(0, 109, 54, 0.18);
+  border: 1px solid rgba(34, 74, 73, 0.18);
 }
 
 .pd-editorial-title {
@@ -1435,8 +1610,8 @@ body {
 }
 
 .pd-highlight-item {
-  background: #dce7df;
-  border: 1px solid rgba(45, 90, 54, 0.18);
+  background: #fff5e3;
+  border: 1px solid rgba(34, 74, 73, 0.18);
   border-radius: 20px;
   padding: 24px 20px;
   transition: all 0.3s ease;
@@ -1445,8 +1620,8 @@ body {
 
 .pd-highlight-item:hover {
   transform: translateY(-4px);
-  border-color: #006d36;
-  box-shadow: 0 10px 28px rgba(0, 109, 54, 0.08);
+  border-color: #224a49;
+  box-shadow: 0 10px 28px rgba(34, 74, 73, 0.08);
 }
 
 @media (max-width: 900px) {
@@ -1477,15 +1652,15 @@ body {
   top: 40px;
   bottom: 40px;
   width: 2px;
-  background: linear-gradient(180deg, #006d36 0%, rgba(0, 109, 54, 0.15) 100%);
+  background: linear-gradient(180deg, #224a49 0%, rgba(34, 74, 73, 0.15) 100%);
   z-index: 1;
 }
 
 .pd-timeline-card {
   position: relative;
   z-index: 2;
-  background: #dce7df;
-  border: 1px solid rgba(45, 90, 54, 0.18);
+  background: #fff5e3;
+  border: 1px solid rgba(34, 74, 73, 0.18);
   border-radius: 24px;
   padding: 32px 36px;
   box-shadow: 0 6px 20px rgba(0, 0, 0, 0.03);
@@ -1494,8 +1669,8 @@ body {
 }
 
 .pd-timeline-card:hover {
-  border-color: #006d36;
-  box-shadow: 0 12px 32px rgba(0, 109, 54, 0.08);
+  border-color: #224a49;
+  box-shadow: 0 12px 32px rgba(34, 74, 73, 0.08);
 }
 
 .pd-timeline-dot {
@@ -1505,7 +1680,7 @@ body {
   width: 36px;
   height: 36px;
   border-radius: 50%;
-  background: #006d36;
+  background: #224a49;
   color: #ffffff;
   display: flex;
   align-items: center;
@@ -1518,8 +1693,8 @@ body {
 
 /* TAB 3: PRICE DETAILS & INCLUSIONS */
 .pd-price-table-wrapper {
-  background: #dce7df;
-  border: 1px solid rgba(45, 90, 54, 0.18);
+  background: #fff5e3;
+  border: 1px solid rgba(34, 74, 73, 0.18);
   border-radius: 24px;
   padding: 36px 40px;
   box-shadow: 0 6px 24px rgba(0, 0, 0, 0.03);
@@ -1537,25 +1712,25 @@ body {
   font-size: 0.96rem;
   border-radius: 16px;
   overflow: hidden;
-  border: 1px solid rgba(45, 90, 54, 0.18);
+  border: 1px solid rgba(34, 74, 73, 0.18);
   background: transparent;
 }
 
 .pd-price-table th {
-  background: rgba(45, 90, 54, 0.08);
-  color: #005a2c;
-  font-weight: 800;
+  background: #224a49;
+  color: #fff5e3;
+  font-weight: 600;
   padding: 16px 20px;
   text-align: left;
-  font-size: 0.82rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  border-bottom: 1px solid rgba(45, 90, 54, 0.14);
+  font-size: 18px;
+  letter-spacing: 0.01em;
+  text-transform: none;
+  border-bottom: 1px solid rgba(34, 74, 73, 0.14);
 }
 
 .pd-price-table td {
   padding: 18px 20px;
-  border-bottom: 1px solid rgba(45, 90, 54, 0.12);
+  border-bottom: 1px solid rgba(34, 74, 73, 0.12);
   color: #191c1c;
   vertical-align: top;
 }
@@ -1574,13 +1749,13 @@ body {
 }
 
 .pd-price-main-val {
-  color: #006d36;
+  color: #224a49;
   font-size: 1.15rem;
   font-weight: 800;
 }
 
 .pd-price-infant-val {
-  color: #27ae60;
+  color: #b95c3e;
 }
 
 .pd-price-orig-val {
@@ -1626,7 +1801,8 @@ body {
   }
 
   .pd-price-table thead {
-    display: none; /* Hide squeezed 3-col header on mobile */
+    display: none;
+    /* Hide squeezed 3-col header on mobile */
   }
 
   .pd-price-table tbody {
@@ -1641,7 +1817,7 @@ body {
     flex-direction: column;
     background: transparent;
     border: none;
-    border-bottom: 1px solid rgba(45, 90, 54, 0.18);
+    border-bottom: 1px solid rgba(34, 74, 73, 0.18);
     border-radius: 0;
     padding: 16px 0;
     box-shadow: none;
@@ -1668,7 +1844,7 @@ body {
   .pd-price-td-tier {
     font-size: 1.05rem;
     font-weight: 800;
-    color: #10201B;
+    color: #224a49;
     padding: 0 !important;
     border-bottom: none !important;
     margin-bottom: 2px;
@@ -1686,7 +1862,7 @@ body {
   .pd-price-main-val {
     font-size: 1.25rem;
     font-weight: 800;
-    color: #006d36;
+    color: #224a49;
   }
 
   .pd-price-orig-val {
@@ -1715,14 +1891,14 @@ body {
   .pd-price-note-label {
     display: inline;
     font-weight: 700;
-    color: #006d36;
+    color: #224a49;
   }
 }
 
 /* TAB 4: MAP & LOCATION */
 .pd-map-card {
-  background: #dce7df;
-  border: 1px solid rgba(45, 90, 54, 0.18);
+  background: #fff5e3;
+  border: 1px solid rgba(34, 74, 73, 0.18);
   border-radius: 28px;
   padding: 40px 44px;
   box-shadow: 0 6px 24px rgba(0, 0, 0, 0.03);
@@ -1738,8 +1914,8 @@ body {
 
 /* TAB 5: REVIEWS */
 .pd-reviews-wrapper {
-  background: #dce7df;
-  border: 1px solid rgba(45, 90, 54, 0.18);
+  background: #fff5e3;
+  border: 1px solid rgba(34, 74, 73, 0.18);
   border-radius: 28px;
   padding: 44px 48px;
   box-shadow: 0 6px 24px rgba(0, 0, 0, 0.03);
@@ -1787,10 +1963,10 @@ body {
   display: grid;
   grid-template-columns: minmax(280px, 340px) 1fr;
   gap: 32px;
-  background: #dce7df;
+  background: #fff5e3;
   border-radius: 24px;
   padding: 24px;
-  border: 1px solid rgba(45, 90, 54, 0.18);
+  border: 1px solid rgba(34, 74, 73, 0.18);
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.03);
   margin-bottom: 40px;
   align-items: center;
@@ -1822,8 +1998,8 @@ body {
 }
 
 .pd-itinerary-badge {
-  background: #cbe0d0;
-  color: #1e4a3d;
+  background: #fff5e3;
+  color: #224a49;
   font-weight: 800;
   font-size: 0.78rem;
   padding: 4px 14px;
@@ -1836,20 +2012,20 @@ body {
 .pd-itinerary-hero-title {
   font-size: 1.5rem;
   font-weight: 800;
-  color: #10201B;
+  color: #224a49;
   margin: 0 0 10px 0;
   line-height: 1.3;
 }
 
 .pd-itinerary-hero-subtitle {
   font-size: 0.88rem;
-  color: #415a47;
+  color: #425c5a;
   margin: 0 0 16px 0;
   font-weight: 500;
 }
 
 .pd-itinerary-hero-subtitle strong {
-  color: #10201B;
+  color: #224a49;
 }
 
 .pd-itinerary-expert-box {
@@ -1857,7 +2033,7 @@ body {
   align-items: center;
   gap: 12px;
   padding-top: 14px;
-  border-top: 1px solid rgba(45, 90, 54, 0.18);
+  border-top: 1px solid rgba(34, 74, 73, 0.18);
 }
 
 .pd-itinerary-expert-avatar {
@@ -1871,12 +2047,12 @@ body {
 .pd-itinerary-expert-name {
   font-size: 0.88rem;
   font-weight: 800;
-  color: #10201B;
+  color: #224a49;
 }
 
 .pd-itinerary-expert-desc {
   font-size: 0.78rem;
-  color: #527059;
+  color: #425c5a;
 }
 
 /* Tab 2: Two-Column Days Navigation & Content Panel */
@@ -1900,7 +2076,7 @@ body {
 .pd-itinerary-nav-label {
   font-size: 1.05rem;
   font-weight: 800;
-  color: #10201B;
+  color: #224a49;
   margin-bottom: 8px;
   padding-left: 8px;
 }
@@ -1909,37 +2085,38 @@ body {
   width: 100%;
   padding: 12px 20px;
   border-radius: 24px;
-  border: 1px solid rgba(45, 90, 54, 0.18);
+  border: 1px solid #224a49;
   font-size: 0.92rem;
   font-weight: 600;
   text-align: left;
   cursor: pointer;
-  background: #dce7df;
-  color: #10201B;
+  background: #224a49;
+  color: #fff5e3;
   box-shadow: none;
   transition: all 0.2s ease;
-  white-space: nowrap;
+  white-space: normal;
 }
 
 .pd-itinerary-day-btn:hover:not(.active) {
-  background: #cfdfd3;
-  border-color: rgba(45, 90, 54, 0.35);
+  background: #5b0e5d;
+  border-color: #5b0e5d;
+  color: #fff5e3;
 }
 
 .pd-itinerary-day-btn.active {
-  border: 1px solid #1e4a3d;
-  font-weight: 800;
-  background: #1e4a3d;
-  color: #ffffff;
-  box-shadow: 0 8px 20px rgba(30, 74, 61, 0.25);
+  border: 1px solid #b95c3e;
+  font-weight: 700;
+  background: #b95c3e;
+  color: #fff5e3;
+  box-shadow: 0 8px 20px rgba(185, 92, 62, 0.25);
 }
 
 /* Right Content Panel for Selected Day */
 .pd-itinerary-content-panel {
-  background: #dce7df;
+  background: #fff5e3;
   border-radius: 24px;
   padding: 36px;
-  border: 1px solid rgba(45, 90, 54, 0.18);
+  border: 1px solid rgba(34, 74, 73, 0.18);
   min-height: 480px;
   box-sizing: border-box;
   width: 100%;
@@ -1994,8 +2171,8 @@ body {
 }
 
 .pd-itinerary-tag {
-  background: #cbe0d0;
-  color: #1e4a3d;
+  background: #fff5e3;
+  color: #224a49;
   font-size: 0.82rem;
   font-weight: 700;
   padding: 8px 16px;
@@ -2020,6 +2197,7 @@ body {
 }
 
 @media (max-width: 768px) {
+
   html,
   body {
     overflow-x: hidden !important;
@@ -2510,7 +2688,7 @@ body {
   overflow: hidden;
   display: block;
   width: 100%;
-  background-color: rgba(22, 48, 29, 0.05);
+  background-color: rgba(34, 74, 73, 0.05);
 }
 
 .smart-img-aspect-16-9 {
@@ -2537,12 +2715,10 @@ body {
 .smart-img-skeleton {
   position: absolute;
   inset: 0;
-  background: linear-gradient(
-    90deg,
-    rgba(22, 48, 29, 0.04) 25%,
-    rgba(22, 48, 29, 0.10) 50%,
-    rgba(22, 48, 29, 0.04) 75%
-  );
+  background: linear-gradient(90deg,
+      rgba(34, 74, 73, 0.04) 25%,
+      rgba(34, 74, 73, 0.10) 50%,
+      rgba(34, 74, 73, 0.04) 75%);
   background-size: 200% 100%;
   animation: smartImageShimmer 1.8s infinite linear;
   z-index: 1;
@@ -2559,6 +2735,7 @@ body {
   0% {
     background-position: 200% 0;
   }
+
   100% {
     background-position: -200% 0;
   }
@@ -2587,15 +2764,15 @@ body {
   background: #ffffff;
   border-radius: 16px;
   overflow: hidden;
-  border: 1px solid rgba(22, 48, 29, 0.08);
-  box-shadow: 0 4px 18px rgba(22, 48, 29, 0.04);
+  border: 1px solid rgba(34, 74, 73, 0.08);
+  box-shadow: 0 4px 18px rgba(34, 74, 73, 0.04);
 }
 
 .tour-skeleton-img-wrap {
   position: relative;
   width: 100%;
   aspect-ratio: 16 / 10;
-  background: rgba(22, 48, 29, 0.06);
+  background: rgba(34, 74, 73, 0.06);
   overflow: hidden;
 }
 
@@ -2607,12 +2784,10 @@ body {
 }
 
 .tour-skeleton-shimmer-bar {
-  background: linear-gradient(
-    90deg,
-    rgba(22, 48, 29, 0.05) 25%,
-    rgba(22, 48, 29, 0.11) 50%,
-    rgba(22, 48, 29, 0.05) 75%
-  );
+  background: linear-gradient(90deg,
+      rgba(34, 74, 73, 0.05) 25%,
+      rgba(34, 74, 73, 0.11) 50%,
+      rgba(34, 74, 73, 0.05) 75%);
   background-size: 200% 100%;
   animation: smartImageShimmer 1.8s infinite linear;
   border-radius: 6px;
@@ -2637,4 +2812,4 @@ body {
   height: 24px;
   width: 45%;
   margin-top: 8px;
-}
+}

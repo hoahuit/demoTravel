@@ -32,9 +32,9 @@ export default function PromotionsPage({ onNavigate, onOpenBooking }: Promotions
         <div style={{ position: 'absolute', inset: 0, background: 'linear-gradient(180deg, rgba(0,0,0,0.3) 0%, rgba(0,0,0,0.7) 100%)' }} />
         <div style={{ position: 'relative', zIndex: 2, textAlign: 'center', maxWidth: '800px', padding: '0 20px' }}>
           <span style={{ display: 'inline-block', background: 'rgba(239, 68, 68, 0.25)', border: '1px solid rgba(239, 68, 68, 0.5)', backdropFilter: 'blur(8px)', color: '#fca5a5', fontSize: '12px', fontWeight: 800, letterSpacing: '0.15em', padding: '6px 18px', borderRadius: '999px', textTransform: 'uppercase', marginBottom: '16px' }}>
-            SPECIAL DEALS • CƠ HỘI ĐỘC QUYỀN
+            SPECIAL DEALS • CƠ HỘI Độc quyền
           </span>
-          <h1 style={{ fontSize: 'clamp(32px, 4.5vw, 56px)', fontWeight: 800, margin: '0 0 16px 0', fontFamily: "'Plus Jakarta Sans', sans-serif" }}>
+          <h1 style={{ fontSize: 'clamp(32px, 4.5vw, 56px)', fontWeight: 800, margin: '0 0 16px 0', fontFamily: "'Source Sans 3', 'Source Sans Pro', sans-serif" }}>
             Ưu Đãi Đặc Biệt & Flash Sale
           </h1>
           <p style={{ fontSize: 'clamp(16px, 1.8vw, 20px)', opacity: 0.92, margin: 0 }}>
@@ -65,7 +65,7 @@ export default function PromotionsPage({ onNavigate, onOpenBooking }: Promotions
                   {promo.discountBadge}
                 </span>
                 <span style={{ position: 'absolute', bottom: '16px', left: '16px', background: 'rgba(0,0,0,0.6)', backdropFilter: 'blur(8px)', color: '#fff', fontSize: '12px', fontWeight: 700, padding: '5px 14px', borderRadius: '999px' }}>
-                  Mã: <strong style={{ color: '#4ade80' }}>{promo.code}</strong>
+                  Mã: <strong style={{ color: '#b95c3e' }}>{promo.code}</strong>
                 </span>
               </div>
               <div style={{ padding: '24px', flex: 1, display: 'flex', flexDirection: 'column', justifyContent: 'space-between' }}>
@@ -83,7 +83,7 @@ export default function PromotionsPage({ onNavigate, onOpenBooking }: Promotions
                   </div>
                   <button
                     onClick={onOpenBooking}
-                    style={{ width: '100%', background: '#006d36', color: '#fff', border: 'none', padding: '12px 20px', borderRadius: '999px', fontWeight: 700, fontSize: '14px', cursor: 'pointer', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '8px' }}
+                    style={{ width: '100%', background: '#224a49', color: '#fff', border: 'none', padding: '12px 20px', borderRadius: '999px', fontWeight: 700, fontSize: '14px', cursor: 'pointer', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '8px' }}
                   >
                     <span>Áp Dụng Khuyến Mãi Ngay</span>
                     <ArrowRight size={16} />

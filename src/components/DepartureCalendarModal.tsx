@@ -274,7 +274,7 @@ export default function DepartureCalendarModal({
         background: 'rgba(10, 18, 12, 0.84)',
         backdropFilter: 'blur(20px)',
         WebkitBackdropFilter: 'blur(20px)',
-        fontFamily: "'Plus Jakarta Sans', sans-serif"
+        fontFamily: "'Source Sans 3', 'Source Sans Pro', sans-serif"
       }}
       onClick={onClose}
     >
@@ -290,7 +290,7 @@ export default function DepartureCalendarModal({
           height: 48px;
           background: #ffffff;
           border-radius: 10px;
-          border: 1px solid rgba(45, 90, 54, 0.12);
+          border: 1px solid rgba(34, 74, 73, 0.12);
           padding: 4px 6px;
           display: flex;
           flex-direction: column;
@@ -300,14 +300,14 @@ export default function DepartureCalendarModal({
           position: relative;
         }
         .cal-day-cell:hover {
-          border-color: #2d5a36;
-          box-shadow: 0 4px 12px rgba(45, 90, 54, 0.12);
+          border-color: #224a49;
+          box-shadow: 0 4px 12px rgba(34, 74, 73, 0.12);
           transform: translateY(-1px);
         }
         .cal-day-cell.is-selected {
-          border-color: #1e4a3d;
+          border-color: #224a49;
           background: #edf5ef;
-          box-shadow: 0 0 0 2px #1e4a3d;
+          box-shadow: 0 0 0 2px #224a49;
         }
         .cal-day-cell.has-events {
           background: #f5f9f6;
@@ -317,7 +317,7 @@ export default function DepartureCalendarModal({
           font-weight: 700;
           padding: 1px 4px;
           border-radius: 4px;
-          background: #1e4a3d;
+          background: #224a49;
           color: #ffffff;
           white-space: nowrap;
           overflow: hidden;
@@ -330,7 +330,7 @@ export default function DepartureCalendarModal({
         .cal-tour-card {
           background: #ffffff;
           border-radius: 14px;
-          border: 1px solid rgba(45, 90, 54, 0.14);
+          border: 1px solid rgba(34, 74, 73, 0.14);
           overflow: hidden;
           display: flex;
           gap: 12px;
@@ -344,25 +344,25 @@ export default function DepartureCalendarModal({
         .cal-tour-card:hover {
           transform: translateY(-2px);
           box-shadow: 0 8px 20px rgba(16, 32, 27, 0.08);
-          border-color: #2d5a36;
+          border-color: #224a49;
         }
         .cal-tours-scroll {
           scrollbar-width: thin;
-          scrollbar-color: rgba(45, 90, 54, 0.4) transparent;
+          scrollbar-color: rgba(34, 74, 73, 0.4) transparent;
         }
         .cal-tours-scroll::-webkit-scrollbar {
           width: 6px;
         }
         .cal-tours-scroll::-webkit-scrollbar-track {
-          background: rgba(45, 90, 54, 0.05);
+          background: rgba(34, 74, 73, 0.05);
           border-radius: 99px;
         }
         .cal-tours-scroll::-webkit-scrollbar-thumb {
-          background: rgba(45, 90, 54, 0.35);
+          background: rgba(34, 74, 73, 0.35);
           border-radius: 99px;
         }
         .cal-tours-scroll::-webkit-scrollbar-thumb:hover {
-          background: rgba(45, 90, 54, 0.6);
+          background: rgba(34, 74, 73, 0.6);
         }
         @media (max-width: 900px) {
           .cal-main-layout {
@@ -436,8 +436,8 @@ export default function DepartureCalendarModal({
               gap: '6px',
               padding: '4px 12px',
               borderRadius: '99px',
-              background: 'rgba(45, 90, 54, 0.1)',
-              color: '#2d5a36',
+              background: 'rgba(34, 74, 73, 0.1)',
+              color: '#224a49',
               fontSize: '11px',
               fontWeight: 700,
               letterSpacing: '0.1em',
@@ -453,13 +453,13 @@ export default function DepartureCalendarModal({
               fontStyle: 'italic',
               fontSize: 'clamp(20px, 2.2vw, 26px)',
               fontWeight: 600,
-              color: '#10201B',
+              color: '#224a49',
               margin: '0 0 2px 0'
             }}
           >
             Lịch Khởi Hành Các Chuyến Retreat
           </h2>
-          <p style={{ fontSize: '13px', color: '#527059', margin: 0 }}>
+          <p style={{ fontSize: '13px', color: '#425c5a', margin: 0 }}>
             Chọn ngày khởi hành trên lịch để xem các chuyến đi ấn định trong tháng.
           </p>
         </div>
@@ -477,7 +477,7 @@ export default function DepartureCalendarModal({
           }}
         >
           {/* LEFT: CALENDAR VIEW */}
-          <div style={{ background: '#ffffff', borderRadius: '18px', padding: '16px', border: '1px solid rgba(45, 90, 54, 0.12)', height: '100%', boxSizing: 'border-box', display: 'flex', flexDirection: 'column' }}>
+          <div style={{ background: '#ffffff', borderRadius: '18px', padding: '16px', border: '1px solid rgba(34, 74, 73, 0.12)', height: '100%', boxSizing: 'border-box', display: 'flex', flexDirection: 'column' }}>
             
             {/* MONTH SWITCHER & FILTER BAR */}
             <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '12px', flexWrap: 'wrap', gap: '8px' }}>
@@ -494,7 +494,7 @@ export default function DepartureCalendarModal({
                     alignItems: 'center',
                     justifyContent: 'center',
                     cursor: 'pointer',
-                    color: '#1e4a3d',
+                    color: '#224a49',
                     fontWeight: 700
                   }}
                   title="Tháng trước"
@@ -502,7 +502,7 @@ export default function DepartureCalendarModal({
                   <ChevronLeft size={16} />
                 </button>
 
-                <span style={{ fontFamily: "'Playfair Display', Georgia, serif", fontSize: '17px', fontWeight: 700, color: '#1e4a3d' }}>
+                <span style={{ fontFamily: "'Playfair Display', Georgia, serif", fontSize: '17px', fontWeight: 700, color: '#224a49' }}>
                   {monthNames[currentMonth]} {currentYear}
                 </span>
 
@@ -518,7 +518,7 @@ export default function DepartureCalendarModal({
                     alignItems: 'center',
                     justifyContent: 'center',
                     cursor: 'pointer',
-                    color: '#1e4a3d',
+                    color: '#224a49',
                     fontWeight: 700
                   }}
                   title="Tháng sau"
@@ -529,18 +529,18 @@ export default function DepartureCalendarModal({
 
               {/* Category Filter */}
               <div style={{ display: 'flex', alignItems: 'center', gap: '4px' }}>
-                <Filter size={13} color="#527059" />
+                <Filter size={13} color="#425c5a" />
                 <select
                   value={selectedCategory}
                   onChange={(e) => setSelectedCategory(e.target.value)}
                   style={{
                     background: '#f4f8f5',
-                    border: '1px solid rgba(45, 90, 54, 0.2)',
+                    border: '1px solid rgba(34, 74, 73, 0.2)',
                     borderRadius: '8px',
                     padding: '4px 10px',
                     fontSize: '11.5px',
                     fontWeight: 700,
-                    color: '#1e4a3d',
+                    color: '#224a49',
                     outline: 'none',
                     cursor: 'pointer'
                   }}
@@ -564,7 +564,7 @@ export default function DepartureCalendarModal({
                     textAlign: 'center',
                     fontSize: '11px',
                     fontWeight: 800,
-                    color: idx >= 5 ? '#e11d48' : '#2d5a36',
+                    color: idx >= 5 ? '#e11d48' : '#224a49',
                     padding: '2px 0'
                   }}
                 >
@@ -599,7 +599,7 @@ export default function DepartureCalendarModal({
                     }}
                   >
                     <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
-                      <span style={{ fontSize: '11.5px', fontWeight: hasEvents ? 800 : 600, color: hasEvents ? '#1e4a3d' : '#88998c' }}>
+                      <span style={{ fontSize: '11.5px', fontWeight: hasEvents ? 800 : 600, color: hasEvents ? '#224a49' : '#88998c' }}>
                         {dayNum}
                       </span>
                       {hasEvents && (
@@ -616,7 +616,7 @@ export default function DepartureCalendarModal({
                         </div>
                       ))}
                       {events.length > 1 && (
-                        <span style={{ fontSize: '8.5px', color: '#1e4a3d', fontWeight: 700, lineHeight: 1 }}>+{events.length - 1} chuyến</span>
+                        <span style={{ fontSize: '8.5px', color: '#224a49', fontWeight: 700, lineHeight: 1 }}>+{events.length - 1} chuyến</span>
                       )}
                     </div>
                   </div>
@@ -625,9 +625,9 @@ export default function DepartureCalendarModal({
             </div>
 
             {/* Quick legend */}
-            <div style={{ display: 'flex', alignItems: 'center', gap: '14px', marginTop: 'auto', paddingTop: '12px', fontSize: '11.5px', color: '#527059' }}>
+            <div style={{ display: 'flex', alignItems: 'center', gap: '14px', marginTop: 'auto', paddingTop: '12px', fontSize: '11.5px', color: '#425c5a' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '5px' }}>
-                <span style={{ width: '8px', height: '8px', borderRadius: '50%', background: '#1e4a3d' }} />
+                <span style={{ width: '8px', height: '8px', borderRadius: '50%', background: '#224a49' }} />
                 <span>Ngày có chuyến đi ({activeMonthEvents.length})</span>
               </div>
               <div style={{ display: 'flex', alignItems: 'center', gap: '5px' }}>
@@ -640,14 +640,14 @@ export default function DepartureCalendarModal({
 
           {/* RIGHT: TOURS LIST FOR SELECTED DATE OR ACTIVE MONTH */}
           <div style={{ display: 'flex', flexDirection: 'column', gap: '12px', height: '100%', overflow: 'hidden' }}>
-            <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', paddingBottom: '8px', borderBottom: '1px solid rgba(45, 90, 54, 0.14)', flexShrink: 0 }}>
-              <h3 style={{ fontSize: '14.5px', fontWeight: 800, color: '#10201B', margin: 0 }}>
+            <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', paddingBottom: '8px', borderBottom: '1px solid rgba(34, 74, 73, 0.14)', flexShrink: 0 }}>
+              <h3 style={{ fontSize: '14.5px', fontWeight: 800, color: '#224a49', margin: 0 }}>
                 {selectedDateFilter ? `Khởi Hành Ngày ${selectedDateFilter}` : `Chuyến Trong ${monthNames[currentMonth]} (${displayedTours.length})`}
               </h3>
               {selectedDateFilter && (
                 <button
                   onClick={() => setSelectedDateFilter(null)}
-                  style={{ background: 'none', border: 'none', color: '#2d5a36', fontSize: '11.5px', fontWeight: 700, cursor: 'pointer', textDecoration: 'underline' }}
+                  style={{ background: 'none', border: 'none', color: '#224a49', fontSize: '11.5px', fontWeight: 700, cursor: 'pointer', textDecoration: 'underline' }}
                 >
                   Xem tất cả ({activeMonthEvents.length})
                 </button>
@@ -656,10 +656,10 @@ export default function DepartureCalendarModal({
 
             <div className="cal-tours-scroll" style={{ display: 'flex', flexDirection: 'column', gap: '10px', overflowY: 'auto', maxHeight: '380px', paddingRight: '4px' }}>
               {displayedTours.length === 0 ? (
-                <div style={{ padding: '30px 16px', textAlign: 'center', background: '#ffffff', borderRadius: '14px', border: '1px solid rgba(45, 90, 54, 0.12)' }}>
+                <div style={{ padding: '30px 16px', textAlign: 'center', background: '#ffffff', borderRadius: '14px', border: '1px solid rgba(34, 74, 73, 0.12)' }}>
                   <CalendarIcon size={28} color="#738d7a" style={{ margin: '0 auto 8px' }} />
-                  <div style={{ fontSize: '13px', fontWeight: 700, color: '#10201B' }}>Chưa có lịch khởi hành trong tháng {currentMonth}/{currentYear}</div>
-                  <p style={{ fontSize: '11.5px', color: '#527059', margin: '4px 0 0' }}>Dùng mũi tên để chuyển tháng hoặc chọn loại hình khác.</p>
+                  <div style={{ fontSize: '13px', fontWeight: 700, color: '#224a49' }}>Chưa có lịch khởi hành trong tháng {currentMonth}/{currentYear}</div>
+                  <p style={{ fontSize: '11.5px', color: '#425c5a', margin: '4px 0 0' }}>Dùng mũi tên để chuyển tháng hoặc chọn loại hình khác.</p>
                 </div>
               ) : (
                 displayedTours.map((ev, idx) => (
@@ -682,17 +682,17 @@ export default function DepartureCalendarModal({
                     />
 
                     <div style={{ display: 'flex', flexDirection: 'column', flexGrow: 1, minWidth: 0 }}>
-                      <div style={{ display: 'flex', alignItems: 'center', gap: '6px', fontSize: '10.5px', fontWeight: 700, color: '#2d5a36', marginBottom: '2px' }}>
+                      <div style={{ display: 'flex', alignItems: 'center', gap: '6px', fontSize: '10.5px', fontWeight: 700, color: '#224a49', marginBottom: '2px' }}>
                         <Clock size={11} />
                         <span>{ev.dateStr} • {ev.tour.duration || '3N2Đ'}</span>
                       </div>
 
-                      <h4 style={{ fontSize: '13px', fontWeight: 700, color: '#10201B', margin: '0 0 4px 0', lineHeight: 1.3, display: '-webkit-box', WebkitLineClamp: 2, WebkitBoxOrient: 'vertical', overflow: 'hidden', wordBreak: 'break-word' }}>
+                      <h4 style={{ fontSize: '13px', fontWeight: 700, color: '#224a49', margin: '0 0 4px 0', lineHeight: 1.3, display: '-webkit-box', WebkitLineClamp: 2, WebkitBoxOrient: 'vertical', overflow: 'hidden', wordBreak: 'break-word' }}>
                         {ev.tour.title}
                       </h4>
 
                       <div style={{ marginTop: 'auto', display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
-                        <span style={{ fontSize: '14px', fontWeight: 800, color: '#1e4a3d' }}>
+                        <span style={{ fontSize: '14px', fontWeight: 800, color: '#224a49' }}>
                           {(ev.tour.price || 0).toLocaleString('vi-VN')} ₫
                         </span>
 
@@ -707,7 +707,7 @@ export default function DepartureCalendarModal({
                             }
                           }}
                           style={{
-                            background: '#1e4a3d',
+                            background: '#224a49',
                             color: '#ffffff',
                             border: 'none',
                             padding: '5px 12px',

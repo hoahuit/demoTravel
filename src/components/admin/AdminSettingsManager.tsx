@@ -33,7 +33,7 @@ export default function AdminSettingsManager({ settingsState, setSettingsState, 
               Thiết Lập Chung
             </span>
           </div>
-          <h1 style={{ fontFamily: "'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif", fontSize: '24px', margin: 0, color: '#0f172a', fontWeight: 700, letterSpacing: '-0.02em', lineHeight: 1.3 }}>
+          <h1 style={{ fontFamily: "'Source Sans 3', 'Source Sans Pro', -apple-system, BlinkMacSystemFont, sans-serif", fontSize: '24px', margin: 0, color: '#0f172a', fontWeight: 700, letterSpacing: '-0.02em', lineHeight: 1.3 }}>
             Cấu Hình Hệ Thống
           </h1>
           <p style={{ margin: '4px 0 0 0', fontSize: '13.5px', color: '#64748b' }}>
@@ -148,7 +148,7 @@ export default function AdminSettingsManager({ settingsState, setSettingsState, 
                     width: '46px',
                     height: '24px',
                     borderRadius: '999px',
-                    backgroundColor: settingsState.enableCustomTourDesign ? '#16a34a' : '#cbd5e1',
+                    backgroundColor: settingsState.enableCustomTourDesign ? '#b95c3e' : '#cbd5e1',
                     position: 'relative',
                     transition: 'background-color 0.2s ease',
                     boxShadow: 'inset 0 1px 3px rgba(0,0,0,0.1)'
@@ -171,7 +171,7 @@ export default function AdminSettingsManager({ settingsState, setSettingsState, 
           </div>
 
           <div>
-            <label style={{ fontSize: '13px', fontWeight: 700, color: '#081f13', marginBottom: '6px', display: 'block' }}>Hotline Hỗ Trợ Khách Hàng</label>
+            <label style={{ fontSize: '13px', fontWeight: 700, color: '#224a49', marginBottom: '6px', display: 'block' }}>Hotline Hỗ Trợ Khách Hàng</label>
             <input
               type="text"
               value={settingsState.supportHotline || ''}
@@ -181,7 +181,7 @@ export default function AdminSettingsManager({ settingsState, setSettingsState, 
           </div>
 
           <div>
-            <label style={{ fontSize: '13px', fontWeight: 700, color: '#081f13', marginBottom: '6px', display: 'block' }}>Email Liên Hệ Admin</label>
+            <label style={{ fontSize: '13px', fontWeight: 700, color: '#224a49', marginBottom: '6px', display: 'block' }}>Email Liên Hệ Admin</label>
             <input
               type="email"
               value={settingsState.adminEmail || ''}
@@ -191,7 +191,7 @@ export default function AdminSettingsManager({ settingsState, setSettingsState, 
           </div>
 
           <div>
-            <label style={{ fontSize: '13px', fontWeight: 700, color: '#081f13', marginBottom: '6px', display: 'block' }}>SEO Title Mặc Định</label>
+            <label style={{ fontSize: '13px', fontWeight: 700, color: '#224a49', marginBottom: '6px', display: 'block' }}>SEO Title Mặc Định</label>
             <input
               type="text"
               value={settingsState.seoTitle || ''}

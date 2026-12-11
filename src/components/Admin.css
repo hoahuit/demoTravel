@@ -5,7 +5,7 @@
 :root {
   --admin-bg: #f8faf7;
   --admin-text: #161b18;
-  --admin-primary: #081f13;
+  --admin-primary: #224a49;
   --admin-primary-light: #142e1d;
   --admin-primary-accent: #819986;
   --admin-primary-dim: #a1bfa9;
@@ -14,7 +14,7 @@
   --admin-input-bg: #f3f4f2;
   --admin-input-border: rgba(115, 121, 115, 0.25);
   --admin-font-serif: 'Playfair Display', 'Cormorant Garamond', 'Libre Caslon Text', Georgia, serif;
-  --admin-font-sans: 'Be Vietnam Pro', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --admin-font-sans: 'Source Sans 3', 'Source Sans Pro', 'Source Sans 3', 'Source Sans Pro', -apple-system, BlinkMacSystemFont, sans-serif;
   --admin-shadow-card: 0 4px 24px rgba(6, 27, 14, 0.04);
   --admin-shadow-hover: 0 8px 32px rgba(6, 27, 14, 0.08);
 }
@@ -63,7 +63,7 @@
 .serene-search-box:focus-within {
   background-color: #ffffff;
   border-color: var(--admin-primary);
-  box-shadow: 0 0 0 3px rgba(8, 31, 19, 0.08);
+  box-shadow: 0 0 0 3px rgba(34, 74, 73, 0.08);
 }
 
 .serene-search-input {
@@ -263,7 +263,7 @@
 .serene-form-input:focus {
   background-color: #ffffff;
   border-color: var(--admin-primary);
-  box-shadow: 0 0 0 3px rgba(8, 31, 19, 0.08);
+  box-shadow: 0 0 0 3px rgba(34, 74, 73, 0.08);
 }
 
 .serene-form-textarea {
@@ -284,7 +284,7 @@
 .serene-form-textarea:focus {
   background-color: #ffffff;
   border-color: var(--admin-primary);
-  box-shadow: 0 0 0 3px rgba(8, 31, 19, 0.08);
+  box-shadow: 0 0 0 3px rgba(34, 74, 73, 0.08);
 }
 
 /* BUTTONS */
@@ -301,14 +301,14 @@
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  box-shadow: 0 4px 12px rgba(8, 31, 19, 0.2);
+  box-shadow: 0 4px 12px rgba(34, 74, 73, 0.2);
   transition: all 0.2s ease;
 }
 
 .serene-btn-primary:hover {
   background-color: var(--admin-primary-light);
   transform: translateY(-1px);
-  box-shadow: 0 6px 16px rgba(8, 31, 19, 0.28);
+  box-shadow: 0 6px 16px rgba(34, 74, 73, 0.28);
 }
 
 .serene-btn-secondary {
@@ -384,7 +384,7 @@
 .serene-price-label {
   font-size: 12px;
   font-weight: 700;
-  color: #4d6453;
+  color: #425c5a;
   text-transform: uppercase;
   letter-spacing: 0.02em;
   margin: 0;
@@ -393,9 +393,9 @@
 .serene-price-badge-preview {
   font-size: 11px;
   font-weight: 700;
-  color: #006d36;
-  background-color: rgba(0, 109, 54, 0.08);
-  border: 1px solid rgba(0, 109, 54, 0.15);
+  color: #224a49;
+  background-color: rgba(34, 74, 73, 0.08);
+  border: 1px solid rgba(34, 74, 73, 0.15);
   padding: 2px 8px;
   border-radius: 999px;
   white-space: nowrap;
@@ -419,10 +419,10 @@
   width: 100%;
   padding: 10px 58px 10px 14px;
   border-radius: 10px;
-  border: 1px solid rgba(8, 31, 19, 0.18);
+  border: 1px solid rgba(34, 74, 73, 0.18);
   font-size: 15px;
   font-weight: 700;
-  color: #081f13;
+  color: #224a49;
   background-color: #ffffff;
   box-sizing: border-box;
   font-family: inherit;
@@ -431,8 +431,8 @@
 
 .serene-price-input:focus {
   outline: none;
-  border-color: #006d36;
-  box-shadow: 0 0 0 3px rgba(0, 109, 54, 0.12);
+  border-color: #224a49;
+  box-shadow: 0 0 0 3px rgba(34, 74, 73, 0.12);
   background-color: #ffffff;
 }
 
@@ -508,7 +508,7 @@
    ======================================================= */
 
 .menu-mgmt-wrapper {
-  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family: 'Source Sans 3', 'Source Sans Pro', -apple-system, BlinkMacSystemFont, sans-serif;
   width: 100%;
   color: #1a2e1d;
 }
@@ -545,7 +545,7 @@
 .menu-mgmt-title {
   font-size: 20px;
   font-weight: 800;
-  color: #081f13;
+  color: #224a49;
   letter-spacing: -0.02em;
   margin: 0;
   line-height: 1.2;

@@ -326,7 +326,7 @@ export default function AdminLandingSectionManager({ toast }: AdminLandingSectio
         <div
           style={{
             width: '100%',
-            backgroundColor: '#081f13',
+            backgroundColor: '#224a49',
             color: '#ffffff',
             borderBottom: '1px solid rgba(255, 255, 255, 0.12)',
             padding: '12px 24px',
@@ -393,7 +393,7 @@ export default function AdminLandingSectionManager({ toast }: AdminLandingSectio
                 padding: '6px 14px',
                 borderRadius: '999px',
                 border: 'none',
-                backgroundColor: previewViewport === 'desktop' ? '#006d36' : 'transparent',
+                backgroundColor: previewViewport === 'desktop' ? '#224a49' : 'transparent',
                 color: previewViewport === 'desktop' ? '#ffffff' : 'rgba(255, 255, 255, 0.75)',
                 fontSize: '12px',
                 fontWeight: 700,
@@ -415,7 +415,7 @@ export default function AdminLandingSectionManager({ toast }: AdminLandingSectio
                 padding: '6px 14px',
                 borderRadius: '999px',
                 border: 'none',
-                backgroundColor: previewViewport === 'tablet' ? '#006d36' : 'transparent',
+                backgroundColor: previewViewport === 'tablet' ? '#224a49' : 'transparent',
                 color: previewViewport === 'tablet' ? '#ffffff' : 'rgba(255, 255, 255, 0.75)',
                 fontSize: '12px',
                 fontWeight: 700,
@@ -437,7 +437,7 @@ export default function AdminLandingSectionManager({ toast }: AdminLandingSectio
                 padding: '6px 14px',
                 borderRadius: '999px',
                 border: 'none',
-                backgroundColor: previewViewport === 'mobile' ? '#006d36' : 'transparent',
+                backgroundColor: previewViewport === 'mobile' ? '#224a49' : 'transparent',
                 color: previewViewport === 'mobile' ? '#ffffff' : 'rgba(255, 255, 255, 0.75)',
                 fontSize: '12px',
                 fontWeight: 700,
@@ -485,7 +485,7 @@ export default function AdminLandingSectionManager({ toast }: AdminLandingSectio
             justifyContent: 'center',
             padding: previewViewport === 'desktop' ? '0' : '32px 16px',
             boxSizing: 'border-box',
-            backgroundColor: previewViewport === 'desktop' ? '#f3f8f5' : '#03100a'
+            backgroundColor: previewViewport === 'desktop' ? '#fff5e3' : '#03100a'
           }}
         >
           <div
@@ -493,7 +493,7 @@ export default function AdminLandingSectionManager({ toast }: AdminLandingSectio
               width: previewViewport === 'desktop' ? '100%' : previewViewport === 'tablet' ? '768px' : '390px',
               maxWidth: '100%',
               minHeight: '100%',
-              backgroundColor: '#f3f8f5',
+              backgroundColor: '#fff5e3',
               borderRadius: previewViewport === 'desktop' ? '0' : '24px',
               overflow: 'hidden',
               boxShadow: previewViewport === 'desktop' ? 'none' : '0 25px 60px rgba(0,0,0,0.6), 0 0 0 8px #1e293b',
@@ -516,7 +516,7 @@ export default function AdminLandingSectionManager({ toast }: AdminLandingSectio
   // --------------------------------------------------------------------------
   if (editingTemplate) {
     return (
-      <div style={{ width: '100%', boxSizing: 'border-box', fontFamily: "'Plus Jakarta Sans', sans-serif", paddingBottom: '80px' }}>
+      <div style={{ width: '100%', boxSizing: 'border-box', fontFamily: "'Source Sans 3', 'Source Sans Pro', sans-serif", paddingBottom: '80px' }}>
         {/* Sticky Header Bar (Glassmorphism concept with uniform padding) */}
         <div
           style={{
@@ -618,7 +618,7 @@ export default function AdminLandingSectionManager({ toast }: AdminLandingSectio
                   padding: '6px 14px',
                   borderRadius: '6px',
                   border: 'none',
-                  backgroundColor: editorMode === 'visual' ? '#006d36' : 'transparent',
+                  backgroundColor: editorMode === 'visual' ? '#224a49' : 'transparent',
                   color: editorMode === 'visual' ? '#ffffff' : '#64748b',
                   fontSize: '12.5px',
                   fontWeight: 700,
@@ -639,7 +639,7 @@ export default function AdminLandingSectionManager({ toast }: AdminLandingSectio
                   padding: '6px 14px',
                   borderRadius: '6px',
                   border: 'none',
-                  backgroundColor: editorMode === 'form' ? '#006d36' : 'transparent',
+                  backgroundColor: editorMode === 'form' ? '#224a49' : 'transparent',
                   color: editorMode === 'form' ? '#ffffff' : '#64748b',
                   fontSize: '12.5px',
                   fontWeight: 700,
@@ -685,7 +685,7 @@ export default function AdminLandingSectionManager({ toast }: AdminLandingSectio
                 padding: '0 20px',
                 borderRadius: '8px',
                 border: 'none',
-                backgroundColor: '#006d36',
+                backgroundColor: '#224a49',
                 color: '#ffffff',
                 fontSize: '13px',
                 fontWeight: 700,
@@ -693,11 +693,11 @@ export default function AdminLandingSectionManager({ toast }: AdminLandingSectio
                 display: 'inline-flex',
                 alignItems: 'center',
                 gap: '8px',
-                boxShadow: '0 1px 3px rgba(0, 109, 54, 0.25)',
+                boxShadow: '0 1px 3px rgba(34, 74, 73, 0.25)',
                 transition: 'all 0.15s ease'
               }}
               onMouseEnter={(e) => (e.currentTarget.style.backgroundColor = '#005228')}
-              onMouseLeave={(e) => (e.currentTarget.style.backgroundColor = '#006d36')}
+              onMouseLeave={(e) => (e.currentTarget.style.backgroundColor = '#224a49')}
             >
               <Save size={16} />
               <span>{isSaving ? 'Đang lưu...' : 'Lưu Thay Đổi'}</span>
@@ -714,9 +714,9 @@ export default function AdminLandingSectionManager({ toast }: AdminLandingSectio
                 width: '100%',
                 borderRadius: '16px',
                 overflow: 'hidden',
-                border: '2px solid #006d36',
-                boxShadow: '0 10px 40px rgba(0, 109, 54, 0.12)',
-                backgroundColor: '#f3f8f5'
+                border: '2px solid #224a49',
+                boxShadow: '0 10px 40px rgba(34, 74, 73, 0.12)',
+                backgroundColor: '#fff5e3'
               }}
             >
               <AdminVisualLandingEditor
@@ -760,7 +760,7 @@ export default function AdminLandingSectionManager({ toast }: AdminLandingSectio
                       border: isActive ? '1px solid #bbf7d0' : '1px solid transparent',
                       fontSize: '13px',
                       fontWeight: isActive ? 700 : 600,
-                      color: isActive ? '#006d36' : '#64748b',
+                      color: isActive ? '#224a49' : '#64748b',
                       backgroundColor: isActive ? '#e8f5e9' : '#f8fafc',
                       cursor: 'pointer',
                       whiteSpace: 'nowrap',
@@ -913,7 +913,7 @@ export default function AdminLandingSectionManager({ toast }: AdminLandingSectio
                           type="checkbox"
                           checked={editingTemplate.isDefault}
                           onChange={(e) => setEditingTemplate({ ...editingTemplate, isDefault: e.target.checked })}
-                          style={{ width: '16px', height: '16px', accentColor: '#006d36' }}
+                          style={{ width: '16px', height: '16px', accentColor: '#224a49' }}
                         />
                         <span style={{ fontSize: '13px', color: '#1e293b', fontWeight: 600 }}>
                           Đặt mẫu này làm Mặc Định toàn hệ thống
@@ -1132,7 +1132,7 @@ export default function AdminLandingSectionManager({ toast }: AdminLandingSectio
                             gap: '10px'
                           }}
                         >
-                          <span style={{ fontSize: '12px', fontWeight: 700, color: '#006d36' }}>
+                          <span style={{ fontSize: '12px', fontWeight: 700, color: '#224a49' }}>
                             Triệu Chứng #{idx + 1}
                           </span>
                           <input
@@ -1275,7 +1275,7 @@ export default function AdminLandingSectionManager({ toast }: AdminLandingSectio
                           style={{
                             padding: '9px 16px',
                             backgroundColor: '#e8f5e9',
-                            color: '#006d36',
+                            color: '#224a49',
                             border: '1px solid #bbf7d0',
                             borderRadius: '8px',
                             fontSize: '13px',
@@ -1353,7 +1353,7 @@ export default function AdminLandingSectionManager({ toast }: AdminLandingSectio
                           padding: '6px 14px',
                           borderRadius: '6px',
                           backgroundColor: '#e8f5e9',
-                          color: '#006d36',
+                          color: '#224a49',
                           border: '1px solid #bbf7d0',
                           fontSize: '12.5px',
                           fontWeight: 700,
@@ -1498,7 +1498,7 @@ export default function AdminLandingSectionManager({ toast }: AdminLandingSectio
                               });
                             }}
                             placeholder="Điểm 01 · Vận Động"
-                            style={{ width: '100%', padding: '6px 10px', borderRadius: '6px', border: '1px solid #cbd5e1', fontSize: '12px', fontWeight: 700, color: '#006d36', boxSizing: 'border-box' }}
+                            style={{ width: '100%', padding: '6px 10px', borderRadius: '6px', border: '1px solid #cbd5e1', fontSize: '12px', fontWeight: 700, color: '#224a49', boxSizing: 'border-box' }}
                           />
                           <input
                             type="text"
@@ -1611,7 +1611,7 @@ export default function AdminLandingSectionManager({ toast }: AdminLandingSectio
                           gap: '10px'
                         }}
                       >
-                        <span style={{ fontWeight: 700, fontSize: '12px', color: '#006d36' }}>
+                        <span style={{ fontWeight: 700, fontSize: '12px', color: '#224a49' }}>
                           Lợi ích #{idx + 1}
                         </span>
                         <input
@@ -1721,7 +1721,7 @@ export default function AdminLandingSectionManager({ toast }: AdminLandingSectio
                     <div style={{ display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', gap: '14px' }}>
                       {(editingTemplate.data.trust.stats || []).map((stat, idx) => (
                         <div key={idx} style={{ padding: '14px', backgroundColor: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
-                          <span style={{ fontSize: '11px', fontWeight: 700, color: '#006d36', display: 'block', marginBottom: '6px' }}>
+                          <span style={{ fontSize: '11px', fontWeight: 700, color: '#224a49', display: 'block', marginBottom: '6px' }}>
                             Chỉ số #{idx + 1}
                           </span>
                           <input
@@ -1765,7 +1765,7 @@ export default function AdminLandingSectionManager({ toast }: AdminLandingSectio
                     <div style={{ display: 'grid', gridTemplateColumns: 'repeat(2, 1fr)', gap: '16px' }}>
                       {(editingTemplate.data.trust.features || []).map((feat, idx) => (
                         <div key={idx} style={{ padding: '16px', backgroundColor: '#f8fafc', borderRadius: '10px', border: '1px solid #e2e8f0', display: 'flex', flexDirection: 'column', gap: '8px' }}>
-                          <span style={{ fontSize: '12px', fontWeight: 700, color: '#006d36' }}>
+                          <span style={{ fontSize: '12px', fontWeight: 700, color: '#224a49' }}>
                             Cam kết #{idx + 1}
                           </span>
                           <input
@@ -1899,7 +1899,7 @@ export default function AdminLandingSectionManager({ toast }: AdminLandingSectio
                               style={{
                                 padding: '8px 14px',
                                 backgroundColor: '#ffffff',
-                                color: '#006d36',
+                                color: '#224a49',
                                 border: '1px solid #bbf7d0',
                                 borderRadius: '6px',
                                 fontSize: '12px',
@@ -2037,7 +2037,7 @@ export default function AdminLandingSectionManager({ toast }: AdminLandingSectio
                               style={{
                                 padding: '8px 14px',
                                 backgroundColor: '#ffffff',
-                                color: '#006d36',
+                                color: '#224a49',
                                 border: '1px solid #bbf7d0',
                                 borderRadius: '6px',
                                 fontSize: '12px',
@@ -2168,7 +2168,7 @@ export default function AdminLandingSectionManager({ toast }: AdminLandingSectio
                             });
                           }}
                           placeholder="Bước 01"
-                          style={{ width: '100%', padding: '6px 8px', borderRadius: '6px', border: '1px solid #cbd5e1', fontSize: '12px', fontWeight: 700, color: '#006d36', boxSizing: 'border-box' }}
+                          style={{ width: '100%', padding: '6px 8px', borderRadius: '6px', border: '1px solid #cbd5e1', fontSize: '12px', fontWeight: 700, color: '#224a49', boxSizing: 'border-box' }}
                         />
                         <input
                           type="text"
@@ -2285,7 +2285,7 @@ export default function AdminLandingSectionManager({ toast }: AdminLandingSectio
                           })
                         }
                         placeholder="VD: 1.990.000đ"
-                        style={{ width: '100%', padding: '9px 13px', borderRadius: '8px', border: '1px solid #cbd5e1', fontSize: '13.5px', fontWeight: 700, color: '#006d36', boxSizing: 'border-box' }}
+                        style={{ width: '100%', padding: '9px 13px', borderRadius: '8px', border: '1px solid #cbd5e1', fontSize: '13.5px', fontWeight: 700, color: '#224a49', boxSizing: 'border-box' }}
                       />
                     </div>
 
@@ -2409,7 +2409,7 @@ export default function AdminLandingSectionManager({ toast }: AdminLandingSectio
                           gap: '8px'
                         }}
                       >
-                        <span style={{ fontSize: '12px', fontWeight: 700, color: '#006d36' }}>
+                        <span style={{ fontSize: '12px', fontWeight: 700, color: '#224a49' }}>
                           Câu hỏi #{idx + 1}
                         </span>
                         <input
@@ -2459,7 +2459,7 @@ export default function AdminLandingSectionManager({ toast }: AdminLandingSectio
   // RENDER: TABLE LIST VIEW (STANDARDIZED CONCEPT WITH KOLLECTION 4U)
   // --------------------------------------------------------------------------
   return (
-    <div style={{ width: '100%', boxSizing: 'border-box', fontFamily: "'Plus Jakarta Sans', sans-serif" }}>
+    <div style={{ width: '100%', boxSizing: 'border-box', fontFamily: "'Source Sans 3', 'Source Sans Pro', sans-serif" }}>
       {/* Header & Metrics */}
       <div style={{ marginBottom: '24px' }}>
         <div
@@ -2476,7 +2476,7 @@ export default function AdminLandingSectionManager({ toast }: AdminLandingSectio
         >
           <div>
             <div style={{ display: 'flex', alignItems: 'center', gap: '8px', marginBottom: '4px' }}>
-              <span style={{ fontSize: '11px', fontWeight: 700, color: '#006d36', letterSpacing: '0.08em', textTransform: 'uppercase' }}>
+              <span style={{ fontSize: '11px', fontWeight: 700, color: '#224a49', letterSpacing: '0.08em', textTransform: 'uppercase' }}>
                 HỆ THỐNG LANDING PAGE • QUẢN LÝ SECTION
               </span>
               <span style={{ height: '4px', width: '4px', borderRadius: '50%', backgroundColor: '#cbd5e1' }} />
@@ -2523,7 +2523,7 @@ export default function AdminLandingSectionManager({ toast }: AdminLandingSectio
               type="button"
               onClick={handleOpenCreate}
               style={{
-                backgroundColor: '#006d36',
+                backgroundColor: '#224a49',
                 color: '#ffffff',
                 border: 'none',
                 borderRadius: '8px',
@@ -2536,11 +2536,11 @@ export default function AdminLandingSectionManager({ toast }: AdminLandingSectio
                 gap: '6px',
                 whiteSpace: 'nowrap',
                 height: '38px',
-                boxShadow: '0 1px 3px rgba(0, 109, 54, 0.2)',
+                boxShadow: '0 1px 3px rgba(34, 74, 73, 0.2)',
                 transition: 'all 0.15s ease'
               }}
               onMouseEnter={(e) => (e.currentTarget.style.backgroundColor = '#005228')}
-              onMouseLeave={(e) => (e.currentTarget.style.backgroundColor = '#006d36')}
+              onMouseLeave={(e) => (e.currentTarget.style.backgroundColor = '#224a49')}
             >
               <Plus size={15} />
               <span>Thêm Mẫu Mới</span>
@@ -2553,9 +2553,9 @@ export default function AdminLandingSectionManager({ toast }: AdminLandingSectio
           <div style={{ background: '#ffffff', padding: '18px 22px', borderRadius: '14px', border: '1px solid #e5e7eb', boxShadow: '0 2px 6px rgba(0,0,0,0.02)' }}>
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '8px' }}>
               <span style={{ fontSize: '13px', fontWeight: 600, color: '#6b7280' }}>Tổng Số Mẫu Section</span>
-              <LayoutTemplate size={20} style={{ color: '#006d36' }} />
+              <LayoutTemplate size={20} style={{ color: '#224a49' }} />
             </div>
-            <div style={{ fontSize: '26px', fontWeight: 800, color: '#081f13' }}>{templates.length}</div>
+            <div style={{ fontSize: '26px', fontWeight: 800, color: '#224a49' }}>{templates.length}</div>
           </div>
 
           <div style={{ background: '#ffffff', padding: '18px 22px', borderRadius: '14px', border: '1px solid #e5e7eb', boxShadow: '0 2px 6px rgba(0,0,0,0.02)' }}>
@@ -2563,7 +2563,7 @@ export default function AdminLandingSectionManager({ toast }: AdminLandingSectio
               <span style={{ fontSize: '13px', fontWeight: 600, color: '#6b7280' }}>Mẫu Đang Hoạt Động</span>
               <CheckCircle size={20} style={{ color: '#166534' }} />
             </div>
-            <div style={{ fontSize: '26px', fontWeight: 800, color: '#081f13' }}>{activeCount}</div>
+            <div style={{ fontSize: '26px', fontWeight: 800, color: '#224a49' }}>{activeCount}</div>
           </div>
 
           <div style={{ background: '#ffffff', padding: '18px 22px', borderRadius: '14px', border: '1px solid #e5e7eb', boxShadow: '0 2px 6px rgba(0,0,0,0.02)' }}>
@@ -2571,7 +2571,7 @@ export default function AdminLandingSectionManager({ toast }: AdminLandingSectio
               <span style={{ fontSize: '13px', fontWeight: 600, color: '#6b7280' }}>Mẫu Mặc Định Hệ Thống</span>
               <Star size={20} style={{ color: '#eab308' }} />
             </div>
-            <div style={{ fontSize: '15px', fontWeight: 800, color: '#081f13', whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>
+            <div style={{ fontSize: '15px', fontWeight: 800, color: '#224a49', whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>
               {defaultTemplate.name.split('•')[0].trim()}
             </div>
           </div>
@@ -2581,7 +2581,7 @@ export default function AdminLandingSectionManager({ toast }: AdminLandingSectio
               <span style={{ fontSize: '13px', fontWeight: 600, color: '#6b7280' }}>Cấu Trúc Section</span>
               <Layers size={20} style={{ color: '#2563eb' }} />
             </div>
-            <div style={{ fontSize: '26px', fontWeight: 800, color: '#081f13' }}>9 <span style={{ fontSize: '14px', fontWeight: 600, color: '#6b7280' }}>khối nội dung</span></div>
+            <div style={{ fontSize: '26px', fontWeight: 800, color: '#224a49' }}>9 <span style={{ fontSize: '14px', fontWeight: 600, color: '#6b7280' }}>khối nội dung</span></div>
           </div>
         </div>
 
@@ -2618,7 +2618,7 @@ export default function AdminLandingSectionManager({ toast }: AdminLandingSectio
                 fontSize: '12px',
                 fontWeight: 700,
                 cursor: 'pointer',
-                background: selectedStatusFilter === 'All' ? '#006d36' : '#f3f4f6',
+                background: selectedStatusFilter === 'All' ? '#224a49' : '#f3f4f6',
                 color: selectedStatusFilter === 'All' ? '#ffffff' : '#4b5563'
               }}
             >
@@ -2634,7 +2634,7 @@ export default function AdminLandingSectionManager({ toast }: AdminLandingSectio
                 fontSize: '12px',
                 fontWeight: 700,
                 cursor: 'pointer',
-                background: selectedStatusFilter === 'active' ? '#006d36' : '#f3f4f6',
+                background: selectedStatusFilter === 'active' ? '#224a49' : '#f3f4f6',
                 color: selectedStatusFilter === 'active' ? '#ffffff' : '#4b5563'
               }}
             >
@@ -2650,7 +2650,7 @@ export default function AdminLandingSectionManager({ toast }: AdminLandingSectio
                 fontSize: '12px',
                 fontWeight: 700,
                 cursor: 'pointer',
-                background: selectedStatusFilter === 'draft' ? '#006d36' : '#f3f4f6',
+                background: selectedStatusFilter === 'draft' ? '#224a49' : '#f3f4f6',
                 color: selectedStatusFilter === 'draft' ? '#ffffff' : '#4b5563'
               }}
             >
@@ -2750,14 +2750,14 @@ export default function AdminLandingSectionManager({ toast }: AdminLandingSectio
                       <div style={{ fontWeight: 700, color: '#0f172a', fontSize: '13.5px' }}>
                         {tpl.data.hero.title}
                       </div>
-                      <div style={{ fontSize: '12px', fontStyle: 'italic', color: '#006d36' }}>
+                      <div style={{ fontSize: '12px', fontStyle: 'italic', color: '#224a49' }}>
                         {tpl.data.hero.titleItalic}
                       </div>
                     </td>
 
                     {/* Pricing */}
                     <td style={{ padding: '14px 16px' }}>
-                      <div style={{ fontWeight: 800, color: '#006d36', fontSize: '14px' }}>
+                      <div style={{ fontWeight: 800, color: '#224a49', fontSize: '14px' }}>
                         {tpl.data.pricing.discountedPrice}
                       </div>
                       <div style={{ fontSize: '11px', color: '#9ca3af', textDecoration: 'line-through' }}>
